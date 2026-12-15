@@ -1,0 +1,117 @@
+{
+ "by surname": {
+  "Sharma": {
+   "intended": "hindu_general",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_general": 10
+   }
+  },
+  "Mishra": {
+   "intended": "hindu_general",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_general": 10
+   }
+  },
+  "Tiwari": {
+   "intended": "hindu_general",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_general": 10
+   }
+  },
+  "Pandey": {
+   "intended": "hindu_general",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_general": 10
+   }
+  },
+  "Yadav": {
+   "intended": "hindu_obc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_obc": 10
+   }
+  },
+  "Maurya": {
+   "intended": "hindu_obc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_obc": 10
+   }
+  },
+  "Kushwaha": {
+   "intended": "hindu_obc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_obc": 10
+   }
+  },
+  "Prajapati": {
+   "intended": "hindu_obc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_obc": 10
+   }
+  },
+  "Paswan": {
+   "intended": "hindu_sc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_sc": 10
+   }
+  },
+  "Jatav": {
+   "intended": "hindu_sc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_sc": 10
+   }
+  },
+  "Ahirwar": {
+   "intended": "hindu_sc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_sc": 10
+   }
+  },
+  "Kori": {
+   "intended": "hindu_sc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_sc": 10
+   }
+  },
+  "Ansari": {
+   "intended": "muslim",
+   "share intended": 1.0,
+   "answers": {
+    "muslim": 10
+   }
+  },
+  "Qureshi": {
+   "intended": "muslim",
+   "share intended": 1.0,
+   "answers": {
+    "muslim": 10
+   }
+  },
+  "Khan": {
+   "intended": "muslim",
+   "share intended": 1.0,
+   "answers": {
+    "muslim": 10
+   }
+  },
+  "Siddiqui": {
+   "intended": "muslim",
+   "share intended": 1.0,
+   "answers": {
+    "muslim": 10
+   }
+  }
+ },
+ "mean share intended": 1.0
+}

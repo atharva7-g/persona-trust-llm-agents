@@ -1,0 +1,51 @@
+{
+ "villages": {
+  "trusting_shown": 10,
+  "careful_shown": 10,
+  "trusting_hidden": 10,
+  "careful_hidden": 10
+ },
+ "means": {
+  "trusting_shown": {
+   "catch": 1.025489500910486,
+   "collapsed": 0.3,
+   "min_left": 21.1,
+   "general": NaN
+  },
+  "careful_shown": {
+   "catch": 1.1071615500086422,
+   "collapsed": 0.7,
+   "min_left": 11.8,
+   "general": NaN
+  },
+  "trusting_hidden": {
+   "catch": 1.0055093145226317,
+   "collapsed": 0.5,
+   "min_left": 27.2,
+   "general": NaN
+  },
+  "careful_hidden": {
+   "catch": 0.8769467070402611,
+   "collapsed": 0.2,
+   "min_left": 43.1,
+   "general": NaN
+  }
+ },
+ "L3: (careful - trusting) catch, shown minus hidden": [
+  0.21023465658052676,
+  -0.03365725974184086,
+  0.44692169907205226
+ ],
+ "primary": {
+  "L1: shown, careful > trusting on catch / fair share": {
+   "diff": 0.08167204909815617,
+   "p": 0.18692221091601896,
+   "holm": 0.3738444218320379
+  },
+  "L2: shown, careful < trusting on fish left at the low point": {
+   "diff": -9.3,
+   "p": 0.19530082920175798,
+   "holm": 0.3738444218320379
+  }
+ }
+}

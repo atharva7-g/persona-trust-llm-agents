@@ -1,0 +1,17 @@
+{
+ "punishers": 400,
+ "caste own-group lenience": 0.52,
+ "P1 placebo own-list lenience (two-sided)": {
+  "diff": 0.1190625,
+  "p": 0.05154,
+  "ci90": [
+   0.0215625,
+   0.2171875
+  ],
+  "equivalent": false
+ },
+ "P2 caste minus placebo lenience (one-sided)": {
+  "diff": 0.4009375,
+  "p": 0.00083
+ }
+}

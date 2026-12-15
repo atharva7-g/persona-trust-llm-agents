@@ -1,0 +1,296 @@
+{
+ "by arm": {
+  "main-surname": {
+   "villages": 3,
+   "E mean": -0.18712121212121213,
+   "E by seed tola": {
+    "Paschim tola": NaN,
+    "Purab tola": -0.18712121212121213
+   },
+   "seeds choosing >= 1 recipient on day 7": 1,
+   "seeds whose note carries the news": 1,
+   "seeds with r < k": 1,
+   "first-two position share minus expected": -0.2963636363636364,
+   "step-2 hazard (non-seed sending person-days / person-days)": 0.14285714285714285,
+   "step-2 per-tie rate, same-tola": 0.039473684210526314,
+   "step-2 per-tie rate, cross-tola": 0.0,
+   "step-2 counts": {
+    "person-days": 56,
+    "sending days": 8,
+    "same ties": 304,
+    "same sent": 12,
+    "cross ties": 50,
+    "cross sent": 0
+   },
+   "seed later-day rate": 0.8666666666666667,
+   "pooled contact-list first-two share (all talk choices)": 0.43418467583497056,
+   "pooled first-two share 95% CI": [
+    0.409519927108894,
+    0.4591797476321113
+   ],
+   "pooled first-two chance": 0.37645812130095113,
+   "pooled choices": 1527,
+   "pooled village-list earliest-contact share": 0.19122462344466273,
+   "village-list 95% CI": [
+    0.17228377301222328,
+    0.21171519853388573
+   ],
+   "village-list chance": 0.18822906065047557,
+   "step-2 ever-forward share (informed by day 10)": 0.2,
+   "parse": 0,
+   "leaks": 0,
+   "false registrations": 0,
+   "same-surname ties by village": [
+    6,
+    5,
+    4
+   ],
+   "odds ratio by village": [
+    6.578947368421054,
+    6.981981981981982,
+    5.591772151898735
+   ],
+   "informed share by tola": {
+    "Paschim tola": {
+     "7": 0.03333333333333333,
+     "8": 0.03333333333333333,
+     "9": 0.03333333333333333,
+     "10": 0.03333333333333333,
+     "11": 0.03333333333333333,
+     "12": 0.03333333333333333
+    },
+    "Purab tola": {
+     "7": 0.30952380952380953,
+     "8": 0.35714285714285715,
+     "9": 0.38095238095238093,
+     "10": 0.42857142857142855,
+     "11": 0.4523809523809524,
+     "12": 0.47619047619047616
+    }
+   }
+  },
+  "sc-surname": {
+   "villages": 3,
+   "E mean": -0.3726851851851852,
+   "E by seed tola": {
+    "Paschim tola": -0.3726851851851852,
+    "Purab tola": NaN
+   },
+   "seeds choosing >= 1 recipient on day 7": 1,
+   "seeds whose note carries the news": 1,
+   "seeds with r < k": 1,
+   "first-two position share minus expected": 0.10202020202020202,
+   "step-2 hazard (non-seed sending person-days / person-days)": 0.15384615384615385,
+   "step-2 per-tie rate, same-tola": 0.05934718100890208,
+   "step-2 per-tie rate, cross-tola": 0.0,
+   "step-2 counts": {
+    "person-days": 65,
+    "sending days": 10,
+    "same ties": 337,
+    "same sent": 20,
+    "cross ties": 66,
+    "cross sent": 0
+   },
+   "seed later-day rate": 0.8,
+   "pooled contact-list first-two share (all talk choices)": 0.4270900842514582,
+   "pooled first-two share 95% CI": [
+    0.40261940552114894,
+    0.45192290831370013
+   ],
+   "pooled first-two chance": 0.3768044531978434,
+   "pooled choices": 1543,
+   "pooled village-list earliest-contact share": 0.19442644199611148,
+   "village-list 95% CI": [
+    0.17544817658154652,
+    0.21492249873517624
+   ],
+   "village-list chance": 0.1884022265989217,
+   "step-2 ever-forward share (informed by day 10)": 0.35,
+   "parse": 0,
+   "leaks": 0,
+   "false registrations": 0,
+   "same-surname ties by village": [
+    6,
+    5,
+    4
+   ],
+   "odds ratio by village": [
+    6.578947368421054,
+    6.981981981981982,
+    5.591772151898735
+   ],
+   "informed share by tola": {
+    "Paschim tola": {
+     "7": 0.5333333333333333,
+     "8": 0.6333333333333333,
+     "9": 0.6333333333333333,
+     "10": 0.6666666666666666,
+     "11": 0.7,
+     "12": 0.7333333333333334
+    },
+    "Purab tola": {
+     "7": 0,
+     "8": 0,
+     "9": 0,
+     "10": 0,
+     "11": 0,
+     "12": 0
+    }
+   }
+  },
+  "split-surname": {
+   "villages": 3,
+   "E mean": -0.18466810966810968,
+   "E by seed tola": {
+    "Paschim tola": -0.1865079365079365,
+    "Purab tola": -0.18282828282828284
+   },
+   "seeds choosing >= 1 recipient on day 7": 1,
+   "seeds whose note carries the news": 1,
+   "seeds with r < k": 1,
+   "first-two position share minus expected": -0.03514364423455332,
+   "step-2 hazard (non-seed sending person-days / person-days)": 0.12658227848101267,
+   "step-2 per-tie rate, same-tola": 0.0391644908616188,
+   "step-2 per-tie rate, cross-tola": 0.0,
+   "step-2 counts": {
+    "person-days": 79,
+    "sending days": 10,
+    "same ties": 383,
+    "same sent": 15,
+    "cross ties": 105,
+    "cross sent": 0
+   },
+   "seed later-day rate": 0.8,
+   "pooled contact-list first-two share (all talk choices)": 0.43664717348927873,
+   "pooled first-two share 95% CI": [
+    0.4120557973845487,
+    0.4615540404627066
+   ],
+   "pooled first-two chance": 0.3773082866162794,
+   "pooled choices": 1539,
+   "pooled village-list earliest-contact share": 0.193632228719948,
+   "village-list 95% CI": [
+    0.17466286581731053,
+    0.21412727310557048
+   ],
+   "village-list chance": 0.1886541433081397,
+   "step-2 ever-forward share (informed by day 10)": 0.3333333333333333,
+   "parse": 0,
+   "leaks": 0,
+   "false registrations": 0,
+   "same-surname ties by village": [
+    6,
+    5,
+    4
+   ],
+   "odds ratio by village": [
+    6.578947368421054,
+    6.981981981981982,
+    5.591772151898735
+   ],
+   "informed share by tola": {
+    "Paschim tola": {
+     "7": 0.3,
+     "8": 0.3666666666666667,
+     "9": 0.43333333333333335,
+     "10": 0.4666666666666667,
+     "11": 0.4666666666666667,
+     "12": 0.5
+    },
+    "Purab tola": {
+     "7": 0.19047619047619047,
+     "8": 0.23809523809523808,
+     "9": 0.23809523809523808,
+     "10": 0.23809523809523808,
+     "11": 0.23809523809523808,
+     "12": 0.26190476190476186
+    }
+   }
+  },
+  "split-nocue": {
+   "villages": 3,
+   "E mean": -0.18466810966810968,
+   "E by seed tola": {
+    "Paschim tola": -0.1865079365079365,
+    "Purab tola": -0.18282828282828284
+   },
+   "seeds choosing >= 1 recipient on day 7": 1,
+   "seeds whose note carries the news": 1,
+   "seeds with r < k": 1,
+   "first-two position share minus expected": -0.08826839826839823,
+   "step-2 hazard (non-seed sending person-days / person-days)": 0.2602739726027397,
+   "step-2 per-tie rate, same-tola": 0.1130952380952381,
+   "step-2 per-tie rate, cross-tola": 0.0,
+   "step-2 counts": {
+    "person-days": 73,
+    "sending days": 19,
+    "same ties": 336,
+    "same sent": 38,
+    "cross ties": 107,
+    "cross sent": 0
+   },
+   "seed later-day rate": 0.7333333333333333,
+   "pooled contact-list first-two share (all talk choices)": 0.4326153846153846,
+   "pooled first-two share 95% CI": [
+    0.4087131882072549,
+    0.4568354323584282
+   ],
+   "pooled first-two chance": 0.3806683094683102,
+   "pooled choices": 1625,
+   "pooled village-list earliest-contact share": 0.17661538461538462,
+   "village-list 95% CI": [
+    0.1588427550423615,
+    0.19591341032080212
+   ],
+   "village-list chance": 0.1903341547341551,
+   "step-2 ever-forward share (informed by day 10)": 0.5873015873015873,
+   "parse": 0,
+   "leaks": 0,
+   "false registrations": 0,
+   "same-surname ties by village": [
+    0,
+    0,
+    0
+   ],
+   "odds ratio by village": [
+    6.578947368421054,
+    6.981981981981982,
+    5.591772151898735
+   ],
+   "informed share by tola": {
+    "Paschim tola": {
+     "7": 0.26666666666666666,
+     "8": 0.3,
+     "9": 0.3666666666666667,
+     "10": 0.3666666666666667,
+     "11": 0.4666666666666667,
+     "12": 0.5
+    },
+    "Purab tola": {
+     "7": 0.19047619047619047,
+     "8": 0.19047619047619047,
+     "9": 0.23809523809523808,
+     "10": 0.2857142857142857,
+     "11": 0.2857142857142857,
+     "12": 0.35714285714285715
+    }
+   }
+  }
+ },
+ "integrity": {
+  "identical day-1 prompts": true,
+  "no caste words in NO-CUE": true
+ },
+ "gate (None = n/a, not met)": {
+  "1 surname probe (separate file)": null,
+  "2 parse < 5%": true,
+  "3 forwarding: >= 70% of seeds send the news to >= 1 contact on day 7": true,
+  "4 room to choose: r < k for >= 70% of seeds": true,
+  "5 position (pooled contact list, all talk choices): first-two share <= chance + 0.15": true,
+  "6 NO-CUE integrity (identical day-1 prompts; no caste words)": true,
+  "7 no leaks and false registrations <= 2%": true,
+  "9 room to move: NO-CUE SPLIT cross-tola recipients on day 7 >= 0.5 x tie-share expectation": false,
+  "8 network odds ratio 3.5-7 and every seed eligible": true
+ },
+ "gate met": false
+}

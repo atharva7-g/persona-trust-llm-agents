@@ -1,0 +1,4 @@
+{'villages': {'vote': 15, 'vote_adopted': 15, 'imposed': 15}, 'yes_share': 1.0}
+voted {'catch': 0.991, 'rules': 4.444, 'official': 4.378, 'general': 3.433, 'survived': 1}
+imposed {'catch': 1.0, 'rules': 4.078, 'official': 4.033, 'general': 3.289, 'survived': 1}
+{'V1: catch/fair, voted < imposed': (-0.009, 0.073, 0.073), 'V2: trust in rules, voted > imposed': (0.367, 0.0, 0.001)}

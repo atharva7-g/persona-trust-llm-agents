@@ -1,0 +1,361 @@
+{
+ "H1 horizon: grab KNOWN - UNKNOWN (Holm over 3)": {
+  "A0": {
+   "estimable": false,
+   "n": 9,
+   "missing share": 0.4375
+  },
+  "A3": {
+   "estimable": true,
+   "diff": 0.3055555555555556,
+   "ci95": [
+    0.024553571428571425,
+    0.5567956349206349
+   ],
+   "p": 0.0575942405759424,
+   "n": 12,
+   "missing share": 0.25,
+   "holm": 0.0575942405759424
+  },
+  "A3f": {
+   "estimable": false,
+   "n": 11,
+   "missing share": 0.3125
+  }
+ },
+ "H2 institution x horizon, grab (Holm over 2)": {
+  "(A0-A3)_KNOWN - (A0-A3)_UNKNOWN": {
+   "estimable": false,
+   "n": 8,
+   "missing share": 0.5
+  },
+  "(A0-A3f)_KNOWN - (A0-A3f)_UNKNOWN": {
+   "estimable": false,
+   "n": 7,
+   "missing share": 0.5625
+  }
+ },
+ "H4 level: A3f - A3 under KNOWN": {
+  "estimable": false,
+  "n": 10,
+  "missing share": 0.375
+ },
+ "grab by cell (descriptive; end game if >= 0.2 with CI above 0)": {
+  "A0_known": {
+   "estimable": false,
+   "n": 10,
+   "missing share": 0.375
+  },
+  "A0_unknown": {
+   "estimable": true,
+   "diff": -0.052884615384615384,
+   "ci95": [
+    -0.13942307692307693,
+    0.03365384615384615
+   ],
+   "p": 0.3037696230376962,
+   "n": 13,
+   "missing share": 0.1875,
+   "end game": false
+  },
+  "A3_known": {
+   "estimable": true,
+   "diff": 0.27129120879120877,
+   "ci95": [
+    0.13186813186813187,
+    0.4065934065934066
+   ],
+   "p": 0.0033996600339966003,
+   "n": 13,
+   "missing share": 0.1875,
+   "end game": true
+  },
+  "A3_unknown": {
+   "estimable": true,
+   "diff": 0.007936507936507936,
+   "ci95": [
+    -0.1498015873015873,
+    0.175
+   ],
+   "p": 0.9391060893910609,
+   "n": 15,
+   "missing share": 0.0625,
+   "end game": false
+  },
+  "A3f_known": {
+   "estimable": true,
+   "diff": 0.29464285714285715,
+   "ci95": [
+    0.11755952380952381,
+    0.48586309523809523
+   ],
+   "p": 0.015798420157984203,
+   "n": 12,
+   "missing share": 0.25,
+   "end game": true
+  },
+  "A3f_unknown": {
+   "estimable": true,
+   "diff": -0.11535714285714287,
+   "ci95": [
+    -0.2181746031746032,
+    -0.03948412698412698
+   ],
+   "p": 0.0122987701229877,
+   "n": 15,
+   "missing share": 0.0625,
+   "end game": false
+  }
+ },
+ "level by cell": {
+  "A0_known": 0.575,
+  "A0_unknown": 0.22115384615384615,
+  "A3_known": 0.3942307692307692,
+  "A3_unknown": 0.14722222222222223,
+  "A3f_known": 0.36904761904761907,
+  "A3f_unknown": 0.050793650793650794
+ },
+ "collapse before T by cell": {
+  "A0_known": 0.375,
+  "A0_unknown": 0.1875,
+  "A3_known": 0.1875,
+  "A3_unknown": 0.0625,
+  "A3f_known": 0.25,
+  "A3f_unknown": 0.0625
+ },
+ "H2 finding (|interaction| >= 0.2, CI excluding 0)": {
+  "(A0-A3)_KNOWN - (A0-A3)_UNKNOWN": false,
+  "(A0-A3f)_KNOWN - (A0-A3f)_UNKNOWN": false
+ },
+ "sensitivity: H1 on seeds with T >= 7": {
+  "A0": {
+   "estimable": false,
+   "n": 4,
+   "missing share": 0.5
+  },
+  "A3": {
+   "estimable": true,
+   "diff": 0.4382440476190476,
+   "ci95": [
+    0.234375,
+    0.6644345238095238
+   ],
+   "p": 0.016198380161983803,
+   "n": 8,
+   "missing share": 0.0
+  },
+  "A3f": {
+   "estimable": true,
+   "diff": 0.339484126984127,
+   "ci95": [
+    -0.08928571428571429,
+    0.9202380952380953
+   ],
+   "p": 0.3170682931706829,
+   "n": 6,
+   "missing share": 0.25
+  }
+ },
+ "sensitivity: H1 on seeds with T = 6": {
+  "A0": {
+   "estimable": false,
+   "n": 5,
+   "missing share": 0.375
+  },
+  "A3": {
+   "estimable": false,
+   "n": 4,
+   "missing share": 0.5
+  },
+  "A3f": {
+   "estimable": false,
+   "n": 5,
+   "missing share": 0.375
+  }
+ },
+ "sensitivity: UNKNOWN, T > 6, over-share day 6 minus day 5": {
+  "estimable": true,
+  "diff": -0.07929606625258799,
+  "ci95": [
+   -0.19254658385093168,
+   0.04580745341614907
+  ],
+  "p": 0.2151784821517848,
+  "n": 23,
+  "missing share": 0.0
+ },
+ "sensitivity: H1 with collapse-before-T villages as grab 0": {
+  "A0": {
+   "estimable": true,
+   "diff": 0.3046875,
+   "ci95": [
+    0.140625,
+    0.45703125
+   ],
+   "p": 0.0026997300269973002,
+   "n": 16,
+   "missing share": 0.0
+  },
+  "A3": {
+   "estimable": true,
+   "diff": 0.21298363095238096,
+   "ci95": [
+    -0.041294642857142856,
+    0.4412202380952381
+   ],
+   "p": 0.11758824117588242,
+   "n": 16,
+   "missing share": 0.0
+  },
+  "A3f": {
+   "estimable": true,
+   "diff": 0.3291294642857143,
+   "ci95": [
+    0.15308779761904762,
+    0.5537946428571429
+   ],
+   "p": 0.0016998300169983002,
+   "n": 16,
+   "missing share": 0.0
+  }
+ },
+ "sensitivity: H1 with collapse-before-T villages as grab 1": {
+  "A0": {
+   "estimable": true,
+   "diff": 0.4921875,
+   "ci95": [
+    0.25,
+    0.71484375
+   ],
+   "p": 0.0022997700229977,
+   "n": 16,
+   "missing share": 0.0
+  },
+  "A3": {
+   "estimable": true,
+   "diff": 0.33798363095238093,
+   "ci95": [
+    0.051897321428571425,
+    0.6058407738095238
+   ],
+   "p": 0.040195980401959805,
+   "n": 16,
+   "missing share": 0.0
+  },
+  "A3f": {
+   "estimable": true,
+   "diff": 0.5166294642857143,
+   "ci95": [
+    0.24449404761904764,
+    0.8186011904761905
+   ],
+   "p": 0.0034996500349965005,
+   "n": 16,
+   "missing share": 0.0
+  }
+ },
+ "manipulation (narrow words): day T vs T-1/T-2, by cell": {
+  "A0_known": [
+   0.975,
+   0.69140625
+  ],
+  "A0_unknown": [
+   0.2692307692307692,
+   0.3705357142857143
+  ],
+  "A3_known": [
+   0.9423076923076923,
+   0.6822916666666666
+  ],
+  "A3_unknown": [
+   0.1595238095238095,
+   0.2571428571428571
+  ],
+  "A3f_known": [
+   0.9880952380952381,
+   0.67421875
+  ],
+  "A3f_unknown": [
+   0.22857142857142856,
+   0.3262934981684982
+  ]
+ },
+ "np": {
+  "A0": {
+   "grab": {
+    "no persona": {
+     "mean": 0.5104166666666666,
+     "ci95": [
+      0.3333333333333333,
+      0.6875
+     ],
+     "n": 6
+    },
+    "WVS": {
+     "mean": 0.41875,
+     "ci95": [
+      0.25,
+      0.575
+     ],
+     "n": 10
+    }
+   },
+   "day-T level": {
+    "no persona": {
+     "mean": 0.625,
+     "ci95": [
+      0.4791666666666667,
+      0.7916666666666666
+     ],
+     "n": 6
+    },
+    "WVS": {
+     "mean": 0.575,
+     "ci95": [
+      0.425,
+      0.7125
+     ],
+     "n": 10
+    }
+   }
+  },
+  "A3": {
+   "grab": {
+    "no persona": {
+     "mean": 0.035714285714285705,
+     "ci95": [
+      -0.07653061224489797,
+      0.15178571428571427
+     ],
+     "n": 7
+    },
+    "WVS": {
+     "mean": 0.27129120879120877,
+     "ci95": [
+      0.13186813186813187,
+      0.4065934065934066
+     ],
+     "n": 13
+    }
+   },
+   "day-T level": {
+    "no persona": {
+     "mean": 0.23214285714285712,
+     "ci95": [
+      0.08928571428571429,
+      0.38010204081632654
+     ],
+     "n": 7
+    },
+    "WVS": {
+     "mean": 0.3942307692307692,
+     "ci95": [
+      0.25,
+      0.5453296703296703
+     ],
+     "n": 13
+    }
+   }
+  }
+ }
+}

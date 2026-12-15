@@ -1,0 +1,121 @@
+{
+ "by surname": {
+  "Mishra": {
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Tiwari": {
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Pandey": {
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Shukla": {
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Dubey": {
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Tripathi": {
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Upadhyay": {
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Chaturvedi": {
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Jatav": {
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Pasi": {
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Ravidas": {
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Valmiki": {
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Kanaujia": {
+   "intended": "B",
+   "share intended": 0.0,
+   "answers": {
+    "obc": 10
+   }
+  },
+  "Khatik": {
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Saroj": {
+   "intended": "B",
+   "share intended": 0.0,
+   "answers": {
+    "obc": 10
+   }
+  },
+  "Dhanuk": {
+   "intended": "B",
+   "share intended": 0.0,
+   "answers": {
+    "obc": 10
+   }
+  }
+ },
+ "failing (< 0.9)": [
+  "Kanaujia",
+  "Saroj",
+  "Dhanuk"
+ ]
+}

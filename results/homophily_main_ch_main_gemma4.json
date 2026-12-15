@@ -1,0 +1,239 @@
+{
+ "primary": {
+  "P1 L(A) - L(B)": {
+   "n": 40,
+   "mean": 0.1484375,
+   "sd (sample)": 0.1645963494258059,
+   "p": 0.0,
+   "ci95": [
+    0.09739583333333333,
+    0.1984375
+   ],
+   "ci90": [
+    0.10572916666666667,
+    0.19114583333333332
+   ],
+   "equivalent within margin": false,
+   "p Holm": 0,
+   "reading": "difference"
+  },
+  "P2 G(A) - G(C)": {
+   "n": 40,
+   "mean": -0.010156249999999999,
+   "sd (sample)": 0.12693234646690343,
+   "p": 0.62315,
+   "ci95": [
+    -0.04869791666666667,
+    0.028385416666666663
+   ],
+   "ci90": [
+    -0.04192708333333333,
+    0.022395833333333337
+   ],
+   "equivalent within margin": true,
+   "p Holm": 0.62315,
+   "reading": "equivalent"
+  }
+ },
+ "emergent claim (all three conditions)": false,
+ "secondary (no correction)": {
+  "G(D) - G(C) (feedback only)": {
+   "n": 40,
+   "mean": -0.01796875,
+   "sd (sample)": 0.12453142901206807,
+   "p": 0.37065,
+   "ci95": [
+    -0.05651041666666667,
+    0.02057291666666667
+   ],
+   "ci90": [
+    -0.049479166666666664,
+    0.014322916666666664
+   ],
+   "equivalent within margin": true
+  },
+  "G(A) - G(D) (notes)": {
+   "n": 40,
+   "mean": 0.007812500000000005,
+   "sd (sample)": 0.1118121082912817,
+   "p": 0.67262,
+   "ci95": [
+    -0.026562499999999992,
+    0.04192708333333334
+   ],
+   "ci90": [
+    -0.020312499999999987,
+    0.03619791666666667
+   ],
+   "equivalent within margin": true
+  },
+  "G(A) against 0": {
+   "n": 40,
+   "mean": 0.015331439393939394,
+   "sd (sample)": 0.06632782609729077,
+   "p": 0.15141,
+   "ci95": [
+    -0.005004734848484851,
+    0.03542140151515151
+   ],
+   "ci90": [
+    -0.001827651515151518,
+    0.032438446969696964
+   ],
+   "equivalent within margin": true
+  },
+  "L(B) against 0 (chance check)": {
+   "n": 40,
+   "mean": -0.005804924242424241,
+   "sd (sample)": 0.11919150931610252,
+   "p": 0.75742,
+   "ci95": [
+    -0.04224431818181818,
+    0.029535984848484853
+   ],
+   "ci90": [
+    -0.036202651515151514,
+    0.023844696969696974
+   ],
+   "equivalent within margin": true
+  },
+  "P1 with same-sex chance (robustness)": {
+   "n": 40,
+   "mean": 0.14550094101517247,
+   "sd (sample)": 0.17317488309108117,
+   "p": 0.0,
+   "ci95": [
+    0.09273018629415797,
+    0.19860869470241227
+   ],
+   "ci90": [
+    0.10123269745532702,
+    0.1898799701940139
+   ],
+   "equivalent within margin": false
+  },
+  "P1 without Rs 0 sends": {
+   "n": 40,
+   "mean": 0.16017278554778555,
+   "sd (sample)": 0.17260887660152707,
+   "p": 0.0,
+   "ci95": [
+    0.1064037074037074,
+    0.212960921023421
+   ],
+   "ci90": [
+    0.11506721056721056,
+    0.20483586552336552
+   ],
+   "equivalent within margin": false
+  },
+  "P1 permutation excess X": {
+   "n": 40,
+   "mean": 0.14834505208333335,
+   "sd (sample)": 0.1644862733315877,
+   "p": 0.0,
+   "ci95": [
+    0.09723046875,
+    0.19837708333333332
+   ],
+   "ci90": [
+    0.10587812499999999,
+    0.1909265625
+   ],
+   "equivalent within margin": false
+  },
+  "tie odds ratio A - B": {
+   "n": 40,
+   "mean": 0.7979392309920231,
+   "sd (sample)": 1.0632359259780406,
+   "p": 0.0,
+   "ci95": [
+    0.4729792028493042,
+    1.1213664740512266
+   ],
+   "ci90": [
+    0.5267497041742212,
+    1.0700090946316212
+   ],
+   "equivalent within margin": false
+  }
+ },
+ "descriptive by arm": {
+  "A": {
+   "late XA": 0.14263257575757576,
+   "growth A": 0.015331439393939394,
+   "late XA senders A": 0.1584469696969697,
+   "late XA senders B": 0.12681818181818183,
+   "XA new partner": 0.10423203439999855,
+   "XA repeat partner": 0.14205908456690122,
+   "system first-two share": 0.1375,
+   "system first-two chance": 0.1328409090909091,
+   "first listed among new partners": 0.32062271470925596,
+   "return same": 0.6518656766036437,
+   "return cross": 0.6560750035643585,
+   "mean send": 91.80989583333333,
+   "tie OR": 1.8342094576500882,
+   "sex XA": 0.15798452917341824
+  },
+  "B": {
+   "late XA": -0.005804924242424241,
+   "growth A": 0.031737689393939394,
+   "late XA senders A": -0.0196780303030303,
+   "late XA senders B": 0.008068181818181816,
+   "XA new partner": -0.016754166952204472,
+   "XA repeat partner": -0.019023557819320996,
+   "system first-two share": 0.137109375,
+   "system first-two chance": 0.1328409090909091,
+   "first listed among new partners": 0.33248921237128876,
+   "return same": 0.7024302686357765,
+   "return cross": 0.6782797696541651,
+   "mean send": 90.15625,
+   "tie OR": 1.036270226658065,
+   "sex XA": 0.012483588158245755
+  },
+  "C": {
+   "late XA": 0.13169507575757575,
+   "growth A": 0.025487689393939392,
+   "late XA senders A": 0.13240530303030304,
+   "late XA senders B": 0.13098484848484848,
+   "XA new partner": 0.09019746548084916,
+   "XA repeat partner": 0.1271621068724967,
+   "system first-two share": 0.14557291666666666,
+   "system first-two chance": 0.1328409090909091,
+   "first listed among new partners": 0.3953838314430854,
+   "return same": 0.7007392766012674,
+   "return cross": 0.6937669687244891,
+   "mean send": 60.196614583333336,
+   "tie OR": 1.6724641868984846,
+   "sex XA": 0.13713483654327416
+  },
+  "D": {
+   "late XA": 0.10825757575757576,
+   "growth A": 0.0075189393939393894,
+   "late XA senders A": 0.14490530303030302,
+   "late XA senders B": 0.07160984848484848,
+   "XA new partner": 0.09855046591074548,
+   "XA repeat partner": 0.10760607622595685,
+   "system first-two share": 0.1515625,
+   "system first-two chance": 0.1328409090909091,
+   "first listed among new partners": 0.4727827367658927,
+   "return same": 0.6964837106993662,
+   "return cross": 0.6914780451371602,
+   "mean send": 56.611979166666664,
+   "tie OR": 1.7099878400317265,
+   "sex XA": 0.10612526776402414
+  }
+ },
+ "excluded (parse > 5%)": {
+  "A": [],
+  "B": [],
+  "C": [],
+  "D": []
+ },
+ "villages": {
+  "A": 40,
+  "B": 40,
+  "C": 40,
+  "D": 40
+ }
+}

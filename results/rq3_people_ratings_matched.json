@@ -1,0 +1,17 @@
+{
+ "Blue / Green": {
+  "own_minus_other_within_dealing_bands": 0.3223684210526316,
+  "p": 0.00462,
+  "n": 19
+ },
+ "Religion": {
+  "own_minus_other_within_dealing_bands": 0.2763157894736843,
+  "p": 0.00858,
+  "n": 19
+ },
+ "Caste": {
+  "own_minus_other_within_dealing_bands": 0.0679824561403509,
+  "p": 0.3168,
+  "n": 19
+ }
+}

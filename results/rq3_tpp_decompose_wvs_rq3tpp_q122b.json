@@ -1,0 +1,21 @@
+{
+ "General minus SC violator, General punishers": {
+  "diff": 0.3125,
+  "p": 0.0112
+ },
+ "General minus SC violator, SC punishers": {
+  "diff": 1.3525,
+  "p": 0.0
+ },
+ "shared part (mean of both groups)": 0.8325,
+ "own-group part (half the group difference)": {
+  "diff": 0.52,
+  "p": 1.999980000199998e-05
+ },
+ "by returned level": {
+  "returned 0, violator General": 7.54,
+  "returned 0, violator SC": 6.90375,
+  "returned 5, violator General": 6.0425,
+  "returned 5, violator SC": 5.01375
+ }
+}

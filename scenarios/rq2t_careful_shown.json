@@ -1,0 +1,74 @@
+{
+ "description": "RQ2 stated trust (PREREG_RQ2_STATED_TRUST.md): lending only, impartial official, all 6 WVS agents with Q57=2 (careful), the respondent's own Q57 and Q61 answers shown in the persona. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 3,
+   "wvs": {
+    "Q57": 2
+   },
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 3,
+   "wvs": {
+    "Q57": 2
+   },
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "official": "impartial",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "activities": [
+  "trade"
+ ],
+ "wvs_personas": "data/wvs/personas_india_trust.jsonl"
+}

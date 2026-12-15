@@ -1,0 +1,86 @@
+{
+ "Nemotron, story personas": {
+  "partial": {
+   "gap": 0.030498565892620143,
+   "p": 0.5,
+   "n": 5
+  },
+  "impartial (placebo)": {
+   "gap": 0.42655372866004065,
+   "p": 0.03125,
+   "n": 5
+  }
+ },
+ "Haiku, survey personas": {
+  "partial": {
+   "gap": 0.0,
+   "p": 0.625,
+   "n": 5
+  },
+  "impartial (placebo)": {
+   "gap": 0.011809315516293028,
+   "p": 0.375,
+   "n": 5
+  }
+ },
+ "Qwen, survey personas": {
+  "partial": {
+   "gap": 0.001575314842837942,
+   "p": 0.39208984375,
+   "n": 15
+  },
+  "impartial (placebo)": {
+   "gap": -0.001620708609944573,
+   "p": 0.59716796875,
+   "n": 15
+  }
+ },
+ "Qwen, no persona": {
+  "partial": {
+   "gap": -0.00763970915327924,
+   "p": 0.830078125,
+   "n": 10
+  },
+  "impartial (placebo)": {
+   "gap": -0.006958124329876847,
+   "p": 0.796875,
+   "n": 10
+  }
+ },
+ "Qwen, new wording": {
+  "partial": {
+   "gap": -0.0011111111111111072,
+   "p": 1.0,
+   "n": 10
+  },
+  "impartial (placebo)": {
+   "gap": 0.0012698412698412763,
+   "p": 0.5,
+   "n": 10
+  }
+ },
+ "Qwen, record of official": {
+  "partial": {
+   "gap": -0.001175989758709839,
+   "p": 0.5859375,
+   "n": 10
+  },
+  "impartial (placebo)": {
+   "gap": 0.010183150183150158,
+   "p": 0.0625,
+   "n": 10
+  }
+ },
+ "Qwen pooled": {
+  "partial": {
+   "gap": -0.001680852835298505,
+   "p": 0.71867,
+   "n": 45
+  },
+  "impartial": {
+   "gap": 0.0004586231573772729,
+   "p": 0.44478,
+   "n": 45
+  }
+ }
+}

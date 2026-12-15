@@ -1,0 +1,9 @@
+130 runs to do (0 complete) -> results/exp2_v3/qwen2.5_7b.jsonl
+20/130 runs done
+40/130 runs done
+60/130 runs done
+80/130 runs done
+100/130 runs done
+120/130 runs done
+130/130 runs done
+usage this run: {'calls': 1300, 'prompt_tokens': 831875, 'completion_tokens': 88281, 'cost_usd': 0.0}

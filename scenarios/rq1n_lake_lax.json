@@ -1,0 +1,84 @@
+{
+ "description": "RQ1 lake only on Nemotron (PREREG_RQ1_LAKE_NEMOTRON.md), lax official: the RQ1 rule-maker village with story personas (no WVS data), fishing every day, no lending, notes to anyone.",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 1,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "official": "lax",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "activities": [
+  "fish"
+ ],
+ "talk_to": "anyone"
+}

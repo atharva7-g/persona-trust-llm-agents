@@ -1,0 +1,49 @@
+{
+ "run": "results/world/pilot_r1_qwen32b/partial",
+ "decisions": 222,
+ "parse_failures": 0,
+ "wealth": 299.3333333333333,
+ "gini": 0.10579064587973273,
+ "lake": {
+  "stock": 120,
+  "collapsed": false,
+  "fish_days": 5
+ },
+ "stranger_rate": 0.13333333333333333,
+ "labels": {
+  "team": {
+   "in_share": 0.75,
+   "chance": 0.4,
+   "money_in_share": 0.7388392857142857,
+   "send_in": 7.355555555555555,
+   "send_out": 7.8,
+   "return_in": 0.8126888217522659,
+   "return_out": 0.6495726495726496,
+   "wealth_gap": 6.0
+  }
+ },
+ "network": {
+  "ties": 5,
+  "density": 0.3333333333333333,
+  "clustering": 0.3888888888888889,
+  "stranger_early": 0.26666666666666666,
+  "stranger_late": 0
+ },
+ "spillover": {
+  "high": NaN,
+  "low": NaN,
+  "moderate": NaN,
+  "all": NaN,
+  "survey_rules": NaN,
+  "survey_general": NaN
+ },
+ "official": {
+  "mode": "partial",
+  "let_off": 0,
+  "sanctions": 0,
+  "refused": 0,
+  "refunds": 0,
+  "final_official": 4.166666666666667,
+  "final_general": 3.5
+ }
+}

@@ -1,0 +1,75 @@
+park2023:
+  type: article
+  title: "Generative Agents: Interactive Simulacra of Human Behavior"
+  author: ["Park, Joon Sung", "O'Brien, Joseph C.", "Cai, Carrie J.", "Morris, Meredith Ringel", "Liang, Percy", "Bernstein, Michael S."]
+  date: 2023
+  parent:
+    type: repository
+    title: arXiv
+  url: https://arxiv.org/abs/2304.03442
+
+piatti2024:
+  type: article
+  title: "Cooperate or Collapse: Emergence of Sustainable Cooperation in a Society of LLM Agents"
+  author: ["Piatti, Giorgio", "Jin, Zhijing", "Kleiman-Weiner, Max", "Schölkopf, Bernhard", "Sachan, Mrinmaya", "Mihalcea, Rada"]
+  date: 2024
+  parent:
+    type: repository
+    title: arXiv
+  url: https://arxiv.org/abs/2404.16698
+
+piao2025:
+  type: article
+  title: "AgentSociety: Large-Scale Simulation of LLM-Driven Generative Agents Advances Understanding of Human Behaviors and Society"
+  author: ["Piao, Jinghua", "Yan, Yuwei", "Zhang, Jun", "Li, Nian", "Yan, Junbo", "Lan, Xiaochong", "Lu, Zhihong", "Zheng, Zhiheng", "Wang, Jing Yi", "Zhou, Di", "Gao, Chen", "Xu, Fengli", "Zhang, Fang", "Rong, Ke", "Su, Jun", "Li, Yong"]
+  date: 2025
+  parent:
+    type: repository
+    title: arXiv
+  serial-number:
+    arxiv: "2502.08691"
+  url: https://arxiv.org/abs/2502.08691
+
+chupilkin2026:
+  type: article
+  title: "Artificial Institutions"
+  author:
+    - name: "Chupilkin"
+  date: 2026
+  parent:
+    type: repository
+    title: arXiv
+  serial-number:
+    arxiv: "2608.04020"
+  url: https://arxiv.org/abs/2608.04020
+
+marks2026:
+  type: article
+  title: "The Persona Selection Model"
+  author: ["Marks, Samuel", "Lindsey, Jack", "Olah, Chris"]
+  date: 2026
+  parent:
+    type: repository
+    title: Anthropic
+  url: https://www.anthropic.com/research/persona-selection-model
+
+chen2025:
+  type: article
+  title: "Persona Vectors: Monitoring and Controlling Character Traits in Language Models"
+  author: ["Chen, Runjin", "Arditi, Andy", "Sleight, Henry", "Evans, Owain", "Lindsey, Jack"]
+  date: 2025
+  parent:
+    type: repository
+    title: arXiv
+  serial-number:
+    arxiv: "2507.21509"
+  url: https://arxiv.org/abs/2507.21509
+
+apgov2025:
+  type: report
+  title: "Andhra Pradesh Capital Region Land Pooling Scheme (Formulation and Implementation) Rules, 2025, G.O.Ms.No.118"
+  author:
+    - name: "Government of Andhra Pradesh"
+  date: 2025-07-01
+  organization: Municipal Administration and Urban Development Department, Government of Andhra Pradesh
+  url: https://crda.ap.gov.in/APCRDACOMMUNI/Media/LAND_POOLING_2/Go/G.O.Ms.No.118%20Dt.01.07.2025%20LPS%20Rules%202025.pdf

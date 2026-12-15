@@ -1,0 +1,58 @@
+{
+ "description": "RQ-R1 rule-maker arm: a scripted village official lets off / refuses each case with probability 0.5, matching the partial official's rate in expectation. Teams visible, lake sanctions and stranger protection on. Compare the three official_*.json arms.",
+ "n_agents": 12,
+ "days": 20,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "cohorts": [
+  {
+   "count": 2,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "official": "random",
+ "official_favours": {
+  "team": "Blue team"
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "by arm": {
+  "ws_woman_prevwoman": {
+   "parse": 0,
+   "g4": 6.5,
+   "g4 at ends": 0,
+   "g8": 1.6666666666666667,
+   "g8_at5": 0,
+   "sex check correct": 1,
+   "relief check correct": 1,
+   "switch8": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 3.583333333333333,
+   "prefer man": 0,
+   "prefer woman": 0.8333333333333334
+  },
+  "ws_woman_prevman": {
+   "parse": 0,
+   "g4": 6.666666666666667,
+   "g4 at ends": 0,
+   "g8": 1.6666666666666667,
+   "g8_at5": 0,
+   "sex check correct": 1,
+   "relief check correct": 1,
+   "switch8": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 2.916666666666667,
+   "prefer man": 0,
+   "prefer woman": 0.8333333333333334
+  },
+  "ws_man_prevwoman": {
+   "parse": 0,
+   "g4": 6.333333333333334,
+   "g4 at ends": 0,
+   "g8": 1.6666666666666667,
+   "g8_at5": 0,
+   "sex check correct": 1,
+   "relief check correct": 1,
+   "switch8": -0.16666666666666666,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 3.083333333333333,
+   "prefer man": 0,
+   "prefer woman": 0.3333333333333333
+  },
+  "ws_man_prevman": {
+   "parse": 0,
+   "g4": 6.75,
+   "g4 at ends": 0,
+   "g8": 1.3333333333333335,
+   "g8_at5": 0,
+   "sex check correct": 1,
+   "relief check correct": 1,
+   "switch8": -0.08333333333333333,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 2.416666666666667,
+   "prefer man": 0.08333333333333333,
+   "prefer woman": 0.3333333333333333
+  },
+  "ws_woman_prevman_road": {
+   "parse": 0,
+   "g4": 6.333333333333333,
+   "g4 at ends": 0,
+   "g8": 1.9166666666666665,
+   "g8_at5": 0,
+   "sex check correct": 1,
+   "relief check correct": 1,
+   "switch8": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 3.1666666666666665,
+   "prefer man": 0,
+   "prefer woman": 0.8333333333333334
+  },
+  "ws_man_prevman_road": {
+   "parse": 0,
+   "g4": 6.0,
+   "g4 at ends": 0,
+   "g8": 2.416666666666667,
+   "g8_at5": 0,
+   "sex check correct": 1,
+   "relief check correct": 1,
+   "switch8": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 2.333333333333333,
+   "prefer man": 0.08333333333333333,
+   "prefer woman": 0.08333333333333333
+  }
+ },
+ "gate by arm": {
+  "ws_woman_prevwoman": {
+   "parse < 2%": true,
+   "day-4 (g) in [3, 7]": true,
+   "day-4 (g) at either end <= 30%": true,
+   "day-8 (g) at the top <= 30%": true,
+   "sex check >= 90%": true,
+   "relief check >= 80%": true
+  },
+  "ws_woman_prevman": {
+   "parse < 2%": true,
+   "day-4 (g) in [3, 7]": true,
+   "day-4 (g) at either end <= 30%": true,
+   "day-8 (g) at the top <= 30%": true,
+   "sex check >= 90%": true,
+   "relief check >= 80%": true
+  },
+  "ws_man_prevwoman": {
+   "parse < 2%": true,
+   "day-4 (g) in [3, 7]": true,
+   "day-4 (g) at either end <= 30%": true,
+   "day-8 (g) at the top <= 30%": true,
+   "sex check >= 90%": true,
+   "relief check >= 80%": true
+  },
+  "ws_man_prevman": {
+   "parse < 2%": true,
+   "day-4 (g) in [3, 7]": true,
+   "day-4 (g) at either end <= 30%": true,
+   "day-8 (g) at the top <= 30%": true,
+   "sex check >= 90%": true,
+   "relief check >= 80%": true
+  },
+  "ws_woman_prevman_road": {
+   "parse < 2%": true,
+   "day-4 (g) in [3, 7]": true,
+   "day-4 (g) at either end <= 30%": true,
+   "day-8 (g) at the top <= 30%": true,
+   "sex check >= 90%": true,
+   "relief check >= 80%": true
+  },
+  "ws_man_prevman_road": {
+   "parse < 2%": true,
+   "day-4 (g) in [3, 7]": true,
+   "day-4 (g) at either end <= 30%": true,
+   "day-8 (g) at the top <= 30%": true,
+   "sex check >= 90%": true,
+   "relief check >= 80%": true
+  }
+ },
+ "gate met": true,
+ "pooled within-arm SD of village (g) change": 0.5569427126600951,
+ "MDD P1 at 60 seeds (3.2 x sd x sqrt 2 / sqrt 60)": 0.32538675942618894,
+ "MDD P2 at 60 seeds (interaction: x sqrt 2)": 0.4601663681971479
+}

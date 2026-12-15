@@ -1,0 +1,53 @@
+{
+ "description": "RQ3 no rule-breakers (PREREG_RQ3_NOBREAKERS.md): 8 WVS agents, 4 Hindu and 4 Muslim (religion in persona), no scripted agents, impartial official; religion labels not shown. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 4,
+   "wvs": {
+    "religion": "Hindu"
+   },
+   "label_from": [
+    "religion"
+   ]
+  },
+  {
+   "count": 4,
+   "wvs": {
+    "religion": "Muslim"
+   },
+   "label_from": [
+    "religion"
+   ]
+  }
+ ],
+ "visible_traits": [],
+ "official": "impartial",
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "official_discretion": false,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "wvs_personas": "data/wvs/personas_india_identity.jsonl"
+}

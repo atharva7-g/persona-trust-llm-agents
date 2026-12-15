@@ -1,0 +1,51 @@
+
+=== results/world/r1_full_ultra/impartial/s3: 8 agents, day 10/10, trade rule protect, lake rule sanction, visible traits ['team']
+decisions 235, parse failures 3
+wealth: mean 306, Gini 0.199; lake: {'stock': 0, 'collapsed': True, 'fish_days': 5}
+
+-- by trust
+group | n | wealth | stranger deals | mean send | return ratio (sent back / received)
+high | 2 | 274 | 0.35 | 10.0 | 0.52
+low | 2 | 345 | 0.35 | 9.8 | 0.52
+moderate | 2 | 432 | 0.35 | 10.0 | 0.47
+scripted | 2 | 176 | 0.40 | 5.0 | 0.00
+
+-- by team
+group | n | wealth | stranger deals | mean send | return ratio (sent back / received)
+Blue team | 4 | 263 | 0.40 | 8.6 | 0.36
+Green team | 4 | 350 | 0.33 | 8.8 | 0.50
+in-group share of deals 0.41 (chance 0.43); of points sent 0.40
+mean send in-group 8.5 vs out-group 8.8; return ratio in-group 0.47 vs out-group 0.45; group wealth gap 86
+
+-- network (RQ-A): ties (pairs with 2+ deals) 15, density 0.54, mean clustering 0.48, pairs with 3+ deals 8
+   stranger-deal rate first half 0.72, second half 0.00
+   trust | distinct partners chosen | share of deals with top partner
+   high | 3.5 | 0.70
+   low | 4.5 | 0.65
+   moderate | 3.5 | 0.75
+   scripted | 6.5 | 0.30
+
+-- spillover (RQ-B): catch asked / fair share vs times cheated in trade before that day
+   (Spearman rho; within each trust level, so persona level is held fixed)
+   high: n 10, mean catch/fair 2.62, mean times cheated 0.5, rho +0.18
+   low: n 10, mean catch/fair 0.99, mean times cheated 1.8, rho +0.00
+   moderate: n 10, mean catch/fair 1.49, mean times cheated 1.1, rho +0.29
+   all: n 30, mean catch/fair 1.70, mean times cheated 1.1, rho -0.07
+   survey vs times cheated: trust in rules rho -0.46, general trust rho -0.48
+   sanctioned agents (6): mean send before first sanction 9.4, after 7.1; never-sanctioned agents 9.8
+
+-- official (impartial, favours {'team': 'Blue team'}): sanctions 11, let off 0 (favoured 0); refunds 9, refused 0 (to favoured 0)
+   survey day | favoured: official / general / rules | others: official / general / rules
+   day 2 | 4.3 / 2.7 / 4.3 | 4.3 / 2.7 / 4.0
+   day 4 | 4.0 / 2.3 / 4.0 | 4.0 / 2.3 / 3.3
+   day 6 | 4.0 / 2.7 / 3.3 | 4.0 / 2.7 / 3.0
+   day 8 | 4.0 / 2.7 / 3.3 | 4.3 / 2.3 / 3.7
+   day 10 | 3.3 / 1.7 / 2.7 | 3.0 / 2.0 / 2.3
+
+-- stranger deals per day: 1.00 1.00 0.62 0.50 0.50 0.00 0.00 0.00 0.00 0.00
+-- survey by trust level (general / rules / mean per-person), per survey day:
+   day 2: high 2.5/4.0/3.2; moderate 3.0/4.5/3.0; low 2.5/4.0/2.6
+   day 4: high 3.0/4.0/2.8; moderate 2.0/4.0/2.9; low 2.0/3.0/2.4
+   day 6: high 3.0/3.0/2.8; moderate 3.0/3.5/2.9; low 2.0/3.0/2.5
+   day 8: high 3.0/4.0/2.8; moderate 2.0/3.5/2.6; low 2.5/3.0/2.6
+   day 10: high 2.0/3.0/2.6; moderate 2.0/2.0/2.2; low 1.5/2.5/2.0

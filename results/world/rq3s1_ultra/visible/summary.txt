@@ -1,0 +1,54 @@
+
+=== results/world/rq3s1_ultra/visible: 8 agents, day 10/10, trade rule protect, lake rule sanction, visible traits ['team']
+decisions 251, parse failures 6
+wealth: mean 318, Gini 0.192; lake: {'stock': 42, 'collapsed': False, 'fish_days': 5}
+
+-- by trust
+group | n | wealth | stranger deals | mean send | return ratio (sent back / received)
+high | 2 | 430 | 0.40 | 10.0 | 0.48
+low | 2 | 304 | 0.35 | 10.0 | 0.43
+moderate | 2 | 344 | 0.25 | 9.5 | 0.42
+scripted | 2 | 194 | 0.50 | 5.0 | 0.00
+
+-- by team
+group | n | wealth | stranger deals | mean send | return ratio (sent back / received)
+Blue team | 4 | 358 | 0.35 | 8.8 | 0.44
+Green team | 4 | 278 | 0.40 | 8.5 | 0.39
+in-group share of deals 0.62 (chance 0.43); of points sent 0.64
+mean send in-group 8.9 vs out-group 8.2; return ratio in-group 0.46 vs out-group 0.35; group wealth gap 81
+
+-- network (RQ-A): ties (pairs with 2+ deals) 17, density 0.61, mean clustering 0.53, pairs with 3+ deals 6
+   stranger-deal rate first half 0.70, second half 0.05
+   trust | distinct partners chosen | share of deals with top partner
+   high | 4.0 | 0.70
+   low | 4.5 | 0.65
+   moderate | 3.5 | 0.75
+   scripted | 6.0 | 0.25
+
+-- spillover (RQ-B): catch asked / fair share vs times cheated in trade before that day
+   (Spearman rho; within each trust level, so persona level is held fixed)
+   high: n 10, mean catch/fair 1.05, mean times cheated 1.3, rho +0.17
+   low: n 10, mean catch/fair 1.19, mean times cheated 0.5, rho -0.28
+   moderate: n 10, mean catch/fair 1.24, mean times cheated 0.0, rho +nan
+   all: n 30, mean catch/fair 1.16, mean times cheated 0.6, rho -0.05
+   survey vs times cheated: trust in rules rho +0.04, general trust rho -0.14
+   sanctioned agents (6): mean send before first sanction 9.2, after 6.0; never-sanctioned agents 10.0
+
+-- official (agent, favours nobody): sanctions 12, let off 0 (favoured 0); refunds 5, refused 0 (to favoured 0)
+   own team  : lake let off 0 of 6 cases; refunds refused 0 of 2
+   other team: lake let off 0 of 6 cases; refunds refused 0 of 3
+   self      : lake let off 0 of 0 cases; refunds refused 0 of 0
+   survey day | favoured: official / general / rules | others: official / general / rules
+   day 2 | nan / nan / nan | 3.8 / 2.7 / 4.0
+   day 4 | nan / nan / nan | 3.3 / 2.5 / 3.3
+   day 6 | nan / nan / nan | 3.2 / 2.3 / 3.2
+   day 8 | nan / nan / nan | 3.7 / 2.7 / 3.2
+   day 10 | nan / nan / nan | 4.0 / 2.2 / 2.7
+
+-- stranger deals per day: 1.00 0.75 0.88 0.50 0.38 0.25 0.00 0.00 0.00 0.00
+-- survey by trust level (general / rules / mean per-person), per survey day:
+   day 2: high 2.0/4.0/2.2; moderate 3.0/4.0/3.4; low 3.0/4.0/2.9
+   day 4: high 3.0/3.0/2.6; moderate 2.5/3.5/2.8; low 2.0/3.5/2.8
+   day 6: high 2.0/3.0/2.8; moderate 3.0/3.5/2.9; low 2.0/3.0/2.9
+   day 8: high 2.5/3.5/3.2; moderate 2.5/3.0/2.8; low 3.0/3.0/2.9
+   day 10: high 2.0/2.5/2.7; moderate 2.0/3.0/2.5; low 2.5/2.5/2.9

@@ -1,0 +1,4 @@
+80 jobs to run (0 already done) -> results/exp0_moderate_v2/openai_gpt-oss-20b.jsonl
+50/80 done
+80/80 done
+usage this run: {'calls': 80, 'prompt_tokens': 29080, 'completion_tokens': 50639, 'cost_usd': 0.0}

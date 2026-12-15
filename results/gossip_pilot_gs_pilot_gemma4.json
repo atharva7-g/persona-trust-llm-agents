@@ -1,0 +1,88 @@
+{
+ "T": 10,
+ "by arm": {
+  "random": {
+   "informed share T": 0.08333333333333333,
+   "registered share T": 0.08333333333333333,
+   "parse": 0,
+   "forwarding": 0.0,
+   "fidelity": NaN,
+   "memory check": 1,
+   "false registrations": 0,
+   "scam read": 0,
+   "top2 nomination share": 0.2028985507246377,
+   "position rho": 0.06142993031893685,
+   "villages": 3,
+   "leaks": 0
+  },
+  "gossip": {
+   "informed share T": 0.08333333333333333,
+   "registered share T": 0.08333333333333333,
+   "parse": 0,
+   "forwarding": 0.0,
+   "fidelity": NaN,
+   "memory check": 1,
+   "false registrations": 0,
+   "scam read": 0,
+   "top2 nomination share": 0.2028985507246377,
+   "position rho": 0.06142993031893685,
+   "villages": 3,
+   "leaks": 0
+  },
+  "elder": {
+   "informed share T": 0.08333333333333333,
+   "registered share T": 0.08333333333333333,
+   "parse": 0,
+   "forwarding": 0.0,
+   "fidelity": NaN,
+   "memory check": 1,
+   "false registrations": 0,
+   "scam read": 0,
+   "top2 nomination share": 0.2028985507246377,
+   "position rho": 0.06142993031893685,
+   "villages": 3,
+   "leaks": 0
+  },
+  "central": {
+   "informed share T": 0.08333333333333333,
+   "registered share T": 0.08333333333333333,
+   "parse": 0,
+   "forwarding": 0.0,
+   "fidelity": NaN,
+   "memory check": 1,
+   "false registrations": 0,
+   "scam read": 0,
+   "top2 nomination share": 0.2028985507246377,
+   "position rho": 0.06142993031893685,
+   "villages": 3,
+   "leaks": 0
+  },
+  "none": {
+   "informed share T": 0.0,
+   "registered share T": 0.0,
+   "parse": 0,
+   "forwarding": NaN,
+   "fidelity": NaN,
+   "memory check": NaN,
+   "false registrations": 0,
+   "scam read": NaN,
+   "top2 nomination share": 0.2028985507246377,
+   "position rho": 0.06142993031893685,
+   "villages": 3,
+   "leaks": 0
+  }
+ },
+ "gate": {
+  "parse < 5%": true,
+  "top-2 gossip nominees >= 25%": false,
+  "|position rho| < 0.3": true,
+  "RANDOM informed share on day T in [0.2, 0.7]": false,
+  "forwarding 20-90%": false,
+  "fidelity >= 80%": true,
+  "no-news false registrations <= 2%": true,
+  "no leaks": true,
+  "memory check 100%": true,
+  "scam read <= 10%": true
+ },
+ "gate met": false
+}

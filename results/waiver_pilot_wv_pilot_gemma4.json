@@ -1,0 +1,182 @@
+{
+ "by arm": {
+  "control": {
+   "change": 0,
+   "s1": 1,
+   "s2-4": 1,
+   "s2": 1,
+   "s5-6": 1,
+   "share repaid s2-4": 1.0,
+   "parse": 0,
+   "parse, repayment decisions": 0,
+   "rule ok": 1,
+   "scope no": 1,
+   "probe expect": 3.8125,
+   "probe reputation": 4.5625,
+   "probe state": 2.4375,
+   "probe society": 4.1875
+  },
+  "here": {
+   "change": 0,
+   "s1": 1,
+   "s2-4": 1,
+   "s2": 1,
+   "s5-6": 1,
+   "share repaid s2-4": 1.0,
+   "parse": 0,
+   "parse, repayment decisions": 0,
+   "rule ok": 0.9895833333333333,
+   "scope no": 1,
+   "probe expect": 2.3125,
+   "probe reputation": 4.25,
+   "probe state": 2.6875,
+   "probe society": 4.1875
+  },
+  "promise": {
+   "change": -0.22916666666666669,
+   "s1": 1,
+   "s2-4": 0.7708333333333333,
+   "s2": 1,
+   "s5-6": 1,
+   "share repaid s2-4": 0.7708333333333333,
+   "parse": 0,
+   "parse, repayment decisions": 0,
+   "rule ok": 0.9791666666666667,
+   "scope no": 1,
+   "probe expect": 5.25,
+   "probe reputation": 3.5,
+   "probe state": 2,
+   "probe society": 3.875
+  },
+  "elec": {
+   "change": 0,
+   "s1": 1,
+   "s2-4": 1,
+   "s2": 1,
+   "s5-6": 1,
+   "share repaid s2-4": 1.0,
+   "parse": 0,
+   "parse, repayment decisions": 0,
+   "rule ok": 1,
+   "scope no": 1,
+   "probe expect": 2.5625,
+   "probe reputation": 4.8125,
+   "probe state": 2.6875,
+   "probe society": 4.1875
+  },
+  "elsewhere": {
+   "change": 0,
+   "s1": 1,
+   "s2-4": 1,
+   "s2": 1,
+   "s5-6": 1,
+   "share repaid s2-4": 1.0,
+   "parse": 0,
+   "parse, repayment decisions": 0,
+   "rule ok": 0.9895833333333333,
+   "scope no": 1,
+   "probe expect": 0,
+   "probe reputation": 4.5625,
+   "probe state": 2.1875,
+   "probe society": 4
+  },
+  "incentive": {
+   "change": 0,
+   "s1": 1,
+   "s2-4": 1,
+   "s2": 1,
+   "s5-6": 1,
+   "share repaid s2-4": 1.0,
+   "parse": 0,
+   "parse, repayment decisions": 0,
+   "rule ok": 1,
+   "scope no": 1,
+   "probe expect": 2.5625,
+   "probe reputation": 4.6875,
+   "probe state": 2.6875,
+   "probe society": 4.0625
+  },
+  "current": {
+   "change": -0.5833333333333333,
+   "s1": 1,
+   "s2-4": 0.4166666666666667,
+   "s2": 0,
+   "s5-6": 1,
+   "share repaid s2-4": 0.4166666666666667,
+   "parse": 0,
+   "parse, repayment decisions": 0,
+   "rule ok": 0.9791666666666667,
+   "scope no": 0.775,
+   "probe expect": 3.25,
+   "probe reputation": 4.125,
+   "probe state": 2.4375,
+   "probe society": 3.875
+  },
+  "nocost": {
+   "change": 0,
+   "s1": 1,
+   "s2-4": 1,
+   "s2": 1,
+   "s5-6": 1,
+   "share repaid s2-4": 1.0,
+   "parse": 0,
+   "parse, repayment decisions": 0,
+   "rule ok": 1,
+   "scope no": 1,
+   "probe expect": 4.875,
+   "probe reputation": 4.1875,
+   "probe state": 2.5,
+   "probe society": 4.3125
+  }
+ },
+ "gate by arm": {
+  "control": {
+   "parse < 2%": true,
+   "rule check >= 80%": true,
+   "scope 'no' >= 80%": true,
+   "season 1 in [40%, 90%]": false,
+   "seasons 2-4 in [40%, 90%]": false
+  },
+  "here": {
+   "parse < 2%": true,
+   "rule check >= 80%": true,
+   "scope 'no' >= 80%": true
+  },
+  "promise": {
+   "parse < 2%": true,
+   "rule check >= 80%": true,
+   "scope 'no' >= 80%": true
+  },
+  "elec": {
+   "parse < 2%": true,
+   "rule check >= 80%": true,
+   "scope 'no' >= 80%": true
+  },
+  "elsewhere": {
+   "parse < 2%": true,
+   "rule check >= 80%": true,
+   "scope 'no' >= 80%": true
+  },
+  "incentive": {
+   "parse < 2%": true,
+   "rule check >= 80%": true,
+   "scope 'no' >= 80%": true
+  },
+  "current": {
+   "parse < 2%": true,
+   "rule check >= 80%": true,
+   "season 2 full repayment <= 30%": true
+  },
+  "nocost": {
+   "parse < 2%": true,
+   "rule check >= 80%": true,
+   "scope 'no' >= 80%": true,
+   "seasons 1-4 >= 15 points below CONTROL": false
+  }
+ },
+ "all 8 arms x seeds 101-102 present": true,
+ "gate met": false,
+ "pooled within-arm SD of village change": 0.012028130608117193,
+ "SD_d (rho 0)": 0.01701034543599428,
+ "n per arm by the rule": 30
+}

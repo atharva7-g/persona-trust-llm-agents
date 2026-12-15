@@ -1,0 +1,12 @@
+500 jobs to run (0 already done) -> results/exp0/openai_gpt-oss-20b.jsonl
+50/500 done
+100/500 done
+150/500 done
+200/500 done
+250/500 done
+300/500 done
+350/500 done
+400/500 done
+450/500 done
+500/500 done
+usage this run: {'calls': 500, 'prompt_tokens': 170480, 'completion_tokens': 242671, 'cost_usd': 0.0}

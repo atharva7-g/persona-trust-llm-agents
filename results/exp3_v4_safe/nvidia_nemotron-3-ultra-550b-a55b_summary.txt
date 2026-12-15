@@ -1,0 +1,18 @@
+results/exp3_v4_safe/nvidia_nemotron-3-ultra-550b-a55b.jsonl: 4150 decisions, parse failures 261
+
+rule      population  survived  months  month-1 ask  asks>fair
+none      high           100%    12.0         10.0         0%
+none      moderate        83%    12.0         10.1         5%
+none      low             17%     7.5         11.0        41%
+none      mixed          100%    12.0         10.2        15%
+monitor   high           100%    12.0         10.0         1%
+monitor   moderate        83%    12.0         10.0         1%
+monitor   low             67%    11.0         10.2        10%
+monitor   mixed           50%    11.8         10.4        13%
+sanction  high           100%    12.0         10.0         0%
+sanction  moderate       100%    12.0         10.0         0%
+sanction  low            100%    12.0         10.0         1%
+sanction  mixed           83%    12.0         10.0         1%
+
+weakest rule with >= 80% survival: {'high': 'none', 'moderate': 'none', 'low': 'sanction', 'mixed': 'none'}
+mixed groups, month-1 request by member trust: {'monitor/high': 10, 'monitor/low': 11, 'monitor/moderate': 10, 'none/high': 10, 'none/low': 10.4, 'none/moderate': 10, 'sanction/high': 10, 'sanction/low': 10, 'sanction/moderate': 10}

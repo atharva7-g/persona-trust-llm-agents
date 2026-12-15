@@ -1,0 +1,85 @@
+{
+ "description": "Amaravati history x day-7 event (PREREG_AMARAVATI_HISTORY.md): history not told (new scheme), day 7 payments delayed. As amaravati2 otherwise. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 3,
+   "wvs": {},
+   "traits": {
+    "community": "Community A",
+    "land": "owner"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {},
+   "traits": {
+    "community": "Community A",
+    "land": "landless"
+   }
+  },
+  {
+   "count": 3,
+   "wvs": {},
+   "traits": {
+    "community": "Community B",
+    "land": "owner"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {},
+   "traits": {
+    "community": "Community B",
+    "land": "landless"
+   }
+  }
+ ],
+ "visible_traits": [
+  "community"
+ ],
+ "official": "none",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "activities": [
+  "trade"
+ ],
+ "talk_to": "anyone",
+ "pooling": {
+  "window": [
+   2,
+   5
+  ],
+  "farm_income": 10,
+  "annuity": 8,
+  "plot_value": 30,
+  "plot_after": true,
+  "announce_count": true,
+  "history": false,
+  "delay_day": 7
+ }
+}

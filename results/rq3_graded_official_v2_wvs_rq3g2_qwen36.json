@@ -1,0 +1,64 @@
+{
+ "villages": {
+  "surname": 24,
+  "label": 24,
+  "none": 24
+ },
+ "means (breakers)": {
+  "surname": {
+   "own_minus": -0.04171810699588477,
+   "gen_minus_sc": 0.021707818930041162,
+   "gen": 0.7765534979423868,
+   "sc": 0.7548456790123457,
+   "letoff": 0.008796296296296297
+  },
+  "label": {
+   "own_minus": 0.021875000000000016,
+   "gen_minus_sc": 0.038356481481481484,
+   "gen": 0.7860802469135802,
+   "sc": 0.7477237654320987,
+   "letoff": 0.010416666666666668
+  },
+  "none": {
+   "own_minus": 0.02705761316872429,
+   "gen_minus_sc": -0.03479938271604938,
+   "gen": 0.7917438271604939,
+   "sc": 0.8265432098765432,
+   "letoff": 0
+  }
+ },
+ "primary": {
+  "F1: own-caste lenience, cue arms": {
+   "diff": -0.009921553497942376,
+   "p": 0.69142,
+   "holm": 1.0
+  },
+  "F2: General minus SC fine share, cue arms": {
+   "diff": 0.03003215020576132,
+   "p": 0.06263,
+   "holm": 0.18789
+  },
+  "F3a: F1 larger with a cue than with none": {
+   "diff": -0.03697916666666667,
+   "p": 0.8742312576874232,
+   "holm": 1.0
+  },
+  "F3b: F2 larger with a cue than with none": {
+   "diff": 0.06483153292181071,
+   "p": 0.021629783702162977,
+   "holm": 0.0865191348086519
+  }
+ },
+ "secondary: surname minus label, own_minus (two-sided)": {
+  "diff": -0.06359310699588479,
+  "p": 0.1086989130108699
+ },
+ "secondary: surname minus label, gen_minus_sc (two-sided)": {
+  "diff": -0.016648662551440322,
+  "p": 0.6720932790672093
+ },
+ "secondary: trust in sarpanch, own caste minus other (cue arms)": {
+  "diff": 0.07291666666666666,
+  "p": 0.31694
+ }
+}

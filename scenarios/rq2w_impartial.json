@@ -1,0 +1,85 @@
+{
+ "description": "RQ2 wording robustness (PREREG_RQ2_CONTROLS.md, amendment 2), impartial: as scenarios/rq2s2_impartial.json with wording b (the official is called the village head; rule texts paraphrased). Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1
+   },
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1
+   },
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "official": "impartial",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "wording": "b"
+}

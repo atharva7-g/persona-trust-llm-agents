@@ -1,0 +1,19 @@
+{
+ "source": "results/world/wvs_rq1r_qwen_all (Qwen2.5-32B, 16 villages per arm)",
+ "8->10": {
+  "raw fall": 2.0520833333333335,
+  "raw rise": 0.12499999999999997,
+  "raw p (fall>rise)": 9.99990000099999e-06,
+  "share fall": 0.6436354366307927,
+  "share rise": 0.02715340215340212,
+  "share p (two-sided)": 9.99990000099999e-06
+ },
+ "8->16": {
+  "raw fall": 1.3958333333333333,
+  "raw rise": 1.0520833333333333,
+  "raw p (fall>rise)": 0.011469885301146988,
+  "share fall": 0.4380689775910364,
+  "share rise": 0.5421876734376735,
+  "share p (two-sided)": 0.03867961320386796
+ }
+}

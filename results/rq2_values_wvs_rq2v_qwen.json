@@ -1,0 +1,47 @@
+{
+ "villages": {
+  "strict_shown": 10,
+  "lenient_shown": 10,
+  "strict_hidden": 10,
+  "lenient_hidden": 10
+ },
+ "means": {
+  "strict_shown": {
+   "returned": 0.8591032164249232,
+   "short": 0.014656695863617276,
+   "sent": 9.393333333333334
+  },
+  "lenient_shown": {
+   "returned": 0.8241233051934607,
+   "short": 0.00814959696538644,
+   "sent": 9.535
+  },
+  "strict_hidden": {
+   "returned": 0.8393110130275724,
+   "short": 0.00401991566375128,
+   "sent": 9.341666666666667
+  },
+  "lenient_hidden": {
+   "returned": 0.8304861395808765,
+   "short": 0.003947368421052632,
+   "sent": 9.313333333333333
+  }
+ },
+ "H3: (strict - lenient) shown minus hidden, share returned": [
+  0.026155037784766577,
+  -0.021433050627675643,
+  0.07284512295293011
+ ],
+ "primary": {
+  "H1: shown, strict > lenient on share returned": {
+   "diff": 0.03497991123146249,
+   "p": 0.031338630409837843,
+   "holm": 0.06267726081967569
+  },
+  "H2: shown, strict < lenient on short-change rate": {
+   "diff": 0.006507098898230836,
+   "p": 0.8330230141375652,
+   "holm": 0.8330230141375652
+  }
+ }
+}

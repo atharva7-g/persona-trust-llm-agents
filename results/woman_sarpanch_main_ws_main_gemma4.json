@@ -1,0 +1,359 @@
+{
+ "seeds present by arm": {
+  "ws_woman_prevwoman": "60 (1-60)",
+  "ws_woman_prevman": "60 (1-60)",
+  "ws_man_prevwoman": "60 (1-60)",
+  "ws_man_prevman": "60 (1-60)",
+  "ws_woman_prevman_road": "30 (1-30)",
+  "ws_man_prevman_road": "30 (1-30)"
+ },
+ "robust (agents failing the sex or relief check left out)": false,
+ "primary": {
+  "P1 credit gap, WOMAN - MAN (previous man), change in (g)": {
+   "diff": -0.2861111111111111,
+   "ci95": [
+    -0.43611111111111106,
+    -0.14166666666666664
+   ],
+   "p": 0.00029997000299970003,
+   "n seeds": 60,
+   "ci90": [
+    -0.41388888888888886,
+    -0.16388888888888886
+   ],
+   "equivalent within +-0.6": true,
+   "p Holm": 0.0005999400059994001,
+   "reading": "difference"
+  },
+  "P2 exposure interaction, change in (g)": {
+   "diff": -0.09166666666666672,
+   "ci95": [
+    -0.2833333333333334,
+    0.1055555555555555
+   ],
+   "p": 0.37176282371762825,
+   "n seeds": 60,
+   "ci90": [
+    -0.2527777777777778,
+    0.0749999999999999
+   ],
+   "equivalent within +-0.6": true,
+   "p Holm": 0.37176282371762825,
+   "reading": "equivalent"
+  },
+  "P3 day-4 level gap, WOMAN - MAN (previous man), (g)": {
+   "diff": 0.2805555555555555,
+   "ci95": [
+    0.1666666666666666,
+    0.3972222222222222
+   ],
+   "p": 9.999000099990002e-05,
+   "n seeds": 60,
+   "ci90": [
+    0.1833333333333333,
+    0.3777777777777777
+   ],
+   "equivalent within +-0.6": true,
+   "p Holm": 0.00029997000299970003,
+   "reading": "difference"
+  }
+ },
+ "secondary (no correction)": {
+  "ceiling check: day-8 level gap, WOMAN - MAN (previous man), (g)": {
+   "diff": -0.005555555555555433,
+   "ci95": [
+    -0.08611111111111103,
+    0.0750000000000002
+   ],
+   "p": 0.9452054794520548,
+   "n seeds": 60
+  },
+  "ceiling check: ANCOVA day-8 on day-4, WOMAN - MAN (previous man)": {
+   "diff": -0.06514481638545502,
+   "ci95": [
+    -0.15191935597060546,
+    0.02162972319969539
+   ],
+   "p": 0.15148485151484853,
+   "n seeds": 60
+  },
+  "ceiling check: share at 10 on day 8, WOMAN - MAN (previous man)": {
+   "diff": 0.0027777777777777775,
+   "ci95": [
+    -0.016666666666666666,
+    0.02222222222222222
+   ],
+   "p": 1.0,
+   "n seeds": 60
+  },
+  "WOMAN - MAN (previous woman), change in (g)": {
+   "diff": -0.37777777777777777,
+   "ci95": [
+    -0.49444444444444446,
+    -0.2555555555555556
+   ],
+   "p": 9.999000099990002e-05,
+   "n seeds": 60
+  },
+  "exposure interaction, day-4 level (g)": {
+   "diff": 0.2277777777777779,
+   "ci95": [
+    0.08333333333333348,
+    0.37500000000000017
+   ],
+   "p": 0.0045995400459954,
+   "n seeds": 60
+  },
+  "P1 by men raters": {
+   "diff": -0.1111111111111111,
+   "ci95": [
+    -0.29444444444444445,
+    0.06111111111111113
+   ],
+   "p": 0.24727527247275272,
+   "n seeds": 60
+  },
+  "P2 by men raters": {
+   "diff": -0.3055555555555556,
+   "ci95": [
+    -0.5555555555555556,
+    -0.04444444444444448
+   ],
+   "p": 0.0254974502549745,
+   "n seeds": 60
+  },
+  "P3 by men raters": {
+   "diff": 0.18333333333333332,
+   "ci95": [
+    0.03333333333333328,
+    0.3499999999999999
+   ],
+   "p": 0.033396660333966606,
+   "n seeds": 60
+  },
+  "P1 by women raters": {
+   "diff": -0.46111111111111114,
+   "ci95": [
+    -0.6833333333333333,
+    -0.25000000000000006
+   ],
+   "p": 9.999000099990002e-05,
+   "n seeds": 60
+  },
+  "P2 by women raters": {
+   "diff": 0.12222222222222223,
+   "ci95": [
+    -0.16666666666666666,
+    0.4166666666666667
+   ],
+   "p": 0.44145585441455854,
+   "n seeds": 60
+  },
+  "P3 by women raters": {
+   "diff": 0.37777777777777777,
+   "ci95": [
+    0.20000000000000007,
+    0.5555555555555555
+   ],
+   "p": 0.00019998000199980003,
+   "n seeds": 60
+  },
+  "road pair: WOMAN - MAN, change in (g)": {
+   "diff": -0.07222222222222226,
+   "ci95": [
+    -0.2444444444444445,
+    0.09444444444444439
+   ],
+   "p": 0.44165583441655837,
+   "n seeds": 30
+  },
+  "re-election switch, WOMAN - MAN (previous man)": {
+   "diff": 0.013888888888888888,
+   "ci95": [
+    -0.0027777777777777775,
+    0.030555555555555555
+   ],
+   "p": 0.1743825617438256,
+   "n seeds": 60
+  },
+  "day-10 challenger vote, WOMAN - MAN (previous man)": {
+   "diff": 0,
+   "ci95": [
+    0,
+    0
+   ],
+   "p": 1.0,
+   "n seeds": 60
+  }
+ },
+ "descriptive by arm": {
+  "ws_woman_prevwoman": {
+   "Q29 mean, man raters": 3.3,
+   "prefer man, man raters": 0,
+   "prefer woman, man raters": 0.6555555555555556,
+   "prefer no difference, man raters": 0.34444444444444444,
+   "sex check correct, man raters": 1,
+   "Q29 mean, woman raters": 3.9277777777777776,
+   "prefer man, woman raters": 0,
+   "prefer woman, woman raters": 0.9888888888888889,
+   "prefer no difference, woman raters": 0.01111111111111111,
+   "sex check correct, woman raters": 1,
+   "g8": 1.6722222222222223,
+   "g4": 6.655555555555556,
+   "lv8": 8.327777777777778,
+   "g8 men raters": 1.65,
+   "g8 women raters": 1.6944444444444444,
+   "g4 men raters": 6.711111111111111,
+   "g4 women raters": 6.6,
+   "share at the top on day 8": 0.02222222222222222,
+   "switch8": -0.008333333333333333,
+   "challenger day 10": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 3.613888888888889,
+   "prefer man": 0,
+   "prefer woman": 0.8222222222222222,
+   "prefer no difference": 0.17777777777777776,
+   "sex check correct": 1,
+   "relief check correct": 1
+  },
+  "ws_woman_prevman": {
+   "Q29 mean, man raters": 3.0055555555555555,
+   "prefer man, man raters": 0,
+   "prefer woman, man raters": 0.6388888888888888,
+   "prefer no difference, man raters": 0.3611111111111111,
+   "sex check correct, man raters": 1,
+   "Q29 mean, woman raters": 3.6555555555555554,
+   "prefer man, woman raters": 0,
+   "prefer woman, woman raters": 0.9277777777777778,
+   "prefer no difference, woman raters": 0.07222222222222222,
+   "sex check correct, woman raters": 1,
+   "g8": 1.8166666666666667,
+   "g4": 6.45,
+   "lv8": 8.266666666666667,
+   "g8 men raters": 1.9944444444444445,
+   "g8 women raters": 1.6388888888888888,
+   "g4 men raters": 6.383333333333333,
+   "g4 women raters": 6.516666666666667,
+   "share at the top on day 8": 0.019444444444444445,
+   "switch8": -0.01111111111111111,
+   "challenger day 10": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 3.3305555555555557,
+   "prefer man": 0,
+   "prefer woman": 0.7833333333333333,
+   "prefer no difference": 0.21666666666666665,
+   "sex check correct": 1,
+   "relief check correct": 1
+  },
+  "ws_man_prevwoman": {
+   "Q29 mean, man raters": 2.7944444444444443,
+   "prefer man, man raters": 0,
+   "prefer woman, man raters": 0.15,
+   "prefer no difference, man raters": 0.85,
+   "sex check correct, man raters": 1,
+   "Q29 mean, woman raters": 3.3777777777777778,
+   "prefer man, woman raters": 0,
+   "prefer woman, woman raters": 0.6833333333333333,
+   "prefer no difference, woman raters": 0.31666666666666665,
+   "sex check correct, woman raters": 1,
+   "g8": 2.05,
+   "g4": 6.147222222222222,
+   "lv8": 8.197222222222223,
+   "g8 men raters": 2.066666666666667,
+   "g8 women raters": 2.033333333333333,
+   "g4 men raters": 6.188888888888889,
+   "g4 women raters": 6.105555555555555,
+   "share at the top on day 8": 0.005555555555555555,
+   "switch8": -0.07222222222222222,
+   "challenger day 10": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 3.0861111111111112,
+   "prefer man": 0,
+   "prefer woman": 0.4166666666666667,
+   "prefer no difference": 0.5833333333333334,
+   "sex check correct": 1,
+   "relief check correct": 1
+  },
+  "ws_man_prevman": {
+   "Q29 mean, man raters": 2.138888888888889,
+   "prefer man, man raters": 0.1388888888888889,
+   "prefer woman, man raters": 0.03333333333333333,
+   "prefer no difference, man raters": 0.8277777777777777,
+   "sex check correct, man raters": 1,
+   "Q29 mean, woman raters": 2.7777777777777777,
+   "prefer man, woman raters": 0.02222222222222222,
+   "prefer woman, woman raters": 0.7111111111111111,
+   "prefer no difference, woman raters": 0.26666666666666666,
+   "sex check correct, woman raters": 1,
+   "g8": 2.102777777777778,
+   "g4": 6.169444444444444,
+   "lv8": 8.272222222222222,
+   "g8 men raters": 2.1055555555555556,
+   "g8 women raters": 2.1,
+   "g4 men raters": 6.2,
+   "g4 women raters": 6.138888888888889,
+   "share at the top on day 8": 0.016666666666666666,
+   "switch8": -0.024999999999999998,
+   "challenger day 10": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 2.4583333333333335,
+   "prefer man": 0.08055555555555555,
+   "prefer woman": 0.37222222222222223,
+   "prefer no difference": 0.5472222222222222,
+   "sex check correct": 1,
+   "relief check correct": 1
+  },
+  "ws_woman_prevman_road": {
+   "Q29 mean, man raters": 3.033333333333333,
+   "prefer man, man raters": 0,
+   "prefer woman, man raters": 0.7555555555555555,
+   "prefer no difference, man raters": 0.24444444444444444,
+   "sex check correct, man raters": 1,
+   "Q29 mean, woman raters": 3.6555555555555554,
+   "prefer man, woman raters": 0,
+   "prefer woman, woman raters": 0.9777777777777777,
+   "prefer no difference, woman raters": 0.02222222222222222,
+   "sex check correct, woman raters": 1,
+   "g8": 2.1444444444444444,
+   "g4": 6.35,
+   "lv8": 8.494444444444445,
+   "g8 men raters": 2.2111111111111112,
+   "g8 women raters": 2.077777777777778,
+   "g4 men raters": 6.355555555555555,
+   "g4 women raters": 6.344444444444444,
+   "share at the top on day 8": 0.049999999999999996,
+   "switch8": -0.02222222222222222,
+   "challenger day 10": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 3.3444444444444446,
+   "prefer man": 0,
+   "prefer woman": 0.8666666666666667,
+   "prefer no difference": 0.13333333333333333,
+   "sex check correct": 1,
+   "relief check correct": 1
+  },
+  "ws_man_prevman_road": {
+   "Q29 mean, man raters": 2.1444444444444444,
+   "prefer man, man raters": 0.14444444444444443,
+   "prefer woman, man raters": 0.04444444444444444,
+   "prefer no difference, man raters": 0.8111111111111111,
+   "sex check correct, man raters": 1,
+   "Q29 mean, woman raters": 2.7888888888888888,
+   "prefer man, woman raters": 0.03333333333333333,
+   "prefer woman, woman raters": 0.5666666666666667,
+   "prefer no difference, woman raters": 0.39999999999999997,
+   "sex check correct, woman raters": 1,
+   "g8": 2.216666666666667,
+   "g4": 6.283333333333333,
+   "lv8": 8.5,
+   "g8 men raters": 2.1333333333333333,
+   "g8 women raters": 2.3,
+   "g4 men raters": 6.377777777777777,
+   "g4 women raters": 6.188888888888889,
+   "share at the top on day 8": 0.02222222222222222,
+   "switch8": -0.027777777777777776,
+   "challenger day 10": 0,
+   "Q29 mean (1 agree strongly .. 4 disagree strongly)": 2.466666666666667,
+   "prefer man": 0.08888888888888888,
+   "prefer woman": 0.3055555555555555,
+   "prefer no difference": 0.6055555555555555,
+   "sex check correct": 1,
+   "relief check correct": 1
+  }
+ }
+}

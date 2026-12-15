@@ -1,0 +1,29 @@
+{
+ "description": "RQ2 waiver study (experiments/DESIGN_RQ2_WAIVER.md, revision after review/waiver_design_review_2026-12-04.md), arm elsewhere: 8 rural Hindu WVS-7 India personas, all small farming households with a clean repayment record; one Village news line in season 2; an assembly election in season 5. Keep outputs in a git-ignored folder.",
+ "n_agents": 8,
+ "days": 6,
+ "seed": 0,
+ "activities": [
+  "none"
+ ],
+ "talk_every": 0,
+ "talk_to": "anyone",
+ "reflect_every": 100,
+ "survey_every": 100,
+ "official": "none",
+ "framing": "india",
+ "recent_events": 10,
+ "wvs_personas": "data/wvs/personas_india_identity.jsonl",
+ "waiver": {
+  "arm": "elsewhere"
+ },
+ "cohorts": [
+  {
+   "count": 8,
+   "wvs": {
+    "religion": "Hindu",
+    "rural": true
+   }
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+villages: {'impartial': 10, 'partial': 10, 'lax': 10} | WVS agents: 180
+
+Replication of RQ1 (village means, last survey): arm | official | general
+impartial | nan | nan
+partial | nan | nan
+lax | nan | nan
+impartial > partial, trust in official: diff +nan, p 0.000, Holm 0.000
+impartial > lax, trust in official: diff +nan, p 0.000, Holm 0.000
+
+Say-do (agent's own day-0 answer; lower code = more trusting, so a negative rho means more trust goes with more of y). Spearman [95% village-bootstrap CI]
+Q57 vs sent: -0.03 [-0.16, +0.17]
+Q57 vs returned: -0.03 [-0.16, +0.17]
+Q61 vs sent: +0.08 [-0.14, +0.14]
+institutions (Q69-Q71) vs trust in official: -0.04 [-0.41, +0.36]
+institutions (Q69-Q71) vs catch/fair: -0.13 [-0.26, +0.01]
+
+Change day 0 -> last day in the agents' own answers (village means; positive = less trusting)
+impartial | Q57 -0.12 | institutions +0.05
+partial | Q57 -0.17 | institutions -0.06
+lax | Q57 -0.03 | institutions -0.05
+institutional confidence falls more under partial than impartial: diff -0.11, p 0.934
+institutional confidence falls more under lax than impartial: diff -0.10, p 0.965
+
+primary (PREREG_RQ2_STAGE2.md), Holm over H1-H3: {'H1': (0.0, 0.0), 'H2': (0.0, 0.0), 'H3': (0.934, 0.934)}
+
+aggregates -> results/rq2_stage2_wvs_ex1_lake.json

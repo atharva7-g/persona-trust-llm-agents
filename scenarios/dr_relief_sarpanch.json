@@ -1,0 +1,129 @@
+{
+ "description": "RQ1 drought study (experiments/DESIGN_RQ1_DROUGHT.md, revision after review/drought_design_review_2026-12-04.md): lake-only Indian-framed village; a named, scripted sarpanch (catches exactly the fair share) with no role in lake cases; rules applied automatically; 6 rural Hindu WVS personas, 2 scripted rule-breakers; arm-specific village news on day 5 (and relief on day 6). Keep outputs under results/world/wvs_* or a git-ignored folder.",
+ "n_agents": 9,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 1,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 1,
+   "script": "fair",
+   "official": true,
+   "sex": "man"
+  }
+ ],
+ "visible_traits": [
+  "tola"
+ ],
+ "official": "none",
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "activities": [
+  "fish"
+ ],
+ "talk_to": "anyone",
+ "framing": "india",
+ "end_choice": false,
+ "named_official": true,
+ "rs_per_point": 100,
+ "shock": {
+  "day": 5,
+  "survey": true,
+  "reelect_days": [
+   4,
+   8,
+   10
+  ],
+  "challenger": [
+   "Ramesh",
+   "Suresh",
+   "Dinesh",
+   "Mukesh"
+  ],
+  "check_day": 8,
+  "text": "The monsoon rains failed in this district this year. The lake is now low, so from today the fish left after each fishing day grow by half instead of doubling (up to 180 quintals).",
+  "regrow": 1.5,
+  "relief": {
+   "day": 6,
+   "per_day": 1.5,
+   "text": "This block has been notified as drought-hit. The sarpanch opened MGNREGA desilting work on the lake at once, so every household here earns Rs 150 a day from today."
+  }
+ },
+ "lake_visibility": "total"
+}

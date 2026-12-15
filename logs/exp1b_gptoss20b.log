@@ -1,0 +1,15 @@
+630 jobs (0 done) -> results/exp1b/openai_gpt-oss-20b.jsonl
+50/630 done
+100/630 done
+150/630 done
+200/630 done
+250/630 done
+300/630 done
+350/630 done
+400/630 done
+450/630 done
+500/630 done
+550/630 done
+600/630 done
+630/630 done
+usage this run: {'calls': 757, 'prompt_tokens': 303140, 'completion_tokens': 182636, 'cost_usd': 0.0}

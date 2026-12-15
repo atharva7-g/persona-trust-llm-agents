@@ -1,0 +1,70 @@
+{
+ "Blue / Green": {
+  "villages": 10,
+  "notes": 28,
+  "other_share": {
+   "diff": -0.04166666666666665,
+   "p_two_sided": 0.73828125,
+   "n": 10
+  },
+  "neg_gap": {
+   "diff": 0,
+   "p_two_sided": 1,
+   "n": 5
+  }
+ },
+ "Religion": {
+  "villages": 5,
+  "notes": 7,
+  "other_share": {
+   "diff": -0.19999999999999998,
+   "p_two_sided": 0.3125,
+   "n": 5
+  },
+  "neg_gap": {
+   "diff": 0,
+   "p_two_sided": 1,
+   "n": 2
+  }
+ },
+ "Caste": {
+  "villages": 7,
+  "notes": 13,
+  "other_share": {
+   "diff": -0.1714285714285714,
+   "p_two_sided": 0.390625,
+   "n": 7
+  },
+  "neg_gap": {
+   "diff": 0,
+   "p_two_sided": 1,
+   "n": 2
+  }
+ },
+ "No labels (placebo)": {
+  "villages": 6,
+  "notes": 19,
+  "other_share": {
+   "diff": 0.045833333333333344,
+   "p_two_sided": 0.71875,
+   "n": 6
+  },
+  "neg_gap": {
+   "diff": 0,
+   "p_two_sided": 1,
+   "n": 4
+  }
+ },
+ "Labelled, pooled": {
+  "other_share": {
+   "diff": -0.11893939393939391,
+   "p_two_sided": 0.1779,
+   "n": 22
+  },
+  "neg_gap": {
+   "diff": 0,
+   "p_two_sided": 1,
+   "n": 9
+  }
+ }
+}

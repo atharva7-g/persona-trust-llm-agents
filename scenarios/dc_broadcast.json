@@ -1,0 +1,81 @@
+{
+ "description": "Default contagion (experiments/DESIGN_DEFAULT_CONTAGION.md, revision after review/default_contagion_design_review_2026-12-07.md), arm broadcast: the waiver village (trustsim/waiver.py rules, election in season 5) with 24 rural Hindu WVS-7 personas from Uttar Pradesh, Purab tola 14 and Paschim tola 10, first names only, tola labels hidden, on the caste-news network; 3 seeds by rule; 2 talk rounds a season. Keep outputs in a git-ignored folder.",
+ "n_agents": 24,
+ "days": 6,
+ "seed": 0,
+ "activities": [
+  "none"
+ ],
+ "talk_every": 0,
+ "talk_to": "network",
+ "reflect_every": 100,
+ "survey_every": 100,
+ "official": "none",
+ "framing": "india",
+ "recent_events": 10,
+ "visible_traits": [],
+ "network": {
+  "kind": "dcsbm",
+  "group_by": "tola",
+  "mean_deg": 6,
+  "p_in_share": 0.8,
+  "deg_sigma": 0.6,
+  "min_deg": 3,
+  "log_stats": true
+ },
+ "wvs_personas": "data/wvs/personas_india.jsonl",
+ "cohorts": [
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 5,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 5,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  }
+ ],
+ "log_tokens": true,
+ "contagion": {
+  "arm": "broadcast"
+ }
+}

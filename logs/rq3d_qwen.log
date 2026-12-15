@@ -1,0 +1,3 @@
+visible: 10 villages, 109 cases, leniency 0.168 (own 0.110, other 0.213); favouritism by official's group {'Blue team': -0.103}
+hidden: 10 villages, 107 cases, leniency 0.122 (own 0.143, other 0.107); favouritism by official's group {'Blue team': 0.036}
+{'D1: visible, own-team leniency > other-team': (-0.103, 0.9062), 'D2: favouritism visible > hidden': (-0.138, 0.9114)}

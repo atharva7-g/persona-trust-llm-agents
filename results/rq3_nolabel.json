@@ -1,0 +1,14 @@
+{
+ "labels_n": 10,
+ "nolabel_n": 10,
+ "labels_own_minus_chance": 0.23439153439153443,
+ "nolabel_own_minus_chance": 0.10476190476190478,
+ "N1 labels > no labels (one-sided)": {
+  "diff": 0.12962962962962965,
+  "p": 0.060874883630301586
+ },
+ "N2 no labels vs chance (two-sided)": {
+  "diff": 0.10476190476190478,
+  "p": 0.09765625
+ }
+}

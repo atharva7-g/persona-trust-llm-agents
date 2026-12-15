@@ -1,0 +1,80 @@
+{
+ "description": "RQ-R1 pilot v2 (partial official). 6 persona agents (one per trust level per team) plus one scripted rule-breaker per team, so the official has cases to decide. Refund decisions are announced to all. See experiments/PREREG_R1_PILOT2.md.",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "official": "partial",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true
+}

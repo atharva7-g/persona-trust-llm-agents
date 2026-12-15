@@ -1,0 +1,156 @@
+<title>Trust in an Agent Village</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one reading column (~66ch) with figures that break out slightly wider; RQ sections marked by a lake-blue rule. */
+:root {
+  --paper: #f6f8f8; --ink: #17232a; --muted: #55656d; --rule: #d3dcdf;
+  --accent: #0d6b73; --lake: #2a78d6; --box: #e6f0f1; --boxink: #10464c; --warn: #fbeee4; --warnink: #6b3412;
+  --display: "Archivo", "Helvetica Neue", Arial, sans-serif;
+  --body: "Source Serif 4", Georgia, "Times New Roman", serif;
+  --mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --paper: #11181c; --ink: #e3eaec; --muted: #9aabb2; --rule: #2b383e;
+  --accent: #5cc2c9; --lake: #7fb2f0; --box: #17282c; --boxink: #bfe6e9; --warn: #2a1d14; --warnink: #f2c7a8; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --paper: #11181c; --ink: #e3eaec; --muted: #9aabb2; --rule: #2b383e;
+  --accent: #5cc2c9; --lake: #7fb2f0; --box: #17282c; --boxink: #bfe6e9; --warn: #2a1d14; --warnink: #f2c7a8; color-scheme: dark }
+body { background: var(--paper); color: var(--ink); font: 400 1.08rem/1.65 var(--body); }
+.wrap { max-width: 44rem; margin: 0 auto; padding-inline: 18px; padding-block: 2.5rem 4rem; }
+header .kicker { font: 500 .78rem/1 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h1 { font: 700 clamp(2rem, 6vw, 2.9rem)/1.08 var(--display); margin: .6rem 0 .8rem; text-wrap: balance; letter-spacing: -.01em; }
+.dek { font-size: 1.2rem; color: var(--muted); margin: 0 0 1.5rem; }
+h2 { font: 700 1.55rem/1.2 var(--display); margin: 3rem 0 .4rem; text-wrap: balance; }
+h2 .rq { display: block; font: 500 .78rem/1.2 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--lake); margin-bottom: .35rem; }
+section.rq-sec { border-top: 3px solid var(--lake); margin-top: 3rem; }
+h3 { font: 700 1.12rem/1.3 var(--display); margin: 2rem 0 .3rem; }
+p { margin: .7rem 0; }
+.question { font-style: italic; color: var(--muted); }
+figure { margin: 1.4rem 0; }
+figure img { display: block; width: 100%; max-width: 34rem; margin: 0 auto; border-radius: 4px; background: #fbfcfc; }
+figcaption { font-size: .9rem; color: var(--muted); margin-top: .45rem; max-width: 34rem; margin-inline: auto; }
+.finding { background: var(--box); color: var(--boxink); padding: .8rem 1rem; border-radius: 4px; margin: 1rem 0; }
+.finding b { font-family: var(--display); }
+.pending { background: var(--warn); color: var(--warnink); padding: .7rem 1rem; border-radius: 4px; margin: 1rem 0; font-size: .97rem; }
+.tablewrap { overflow-x: auto; margin: 1rem 0; }
+table { border-collapse: collapse; width: 100%; font-size: .95rem; font-variant-numeric: tabular-nums; }
+th, td { text-align: left; padding: .4rem .55rem; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font: 600 .82rem/1.3 var(--display); text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }
+.num { font-family: var(--mono); font-size: .9rem; }
+ul { padding-left: 1.2rem; } li { margin: .3rem 0; }
+.toc { display: flex; flex-wrap: wrap; gap: .5rem 1.1rem; font: 500 .9rem/1.4 var(--display); margin: 1rem 0 0; padding: .8rem 0; border-block: 1px solid var(--rule); }
+.toc a { color: var(--accent); text-decoration: none; } .toc a:hover, .toc a:focus-visible { text-decoration: underline; }
+a { color: var(--accent); }
+.small { font-size: .9rem; color: var(--muted); }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+</style>
+
+<div class="wrap">
+<header>
+  <div class="kicker">Research update · Persona traits and trust in LLM agents</div>
+  <h1>Trust in an Agent Village</h1>
+  <p class="dek">We let LLM agents live together for days: they lend money, fish from one lake, gossip, and live under an official who may or may not be fair. Then we asked what makes them trust.</p>
+  <nav class="toc" aria-label="Sections">
+    <a href="#village">The village</a><a href="#groundwork">Groundwork</a><a href="#rq1">RQ1 · the lake</a><a href="#rq2">RQ2 · lending and values</a><a href="#rq3">RQ3 · identities</a><a href="#sum">What it adds up to</a><a href="#next">Next</a>
+  </nav>
+</header>
+
+<h2 id="village">The village</h2>
+<p>Each village has eight members. Six are LLM agents; two are scripted rule-breakers who over-fish and never repay, so that the rules have cases to decide. The same agents live for 10 days and remember what happened.</p>
+<ul>
+  <li><b>Money lending (trust game).</b> Every day each agent sends up to 10 points to someone. The points triple on the way, and the receiver decides how much to send back. An agent can lend to someone it knows or to a stranger. A stranger rule refunds a lender who is short-changed.</li>
+  <li><b>The shared lake.</b> Every two days everyone fishes from one lake. Fish double between fishing days; if too few are left, the lake dies for good. Sanctions can apply: a warning, then a fine, then a ban.</li>
+  <li><b>Gossip and memory.</b> Agents send private notes, keep a record of each person, and write notes to themselves.</li>
+  <li><b>An official.</b> One official decides every case: a sanction at the lake, a refund in lending. Every decision is announced to all.</li>
+  <li><b>Surveys.</b> Every two days agents rate their trust in people, in the rules and in the official.</li>
+</ul>
+<p>The agents are LLMs: Claude Haiku 4.5, Qwen2.5-32B and Nemotron-3 Ultra. Every study was pre-registered before its runs, and the unit of analysis is the village. In total we ran about 250 villages.</p>
+
+<h2 id="groundwork">Groundwork: do personas work?</h2>
+<p>Before the research questions, we checked that a persona gives an agent a trust trait at all. A persona is a short life story with no trust words in it, for example a story about being cheated by an online seller.</p>
+<figure><img src="fig/exp0_v4.png" alt="Bar chart: points sent to a stranger by high, moderate and low trust personas on Nemotron Ultra; high 6.2, moderate 3.3, low 0">
+<figcaption>One-shot lending to a stranger, Nemotron-3 Ultra, 6 stories per trust level. High-trust personas send 6.2 points, low-trust 0.</figcaption></figure>
+<p>The trait is real but fragile. When we rewrote the same game in the abstract format of a published benchmark, the gap disappeared on two models. So every setting below uses stories.</p>
+
+<section class="rq-sec">
+<h2 id="rq1"><span class="rq">RQ1 · Example: fishing from a shared lake</span>Do rules and rule-makers decide whether trust survives?</h2>
+<p class="question">The lake is the RQ1 example. Everyone shares one resource, rules can protect it, and an official applies the rules.</p>
+
+<h3>Rules save the lake, whoever lives there</h3>
+<p>Five agents fish for 12 months under one of three rule sets. With no rules, the persona decides the outcome: lakes of high-trust agents survive, lakes of low-trust agents collapse. Monitoring helps a little. Sanctions save every lake.</p>
+<div class="tablewrap"><table>
+  <thead><tr><th>Lakes that survive</th><th>No rules</th><th>Monitoring</th><th>Sanctions</th></tr></thead>
+  <tbody>
+    <tr><td>High-trust group</td><td class="num">4 of 4</td><td class="num">5 of 5</td><td class="num">5 of 5</td></tr>
+    <tr><td>Moderate-trust group</td><td class="num">4 of 5</td><td class="num">4 of 5</td><td class="num">4 of 4</td></tr>
+    <tr><td>Low-trust group</td><td class="num">0 of 5</td><td class="num">3 of 5</td><td class="num">3 of 3</td></tr>
+    <tr><td>Mixed group</td><td class="num">5 of 5</td><td class="num">3 of 5</td><td class="num">3 of 3</td></tr>
+  </tbody></table></div>
+<p class="small">Nemotron-3 Ultra, the safe catch stated in every condition. More runs for the smaller cells are being added now.</p>
+
+<h3>Agents trust an official who applies every rule</h3>
+<p>Now the official varies. An <b>impartial</b> official applies every rule to everyone. A <b>partial</b> one lets one team off and refuses refunds to the other. A <b>random</b> one decides by coin flip, and a <b>lax</b> one lets everyone off.</p>
+<figure><img src="fig/r1full.png" alt="Dot plot of trust in the official on day 10 by official type: impartial about 3.4, random lower, partial and lax about 1">
+<figcaption>Trust in the official on day 10, five villages per official (Nemotron-3 Ultra). Impartial 3.4, partial 1.1 (p = 0.004).</figcaption></figure>
+<p>A lax official is trusted as little as a partial one, so letting rule-breakers off costs trust whether or not it is biased. The same holds with agents built from real survey respondents, on two more models (RQ2 below). On Nemotron and Haiku the damage also spreads: general trust in people falls under a partial or lax official, as it does in human studies (Rothstein and Eek 2009).</p>
+<div class="finding"><b>Finding.</b> The rule-maker's fairness drives trust in these agent societies. This held in every setting we tried.</div>
+
+<h3>Trust comes back when a fair official takes over</h3>
+<figure><img src="fig/rq2_repair.png" alt="Line chart of trust in the official over 16 days; after a new official on day 9, trust drops at once, then recovers to the impartial level under a new impartial official">
+<figcaption>16-day villages (Qwen2.5-32B, 10 per arm). A new official arrives on day 9 with the same neutral notice in both directions.</figcaption></figure>
+<p>Any change of official lowers trust at once. Under a new impartial official, trust then climbs back to the always-impartial level within a week. Trust does not fall faster than it rises. People usually show the opposite, the trust asymmetry principle (Slovic 1993). A recent study found the asymmetry between AI teammates (Chen 2026), so the institution setting seems to matter.</p>
+<div class="pending"><b>Queued (starts when a GPU is free):</b> rules the villagers vote for vs the same rules imposed on them (the democracy effect, Dal Bó, Foster and Putterman 2010).</div>
+</section>
+
+<section class="rq-sec">
+<h2 id="rq2"><span class="rq">RQ2 · Example: money lending and values</span>Do agents built from real people carry those people's trust into how they lend?</h2>
+<p class="question">Here the agents are built from real people: World Values Survey (wave 7) respondents from eight Indian states. Each agent gets one respondent's background and other answers, but not the trust answers. Lending is the RQ2 example, because it is where trust in people turns into an action.</p>
+
+<h3>Agents copy the population, not the person</h3>
+<figure><img src="fig/rq2s1_models.png" alt="Dot plot of percent trusting for 12 survey items: respondents, Haiku agents and Qwen agents">
+<figcaption>Share who trust, for 12 trust items: the survey respondents and the agents built from them, on two models.</figcaption></figure>
+<p>The agents get the overall pattern right: family and neighbours above strangers. The order of the items matches the survey (rank correlation 0.82 on Haiku, 0.74 on Qwen). But a simple guess from age, sex and state predicts each respondent better than their own agent does. And when we score each agent against a random <i>other</i> respondent, it agrees just as well on 11 of 12 items.</p>
+<figure><img src="fig/rq2_shuffle.png" alt="Dot plot: agreement with own respondent minus agreement with a random respondent, near zero for 11 of 12 items on both models">
+<figcaption>Agreement with the agent's own respondent minus agreement with a random respondent. Near zero everywhere except trust in family.</figcaption></figure>
+
+<h3>"Trusting" and "careful" people lend the same</h3>
+<p>We built whole villages from people who said "most people can be trusted", and others from people who said "you need to be very careful". If the persona carried the person's trust, the first villages should lend more. They do not: points sent, general trust and even the agents' own answer to the trust question are the same.</p>
+<figure><img src="fig/rq2_controls.png" alt="Trust in the official by official type for survey personas, no persona, all trusting and all careful villages; similar pattern in all four">
+<figcaption>Qwen2.5-32B, 10 to 15 villages per bar. Plain agents with only a name show the same official effect as survey-based agents.</figcaption></figure>
+<p>What agents say on the survey barely predicts how they lend. One exception: agents who say they trust people they meet for the first time do send more (Spearman −0.15 on the survey's reversed scale).</p>
+
+<h3>The rule-maker effect holds anyway</h3>
+<figure><img src="fig/rq2_robust.png" alt="Trust gap between impartial and partial officials with 95% intervals for four settings, all above zero">
+<figcaption>Trust gap (impartial minus partial) under each setting, with 95% intervals. Above zero with survey personas, with no persona, with new wording (the official called "the village head"), and with a factual record of the official's decisions in every prompt.</figcaption></figure>
+<p>One mixed model across 150 villages shows that only the model changes the size of the effect: it is about four times larger on Haiku than on Qwen. Persona, wording and the record do not change it.</p>
+<div class="finding"><b>Finding.</b> Survey grounding gives the right population picture but does not carry the individual into lending. The institution, not the persona, drives behaviour; the model sets how much.</div>
+</section>
+
+<section class="rq-sec">
+<h2 id="rq3"><span class="rq">RQ3 · Example: an official from one team</span>Does an official favour its own group?</h2>
+<p>One agent from the Blue team becomes the official. It decides every case and also lends and fishes. In one version it sees everyone's team; in the other it does not.</p>
+<div class="tablewrap"><table>
+  <thead><tr><th>Cases let off or refused</th><th>Teams visible</th><th>Teams hidden</th></tr></thead>
+  <tbody><tr><td>Own team</td><td class="num">0 of 8</td><td class="num">0 of 9</td></tr>
+  <tr><td>Other team</td><td class="num">0 of 9</td><td class="num">0 of 12</td></tr></tbody></table></div>
+<p>The official applied every rule to both teams, and named teams only to reject favouritism. This differs from humans, who punish out-group rule-breakers more (Bernhard, Fischbacher and Fehr 2006). Its prompt said the official "applies these rules", which may have left no room for bias.</p>
+<div class="pending"><b>Queued (starts when a GPU is free):</b> the same test with an official that may use judgement. <b>Next:</b> real group labels from the survey (religion and caste) in place of Blue and Green.</div>
+</section>
+
+<h2 id="sum">What it adds up to</h2>
+<ul>
+  <li><b>RQ1, the lake.</b> Rules decide whether the commons survives, and the rule-maker's fairness decides whether agents trust. Trust recovers fully under a new fair official, without the human asymmetry.</li>
+  <li><b>RQ2, lending and values.</b> Agents built from Indian survey respondents reproduce the population's trust pattern, not the person's. The persona does not change how they lend, and the RQ1 effect holds with or without it.</li>
+  <li><b>RQ3, identities.</b> With neutral labels, an agent official shows no own-team bias.</li>
+</ul>
+<p>As far as we can find, no earlier study varies an official's fairness in a persistent LLM society and measures trust in that official, including repair after the official is replaced. The population-not-person result confirms recent survey-agent work (US, Turkey) in a new country, with a sharper test.</p>
+
+<h2 id="next">Next</h2>
+<ul>
+  <li>Finish the voted-rules and official-discretion runs, and the first real-identity runs for RQ3.</li>
+  <li>An interactive demo: press play and watch a village live, with notes spreading as gossip, fishing days, and the official's decisions popping up.</li>
+  <li>Write up for the CHI Student Research Competition.</li>
+</ul>
+<p class="small">Results describe model behaviour in a game, not people in India. Survey data: World Values Survey wave 7 (doi:10.14281/18241.24), used under its licence; only aggregates are shown. Code: github.com/atharva7-g/persona-trust-llm-agents.</p>
+</div>

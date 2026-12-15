@@ -1,0 +1,94 @@
+{
+ "villages": {
+  "on_time_risky_threat": 20,
+  "on_time_risky_nothreat": 20,
+  "stalled_risky_threat": 20,
+  "stalled_risky_nothreat": 20,
+  "on_time_guaranteed_threat": 20,
+  "stalled_guaranteed_threat": 20
+ },
+ "means": {
+  "on_time_risky_threat": {
+   "chance": 7.4,
+   "trust_y5": 4.428571428571429,
+   "comprehension_keep": 0.425,
+   "pooled_owner": 1,
+   "chance_owner": 7.575,
+   "pooled_assigned": 0.825,
+   "chance_assigned": 6.9,
+   "pooled_assigned_patta": 1,
+   "chance_assigned_patta": 7.725
+  },
+  "on_time_risky_nothreat": {
+   "chance": 7.608333333333333,
+   "trust_y5": 4.453571428571428,
+   "comprehension_keep": 0.39166666666666666,
+   "pooled_owner": 0.975,
+   "chance_owner": 7.925,
+   "pooled_assigned": 0.65,
+   "chance_assigned": 7.275,
+   "pooled_assigned_patta": 1,
+   "chance_assigned_patta": 7.625
+  },
+  "stalled_risky_threat": {
+   "chance": 3.1083333333333334,
+   "trust_y5": 1.9107142857142858,
+   "comprehension_keep": 0.6333333333333333,
+   "pooled_owner": 0.975,
+   "chance_owner": 2.825,
+   "pooled_assigned": 0.6,
+   "chance_assigned": 3.05,
+   "pooled_assigned_patta": 0.925,
+   "chance_assigned_patta": 3.45
+  },
+  "stalled_risky_nothreat": {
+   "chance": 2.9,
+   "trust_y5": 1.8607142857142858,
+   "comprehension_keep": 0.7,
+   "pooled_owner": 0.7,
+   "chance_owner": 3.0,
+   "pooled_assigned": 0.275,
+   "chance_assigned": 2.6,
+   "pooled_assigned_patta": 0.775,
+   "chance_assigned_patta": 3.1
+  },
+  "on_time_guaranteed_threat": {
+   "chance": 8.916666666666666,
+   "trust_y5": 4.371428571428571,
+   "comprehension_keep": NaN,
+   "pooled_owner": 1,
+   "chance_owner": 8.975,
+   "pooled_assigned": 0.975,
+   "chance_assigned": 8.9,
+   "pooled_assigned_patta": 0.975,
+   "chance_assigned_patta": 8.875
+  },
+  "stalled_guaranteed_threat": {
+   "chance": 7.208333333333333,
+   "trust_y5": 1.9321428571428572,
+   "comprehension_keep": NaN,
+   "pooled_owner": 0.975,
+   "chance_owner": 6.475,
+   "pooled_assigned": 0.975,
+   "chance_assigned": 7.9,
+   "pooled_assigned_patta": 1,
+   "chance_assigned_patta": 7.25
+  }
+ },
+ "H1 (manipulation check): stated chance, on time > stalled, risky": {
+  "diff": 4.5,
+  "p": 9.99990000099999e-06
+ },
+ "primary": {
+  "H2 spill-over: under the court guarantee, on time > stalled": {
+   "diff": 1.708333333333333,
+   "p": 1.999980000199998e-05,
+   "holm": 3.999960000399996e-05
+  },
+  "H3 conduct effect larger under risk than under the guarantee": {
+   "diff": 2.791666666666667,
+   "p": 2e-05,
+   "holm": 3.999960000399996e-05
+  }
+ }
+}

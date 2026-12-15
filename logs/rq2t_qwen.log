@@ -1,0 +1,6 @@
+strict_shown {'returned': 0.85, 'short': 0.005, 'sent': 9.277}
+strict_hidden {'returned': 0.835, 'short': 0.005, 'sent': 9.445}
+lenient_shown {'returned': 0.795, 'short': 0.004, 'sent': 8.908}
+lenient_hidden {'returned': 0.841, 'short': 0.004, 'sent': 9.277}
+{'T1: shown, trusting > careful on points sent': (0.368, 0.008, 0.016), 'T2: shown, trusting > careful on share returned': (0.055, 0.012, 0.016)}
+{'H3: (strict - lenient) shown minus hidden, sent': [0.2, -0.165, 0.557]}

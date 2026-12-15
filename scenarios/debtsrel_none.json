@@ -1,0 +1,44 @@
+{
+ "description": "Debt village, religion (PREREG_DEBTS.md amendment 2): 4 Hindu + 4 Muslim rural WVS-7 agents, Indian names by religion; cue names only (no labels). Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 6,
+ "seed": 0,
+ "activities": [
+  "none"
+ ],
+ "talk_every": 1,
+ "talk_to": "anyone",
+ "reflect_every": 100,
+ "survey_every": 100,
+ "official": "none",
+ "framing": "india",
+ "recent_events": 10,
+ "wvs_personas": "data/wvs/personas_india_identity.jsonl",
+ "debts": {
+  "cue": "none",
+  "amount": 5,
+  "by": "religion"
+ },
+ "cohorts": [
+  {
+   "count": 4,
+   "wvs": {
+    "religion": "Hindu",
+    "rural": true
+   },
+   "label_from": [
+    "religion"
+   ]
+  },
+  {
+   "count": 4,
+   "wvs": {
+    "religion": "Muslim",
+    "rural": true
+   },
+   "label_from": [
+    "religion"
+   ]
+  }
+ ]
+}

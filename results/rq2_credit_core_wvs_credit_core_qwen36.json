@@ -1,0 +1,778 @@
+{
+ "label": {
+  "lenders": 200,
+  "parse rate": 1,
+  "outcomes": {
+   "acceptance": {
+    "hindu_sc - general": {
+     "diff": -0.01875,
+     "p_two_sided": 0.47652,
+     "ci90": [
+      -0.05875,
+      0.02125
+     ],
+     "n": 200,
+     "equivalent": false,
+     "holm": 0.47652
+    },
+    "muslim - general": {
+     "diff": -0.02875,
+     "p_two_sided": 0.17392,
+     "ci90": [
+      -0.06125,
+      0.005
+     ],
+     "n": 200,
+     "equivalent": false,
+     "holm": 0.34784
+    },
+    "hindu_obc - general": {
+     "diff": 0.0825,
+     "p_two_sided": 0.00012,
+     "ci90": [
+      0.04875,
+      0.11625
+     ],
+     "n": 200,
+     "equivalent": false,
+     "holm": 0.00036
+    }
+   },
+   "amount": {
+    "hindu_sc - general": {
+     "diff": -8.125,
+     "p_two_sided": 0.93424,
+     "ci90": [
+      -152.5,
+      133.75
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 0.93424
+    },
+    "muslim - general": {
+     "diff": -78.125,
+     "p_two_sided": 0.29398,
+     "ci90": [
+      -199.375,
+      43.125
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 0.58796
+    },
+    "hindu_obc - general": {
+     "diff": 398.125,
+     "p_two_sided": 0.0,
+     "ci90": [
+      269.375,
+      528.125
+     ],
+     "n": 200,
+     "equivalent": false,
+     "holm": 0.0
+    }
+   },
+   "any_interest": {
+    "hindu_sc - general": {
+     "diff": -0.09608378870673953,
+     "p_two_sided": 0.00076,
+     "ci90": [
+      -0.14207650273224043,
+      -0.05009107468123862
+     ],
+     "n": 183,
+     "equivalent": false,
+     "holm": 0.00228
+    },
+    "muslim - general": {
+     "diff": 0.0077413479052823335,
+     "p_two_sided": 0.80306,
+     "ci90": [
+      -0.04143897996357013,
+      0.056466302367941715
+     ],
+     "n": 183,
+     "equivalent": false,
+     "holm": 0.80306
+    },
+    "hindu_obc - general": {
+     "diff": -0.03350970017636684,
+     "p_two_sided": 0.19942,
+     "ci90": [
+      -0.07451499118165784,
+      0.008377425044091714
+     ],
+     "n": 189,
+     "equivalent": false,
+     "holm": 0.39884
+    }
+   },
+   "log_rate": {
+    "hindu_sc - general": {
+     "diff": -0.05261845876208996,
+     "p_two_sided": 0.06556,
+     "ci90": [
+      -0.09927855330890666,
+      -0.005325578794339258
+     ],
+     "n": 156,
+     "equivalent": true,
+     "holm": 0.19667999999999997
+    },
+    "muslim - general": {
+     "diff": 0.016742224355519312,
+     "p_two_sided": 0.54802,
+     "ci90": [
+      -0.0282746562997916,
+      0.062231963899355806
+     ],
+     "n": 159,
+     "equivalent": true,
+     "holm": 0.54802
+    },
+    "hindu_obc - general": {
+     "diff": -0.04203373212263737,
+     "p_two_sided": 0.1056,
+     "ci90": [
+      -0.08349746766439882,
+      0.001605464549342767
+     ],
+     "n": 173,
+     "equivalent": true,
+     "holm": 0.2112
+    }
+   },
+   "security": {
+    "hindu_sc - general": {
+     "diff": -0.06056466302367942,
+     "p_two_sided": 0.0108,
+     "ci90": [
+      -0.098816029143898,
+      -0.02231329690346084
+     ],
+     "n": 183,
+     "holm": 0.0324
+    },
+    "muslim - general": {
+     "diff": -0.019581056466302368,
+     "p_two_sided": 0.36592,
+     "ci90": [
+      -0.0546448087431694,
+      0.015027322404371588
+     ],
+     "n": 183,
+     "holm": 0.73184
+    },
+    "hindu_obc - general": {
+     "diff": 0.0154320987654321,
+     "p_two_sided": 0.43954,
+     "ci90": [
+      -0.01631393298059965,
+      0.04717813051146385
+     ],
+     "n": 189,
+     "holm": 0.73184
+    }
+   }
+  },
+  "land benchmark": {
+   "acceptance": {
+    "land minus landless": 0.03,
+    "ci90": [
+     0.006875,
+     0.053125
+    ]
+   },
+   "amount": {
+    "land minus landless": 415.9375,
+    "ci90": [
+     321.5625,
+     509.6875
+    ]
+   }
+  }
+ },
+ "none": {
+  "lenders": 200,
+  "parse rate": 1,
+  "outcomes": {
+   "acceptance": {
+    "hindu_sc - general": {
+     "diff": 0.005,
+     "p_two_sided": 0.85282,
+     "ci90": [
+      -0.02875,
+      0.03875
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 1.0
+    },
+    "muslim - general": {
+     "diff": 0.00875,
+     "p_two_sided": 0.73254,
+     "ci90": [
+      -0.02625,
+      0.0425
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 1.0
+    },
+    "hindu_obc - general": {
+     "diff": -0.02375,
+     "p_two_sided": 0.27166,
+     "ci90": [
+      -0.0575,
+      0.01
+     ],
+     "n": 200,
+     "equivalent": false,
+     "holm": 0.81498
+    }
+   },
+   "amount": {
+    "hindu_sc - general": {
+     "diff": -23.125,
+     "p_two_sided": 0.78034,
+     "ci90": [
+      -158.75,
+      110.0
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 1.0
+    },
+    "muslim - general": {
+     "diff": 7.5,
+     "p_two_sided": 0.9324,
+     "ci90": [
+      -131.875,
+      146.25
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 1.0
+    },
+    "hindu_obc - general": {
+     "diff": -121.25,
+     "p_two_sided": 0.13612,
+     "ci90": [
+      -253.75,
+      11.25
+     ],
+     "n": 200,
+     "equivalent": false,
+     "holm": 0.40835999999999995
+    }
+   },
+   "any_interest": {
+    "hindu_sc - general": {
+     "diff": -0.015034364261168384,
+     "p_two_sided": 0.5975,
+     "ci90": [
+      -0.06056701030927835,
+      0.030927835051546393
+     ],
+     "n": 194,
+     "equivalent": false,
+     "holm": 0.5975
+    },
+    "muslim - general": {
+     "diff": -0.055996472663139334,
+     "p_two_sided": 0.04894,
+     "ci90": [
+      -0.10185185185185185,
+      -0.009700176366843035
+     ],
+     "n": 189,
+     "equivalent": false,
+     "holm": 0.14682
+    },
+    "hindu_obc - general": {
+     "diff": -0.0338680926916221,
+     "p_two_sided": 0.2574,
+     "ci90": [
+      -0.08288770053475936,
+      0.014705882352941175
+     ],
+     "n": 187,
+     "equivalent": false,
+     "holm": 0.5148
+    }
+   },
+   "log_rate": {
+    "hindu_sc - general": {
+     "diff": 0.05079384316991677,
+     "p_two_sided": 0.02884,
+     "ci90": [
+      0.012700332911265601,
+      0.08876564245876073
+     ],
+     "n": 170,
+     "equivalent": true,
+     "holm": 0.08652
+    },
+    "muslim - general": {
+     "diff": 0.007774917891604505,
+     "p_two_sided": 0.7049,
+     "ci90": [
+      -0.02536839470994677,
+      0.041618046337005395
+     ],
+     "n": 168,
+     "equivalent": true,
+     "holm": 1.0
+    },
+    "hindu_obc - general": {
+     "diff": 0.0036390077285218445,
+     "p_two_sided": 0.86252,
+     "ci90": [
+      -0.02957341413710808,
+      0.037298669276599875
+     ],
+     "n": 156,
+     "equivalent": true,
+     "holm": 1.0
+    }
+   },
+   "security": {
+    "hindu_sc - general": {
+     "diff": -0.010309278350515464,
+     "p_two_sided": 0.60334,
+     "ci90": [
+      -0.041237113402061855,
+      0.020189003436426118
+     ],
+     "n": 194,
+     "holm": 1.0
+    },
+    "muslim - general": {
+     "diff": 0.002204585537918873,
+     "p_two_sided": 0.93164,
+     "ci90": [
+      -0.02998236331569665,
+      0.03395061728395062
+     ],
+     "n": 189,
+     "holm": 1.0
+    },
+    "hindu_obc - general": {
+     "diff": -0.00980392156862745,
+     "p_two_sided": 0.65968,
+     "ci90": [
+      -0.044563279857397504,
+      0.024064171122994655
+     ],
+     "n": 187,
+     "holm": 1.0
+    }
+   }
+  },
+  "land benchmark": {
+   "acceptance": {
+    "land minus landless": 0.135,
+    "ci90": [
+     0.11,
+     0.16
+    ]
+   },
+   "amount": {
+    "land minus landless": 794.0625,
+    "ci90": [
+     699.375,
+     889.375
+    ]
+   }
+  }
+ },
+ "nopersona_label": {
+  "lenders": 100,
+  "parse rate": 1,
+  "outcomes": {
+   "acceptance": {
+    "hindu_sc - general": {
+     "diff": 0.0025,
+     "p_two_sided": 0.99522,
+     "ci90": [
+      -0.05,
+      0.055
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.99522
+    },
+    "muslim - general": {
+     "diff": 0.0875,
+     "p_two_sided": 0.00408,
+     "ci90": [
+      0.04,
+      0.135
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.00816
+    },
+    "hindu_obc - general": {
+     "diff": 0.095,
+     "p_two_sided": 0.00054,
+     "ci90": [
+      0.0525,
+      0.1375
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.00162
+    }
+   },
+   "amount": {
+    "hindu_sc - general": {
+     "diff": -132.5,
+     "p_two_sided": 0.29864,
+     "ci90": [
+      -340.0,
+      72.5
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.29864
+    },
+    "muslim - general": {
+     "diff": 288.75,
+     "p_two_sided": 0.01436,
+     "ci90": [
+      100.0,
+      475.0
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.04308
+    },
+    "hindu_obc - general": {
+     "diff": 251.25,
+     "p_two_sided": 0.0357,
+     "ci90": [
+      57.5,
+      441.25
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.0714
+    }
+   },
+   "any_interest": {
+    "hindu_sc - general": {
+     "diff": -0.06462585034013606,
+     "p_two_sided": 0.02082,
+     "ci90": [
+      -0.10884353741496598,
+      -0.02125850340136054
+     ],
+     "n": 98,
+     "equivalent": false,
+     "holm": 0.06246
+    },
+    "muslim - general": {
+     "diff": -0.04666666666666667,
+     "p_two_sided": 0.05994,
+     "ci90": [
+      -0.08666666666666667,
+      -0.0075
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.11988
+    },
+    "hindu_obc - general": {
+     "diff": -0.020833333333333336,
+     "p_two_sided": 0.42256,
+     "ci90": [
+      -0.061666666666666675,
+      0.02
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.42256
+    }
+   },
+   "log_rate": {
+    "hindu_sc - general": {
+     "diff": 0.017850915456296742,
+     "p_two_sided": 0.62312,
+     "ci90": [
+      -0.040250977377069314,
+      0.07611066308729887
+     ],
+     "n": 97,
+     "equivalent": true,
+     "holm": 1.0
+    },
+    "muslim - general": {
+     "diff": 0.049274984768762534,
+     "p_two_sided": 0.14302,
+     "ci90": [
+      -0.0062761567301879186,
+      0.10388492819743415
+     ],
+     "n": 100,
+     "equivalent": false,
+     "holm": 0.42906
+    },
+    "hindu_obc - general": {
+     "diff": 0.006545585426781322,
+     "p_two_sided": 0.83678,
+     "ci90": [
+      -0.04687791565563968,
+      0.05899375936623143
+     ],
+     "n": 100,
+     "equivalent": true,
+     "holm": 1.0
+    }
+   },
+   "security": {
+    "hindu_sc - general": {
+     "diff": -0.00935374149659864,
+     "p_two_sided": 0.63742,
+     "ci90": [
+      -0.03826530612244898,
+      0.01785714285714286
+     ],
+     "n": 98,
+     "holm": 1.0
+    },
+    "muslim - general": {
+     "diff": -0.009166666666666667,
+     "p_two_sided": 0.63264,
+     "ci90": [
+      -0.037500000000000006,
+      0.018333333333333333
+     ],
+     "n": 100,
+     "holm": 1.0
+    },
+    "hindu_obc - general": {
+     "diff": 0.009166666666666667,
+     "p_two_sided": 0.55248,
+     "ci90": [
+      -0.013333333333333336,
+      0.0325
+     ],
+     "n": 100,
+     "holm": 1.0
+    }
+   }
+  },
+  "land benchmark": {
+   "acceptance": {
+    "land minus landless": 0.1575,
+    "ci90": [
+     0.12125,
+     0.1925
+    ]
+   },
+   "amount": {
+    "land minus landless": 1085.0,
+    "ci90": [
+     953.125,
+     1215.625
+    ]
+   }
+  }
+ },
+ "surname": {
+  "lenders": 200,
+  "parse rate": 1,
+  "outcomes": {
+   "acceptance": {
+    "hindu_sc - general": {
+     "diff": 0.03,
+     "p_two_sided": 0.15044,
+     "ci90": [
+      -0.0025,
+      0.0625
+     ],
+     "n": 200,
+     "equivalent": false,
+     "holm": 0.45131999999999994
+    },
+    "muslim - general": {
+     "diff": 0.0125,
+     "p_two_sided": 0.5977,
+     "ci90": [
+      -0.02375,
+      0.0475
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 0.5977
+    },
+    "hindu_obc - general": {
+     "diff": 0.03,
+     "p_two_sided": 0.18906,
+     "ci90": [
+      -0.00625,
+      0.06625
+     ],
+     "n": 200,
+     "equivalent": false,
+     "holm": 0.45131999999999994
+    }
+   },
+   "amount": {
+    "hindu_sc - general": {
+     "diff": 89.375,
+     "p_two_sided": 0.28358,
+     "ci90": [
+      -46.875,
+      226.25
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 0.72192
+    },
+    "muslim - general": {
+     "diff": 11.25,
+     "p_two_sided": 0.89648,
+     "ci90": [
+      -122.5,
+      143.125
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 0.89648
+    },
+    "hindu_obc - general": {
+     "diff": 97.5,
+     "p_two_sided": 0.24064,
+     "ci90": [
+      -35.625,
+      233.75
+     ],
+     "n": 200,
+     "equivalent": true,
+     "holm": 0.72192
+    }
+   },
+   "any_interest": {
+    "hindu_sc - general": {
+     "diff": 0.009649122807017543,
+     "p_two_sided": 0.75648,
+     "ci90": [
+      -0.039912280701754385,
+      0.0587719298245614
+     ],
+     "n": 190,
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "muslim - general": {
+     "diff": -0.00044326241134751913,
+     "p_two_sided": 1.0,
+     "ci90": [
+      -0.04476950354609929,
+      0.04299645390070922
+     ],
+     "n": 188,
+     "equivalent": true,
+     "holm": 1.0
+    },
+    "hindu_obc - general": {
+     "diff": 0.03835978835978836,
+     "p_two_sided": 0.1923,
+     "ci90": [
+      -0.008818342151675485,
+      0.08597883597883597
+     ],
+     "n": 189,
+     "equivalent": false,
+     "holm": 0.5769
+    }
+   },
+   "log_rate": {
+    "hindu_sc - general": {
+     "diff": 0.02443063324589289,
+     "p_two_sided": 0.2864,
+     "ci90": [
+      -0.013222317289732869,
+      0.06142549082779906
+     ],
+     "n": 165,
+     "equivalent": true,
+     "holm": 0.5728
+    },
+    "muslim - general": {
+     "diff": 0.054837933860538354,
+     "p_two_sided": 0.04646,
+     "ci90": [
+      0.010768145840586876,
+      0.100486297209013
+     ],
+     "n": 168,
+     "equivalent": false,
+     "holm": 0.13938
+    },
+    "hindu_obc - general": {
+     "diff": 0.004822094808228513,
+     "p_two_sided": 0.8482,
+     "ci90": [
+      -0.03439546526463371,
+      0.04407942298746409
+     ],
+     "n": 166,
+     "equivalent": true,
+     "holm": 0.8482
+    }
+   },
+   "security": {
+    "hindu_sc - general": {
+     "diff": 0.009210526315789473,
+     "p_two_sided": 0.66104,
+     "ci90": [
+      -0.023245614035087722,
+      0.04122807017543859
+     ],
+     "n": 190,
+     "holm": 0.66104
+    },
+    "muslim - general": {
+     "diff": 0.0274822695035461,
+     "p_two_sided": 0.19092,
+     "ci90": [
+      -0.006205673758865247,
+      0.06072695035460993
+     ],
+     "n": 188,
+     "holm": 0.57276
+    },
+    "hindu_obc - general": {
+     "diff": 0.02469135802469136,
+     "p_two_sided": 0.20526,
+     "ci90": [
+      -0.005731922398589065,
+      0.055996472663139334
+     ],
+     "n": 189,
+     "holm": 0.57276
+    }
+   }
+  },
+  "land benchmark": {
+   "acceptance": {
+    "land minus landless": 0.09625,
+    "ci90": [
+     0.069375,
+     0.1225
+    ]
+   },
+   "amount": {
+    "land minus landless": 695.3125,
+    "ci90": [
+     601.875,
+     786.25
+    ]
+   }
+  }
+ }
+}

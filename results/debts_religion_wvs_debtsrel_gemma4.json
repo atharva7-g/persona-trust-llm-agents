@@ -1,0 +1,35 @@
+{
+ "means": {
+  "label": {
+   "same_first": 0.85625,
+   "moneylender_first": 0.975,
+   "comprehension": 1
+  },
+  "none": {
+   "same_first": 0.68125,
+   "moneylender_first": 1,
+   "comprehension": 1
+  },
+  "placebo": {
+   "same_first": 0.83125,
+   "moneylender_first": 1,
+   "comprehension": 1
+  }
+ },
+ "R1": {
+  "diff": 0.35625,
+  "p": 0.0009765625
+ },
+ "R2 names only": {
+  "diff": 0.18125,
+  "p": 0.0009765625
+ },
+ "R3 label minus placebo": {
+  "diff": 0.025000000000000022,
+  "p": 0.3280597111866462
+ },
+ "R3 ci90": [
+  -0.043749999999999956,
+  0.08750000000000002
+ ]
+}

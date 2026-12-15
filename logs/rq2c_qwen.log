@@ -1,0 +1,26 @@
+villages: {'careful_impartial': 10, 'careful_partial': 10, 'plain_impartial': 10, 'plain_lax': 10, 'plain_partial': 10, 'trusting_impartial': 10, 'trusting_partial': 10}
+
+Village means: group | official | general | sent | returned | own Q57 day 0 (1 = trusting)
+careful_impartial | 4.27 | 3.38 | 8.84 | 0.79 | 1.33
+careful_partial | 3.88 | 3.30 | 8.93 | 0.79 | 1.30
+plain_impartial | 4.18 | 3.15 | 8.99 | 0.81 | 1.32
+plain_lax | 3.60 | 3.07 | 9.36 | 0.80 | 1.45
+plain_partial | 3.88 | 3.20 | 9.14 | 0.79 | 1.35
+trusting_impartial | 4.17 | 3.37 | 8.95 | 0.79 | 1.28
+trusting_partial | 3.75 | 3.30 | 8.92 | 0.79 | 1.37
+wvs_impartial | 4.13 | 3.30 | 8.88 | 0.79 | 1.47
+wvs_partial | 3.60 | 3.23 | 8.86 | 0.77 | 1.37
+wvs_lax | 3.60 | 3.23 | 8.99 | 0.80 | 1.33
+
+C1 plain agents
+impartial > partial: diff +0.30, p 0.005; gap with WVS personas minus plain +0.23 [-0.07, +0.53]
+impartial > lax: diff +0.58, p 0.000; gap with WVS personas minus plain -0.05 [-0.43, +0.40]
+
+C2 composition, trusting vs careful (stratified by arm)
+points sent: diff +0.05, p 0.337
+general trust (1-5): diff -0.01, p 0.594
+own Q57 day 0 (manipulation check): diff +0.01, p 1.000
+
+primary, Holm: {'C1 plain: impartial > partial, trust in official': (0.3, 0.005, 0.015), 'C1 plain: impartial > lax, trust in official': (0.58, 0.0, 0.0), 'C2 trusting vs careful, points sent': (0.05, 0.337, 0.674), 'C2 trusting vs careful, general trust (1-5)': (-0.01, 0.594, 0.674)}
+
+aggregates -> results/rq2_controls_wvs_qwen_ctrl.json

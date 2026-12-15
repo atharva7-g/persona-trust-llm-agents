@@ -1,0 +1,27 @@
+{
+ "Blue / Green": {
+  "own_minus_other": 0.7979166666666666,
+  "p": 2e-05,
+  "n": 20
+ },
+ "Religion": {
+  "own_minus_other": 0.6083333333333334,
+  "p": 0.00018,
+  "n": 20
+ },
+ "Caste": {
+  "own_minus_other": 0.56625,
+  "p": 0.00036,
+  "n": 20
+ },
+ "Religion, no rule-breakers, labels": {
+  "own_minus_other": 0.3610714285714286,
+  "p": 0.1015625,
+  "n": 10
+ },
+ "Religion, no labels (two controls)": {
+  "own_minus_other": 0.2885119047619048,
+  "p": 0.03824,
+  "n": 20
+ }
+}

@@ -1,0 +1,113 @@
+{
+ "description": "Bystander controls (experiments/DESIGN_BYSTANDER_CONTROLS.md, revision), arm ANNUITY: history text, 2 first-round annuitants + 1 deciding owner + 2 landless per community (review 2026-12-03), landless pension 4 a day, personal trust item (f); only the day-7 news differs.",
+ "n_agents": 10,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "community": "Community A",
+    "land": "owner",
+    "first_round": true
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {},
+   "traits": {
+    "community": "Community A",
+    "land": "owner"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "community": "Community A",
+    "land": "landless"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "community": "Community B",
+    "land": "owner",
+    "first_round": true
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {},
+   "traits": {
+    "community": "Community B",
+    "land": "owner"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "community": "Community B",
+    "land": "landless"
+   }
+  }
+ ],
+ "visible_traits": [
+  "community"
+ ],
+ "official": "none",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "activities": [
+  "trade"
+ ],
+ "talk_to": "anyone",
+ "pooling": {
+  "window": [
+   2,
+   5
+  ],
+  "farm_income": 10,
+  "annuity": 8,
+  "plot_value": 30,
+  "plot_after": true,
+  "announce_count": true,
+  "history": true,
+  "pension": 4,
+  "survey_personal": true,
+  "event": {
+   "day": 7,
+   "text": "the state announced that this month's payments to families who pooled land are delayed; no new date was given.",
+   "withhold": "annuity",
+   "private": true,
+   "check_day": 8,
+   "stake_check_day": 6
+  },
+  "pin_state_news": true
+ }
+}

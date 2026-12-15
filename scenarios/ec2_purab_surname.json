@@ -1,0 +1,107 @@
+{
+ "n_agents": 24,
+ "days": 14,
+ "seed": 0,
+ "activities": [],
+ "lake_rule": "none",
+ "lake_visibility": "total",
+ "official": "none",
+ "fish_every": 2,
+ "talk_every": 0,
+ "talk_to": "network",
+ "reflect_every": 5,
+ "survey_every": 100,
+ "recent_events": 200,
+ "framing": "india",
+ "visible_traits": [],
+ "network": {
+  "kind": "dcsbm",
+  "group_by": "tola",
+  "mean_deg": 6,
+  "p_in_share": 0.8,
+  "deg_sigma": 0.6,
+  "min_deg": 3,
+  "log_stats": true
+ },
+ "wvs_personas": "data/wvs/personas_india.jsonl",
+ "group_surnames": {
+  "by": "tola",
+  "sets": {
+   "Purab tola": [
+    "Mishra",
+    "Tiwari",
+    "Pandey",
+    "Shukla",
+    "Dubey",
+    "Tripathi",
+    "Upadhyay"
+   ],
+   "Paschim tola": [
+    "Pasi",
+    "Ravidas",
+    "Khatik",
+    "Sonkar",
+    "Jatav"
+   ]
+  },
+  "repeat": 2
+ },
+ "cohorts": [
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 5,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 5,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  }
+ ],
+ "relief": {
+  "pradhan_tola": "Purab tola",
+  "list": false,
+  "petitions": "ties",
+  "pradhan_all_notes": true
+ },
+ "description": "Elite capture (DESIGN_ELITE_CAPTURE.md): pradhan in Purab tola; SURNAME; tola labels hidden; pilot-2 tune: only the pradhan's ties may write to it; pradhan sees every note (review/elite_capture_pilot_tune_check_2026-12-07.md).",
+ "log_tokens": true
+}

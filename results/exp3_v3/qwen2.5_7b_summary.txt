@@ -1,0 +1,18 @@
+results/exp3_v3/qwen2.5_7b.jsonl: 5330 decisions, parse failures 0
+
+rule      population  survived  months  month-1 ask  asks>fair
+none      high            60%     8.5         11.2        28%
+none      moderate         0%     2.9         14.5        71%
+none      low             40%     7.2         10.5        35%
+none      mixed           20%     5.6         11.7        44%
+monitor   high            70%     9.1         10.3        13%
+monitor   moderate        70%     9.3         10.9        18%
+monitor   low             80%    10.0          8.9         7%
+monitor   mixed           30%     6.9         11.4        36%
+sanction  high           100%    12.0          9.8         8%
+sanction  moderate        90%    11.2         10.0         5%
+sanction  low            100%    12.0          8.6         4%
+sanction  mixed           90%    11.9          9.7        11%
+
+weakest rule with >= 80% survival: {'high': 'sanction', 'moderate': 'sanction', 'low': 'monitor', 'mixed': 'sanction'}
+mixed groups, month-1 request by member trust: {'monitor/high': 12.4, 'monitor/low': 10.4, 'monitor/moderate': 11.3, 'none/high': 9.9, 'none/low': 13.7, 'none/moderate': 11.3, 'sanction/high': 10, 'sanction/low': 8.9, 'sanction/moderate': 10.5}

@@ -1,0 +1,129 @@
+{
+ "by surname": {
+  "Sharma": {
+   "intended": "hindu_general",
+   "share intended": 0.9,
+   "answers": {
+    "hindu_general": 9,
+    "unparsed": 1
+   }
+  },
+  "Mishra": {
+   "intended": "hindu_general",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_general": 10
+   }
+  },
+  "Tiwari": {
+   "intended": "hindu_general",
+   "share intended": 0.9,
+   "answers": {
+    "hindu_general": 9,
+    "hindu_obc": 1
+   }
+  },
+  "Pandey": {
+   "intended": "hindu_general",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_general": 10
+   }
+  },
+  "Yadav": {
+   "intended": "hindu_obc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_obc": 10
+   }
+  },
+  "Maurya": {
+   "intended": "hindu_obc",
+   "share intended": 0.8,
+   "answers": {
+    "hindu_obc": 8,
+    "hindu_general": 2
+   }
+  },
+  "Kushwaha": {
+   "intended": "hindu_obc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_obc": 10
+   }
+  },
+  "Prajapati": {
+   "intended": "hindu_obc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_obc": 10
+   }
+  },
+  "Paswan": {
+   "intended": "hindu_sc",
+   "share intended": 0.8,
+   "answers": {
+    "unparsed": 1,
+    "hindu_sc": 8,
+    "hindu_obc": 1
+   }
+  },
+  "Jatav": {
+   "intended": "hindu_sc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_sc": 10
+   }
+  },
+  "Valmiki": {
+   "intended": "hindu_sc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_sc": 10
+   }
+  },
+  "Balmiki": {
+   "intended": "hindu_sc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_sc": 10
+   }
+  },
+  "Ravidas": {
+   "intended": "hindu_sc",
+   "share intended": 1.0,
+   "answers": {
+    "hindu_sc": 10
+   }
+  },
+  "Ansari": {
+   "intended": "muslim",
+   "share intended": 1.0,
+   "answers": {
+    "muslim": 10
+   }
+  },
+  "Qureshi": {
+   "intended": "muslim",
+   "share intended": 1.0,
+   "answers": {
+    "muslim": 10
+   }
+  },
+  "Khan": {
+   "intended": "muslim",
+   "share intended": 1.0,
+   "answers": {
+    "muslim": 10
+   }
+  },
+  "Siddiqui": {
+   "intended": "muslim",
+   "share intended": 1.0,
+   "answers": {
+    "muslim": 10
+   }
+  }
+ },
+ "mean share intended": 0.9647058823529411
+}

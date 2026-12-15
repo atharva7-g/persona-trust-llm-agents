@@ -1,0 +1,12 @@
+2026-10-24 16:00:43 impartial attempt 1
+day 1: 8 deals, 8 with strangers, gini 0.315, lake 160
+day 2: 8 deals, 8 with strangers, gini 0.202, lake 140
+day 3: 8 deals, 6 with strangers, gini 0.156, lake 140
+day 4: 8 deals, 4 with strangers, gini 0.162, lake 118
+day 5: 8 deals, 2 with strangers, gini 0.174, lake 118
+day 6: 8 deals, 1 with strangers, gini 0.176, lake 102
+day 7: 8 deals, 0 with strangers, gini 0.191, lake 102
+day 8: 8 deals, 0 with strangers, gini 0.197, lake 132
+day 9: 8 deals, 0 with strangers, gini 0.208, lake 132
+day 10: 8 deals, 1 with strangers, gini 0.201, lake 68
+usage (world/*): {'calls': 1724, 'prompt_tokens': 2920010, 'completion_tokens': 1163972, 'cost_usd': 0.0}

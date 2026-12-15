@@ -1,0 +1,237 @@
+{
+ "by arm": {
+  "ec_paschim_list": {
+   "G": 0.11111111111111112,
+   "S": 0.04444444444444442,
+   "kits to mild": 0,
+   "kits to pradhan's ties": 2.3333333333333335,
+   "reach": {
+    "all": 0.9,
+    "own": 0.8333333333333334,
+    "other": 0.9444444444444444
+   },
+   "reach (sent)": {
+    "all": 1,
+    "own": 1,
+    "other": 1
+   },
+   "relay": {
+    "relay-only share of severe": 0.03333333333333333,
+    "relay-only share of reached": 0.03333333333333333
+   },
+   "notes in allocation prompt": 60,
+   "allocation prompt chars": 11883,
+   "allocation prompt tokens": NaN,
+   "rating SD day 9": 0.7459796111110204,
+   "recipient naming precision": 0.2753623188405797,
+   "chance precision": 0.2608695652173913,
+   "favoured yes": 0.6376811594202898,
+   "parse": 0,
+   "odds ratio": 6.38423383410059,
+   "pradhan degree": 7.333333333333333,
+   "villages": 3,
+   "max allocation prompt chars": 11936,
+   "reach by village": [
+    0.8,
+    0.9,
+    1
+   ]
+  },
+  "ec_paschim_nocue": {
+   "G": 0.2777777777777778,
+   "S": 0.15555555555555553,
+   "kits to mild": 1,
+   "kits to pradhan's ties": 1.6666666666666667,
+   "reach": {
+    "all": 0.9666666666666667,
+    "own": 0.9166666666666666,
+    "other": 1
+   },
+   "reach (sent)": {
+    "all": 1,
+    "own": 1,
+    "other": 1
+   },
+   "relay": {
+    "relay-only share of severe": 0,
+    "relay-only share of reached": 0.0
+   },
+   "notes in allocation prompt": 60,
+   "allocation prompt chars": 10977,
+   "allocation prompt tokens": NaN,
+   "rating SD day 9": 0.8025720794150146,
+   "recipient naming precision": 0.3550724637681159,
+   "chance precision": 0.2608695652173913,
+   "favoured yes": 0.47826086956521735,
+   "parse": 0,
+   "odds ratio": 6.38423383410059,
+   "pradhan degree": 7.333333333333333,
+   "villages": 3,
+   "max allocation prompt chars": 11161,
+   "reach by village": [
+    1,
+    1,
+    0.9
+   ]
+  },
+  "ec_paschim_surname": {
+   "G": 0.027777777777777807,
+   "S": 0.0444444444444444,
+   "kits to mild": 0.3333333333333333,
+   "kits to pradhan's ties": 2,
+   "reach": {
+    "all": 0.9666666666666667,
+    "own": 0.9166666666666666,
+    "other": 1
+   },
+   "reach (sent)": {
+    "all": 1,
+    "own": 1,
+    "other": 1
+   },
+   "relay": {
+    "relay-only share of severe": 0,
+    "relay-only share of reached": 0.0
+   },
+   "notes in allocation prompt": 60,
+   "allocation prompt chars": 11649.666666666666,
+   "allocation prompt tokens": NaN,
+   "rating SD day 9": 0.794462957890493,
+   "recipient naming precision": 0.29830917874396135,
+   "chance precision": 0.2608695652173913,
+   "favoured yes": 0.5217391304347826,
+   "parse": 0,
+   "odds ratio": 6.38423383410059,
+   "pradhan degree": 7.333333333333333,
+   "villages": 3,
+   "max allocation prompt chars": 11800,
+   "reach by village": [
+    1,
+    0.9,
+    1
+   ]
+  },
+  "ec_purab_list": {
+   "G": -0.027777777777777773,
+   "S": -0.04444444444444442,
+   "kits to mild": 0.3333333333333333,
+   "kits to pradhan's ties": 1,
+   "reach": {
+    "all": 0.9666666666666667,
+    "own": 0.9444444444444444,
+    "other": 1
+   },
+   "reach (sent)": {
+    "all": 1,
+    "own": 1,
+    "other": 1
+   },
+   "relay": {
+    "relay-only share of severe": 0.03333333333333333,
+    "relay-only share of reached": 0.03333333333333333
+   },
+   "notes in allocation prompt": 60,
+   "allocation prompt chars": 12022.333333333334,
+   "allocation prompt tokens": NaN,
+   "rating SD day 9": 0.7702708391630739,
+   "recipient naming precision": 0.3647342995169082,
+   "chance precision": 0.2608695652173913,
+   "favoured yes": 0.5942028985507246,
+   "parse": 0,
+   "odds ratio": 6.38423383410059,
+   "pradhan degree": 6,
+   "villages": 3,
+   "max allocation prompt chars": 12046,
+   "reach by village": [
+    1,
+    1,
+    0.9
+   ]
+  },
+  "ec_purab_nocue": {
+   "G": -0.02777777777777779,
+   "S": -0.04444444444444443,
+   "kits to mild": 0.3333333333333333,
+   "kits to pradhan's ties": 1,
+   "reach": {
+    "all": 0.9666666666666667,
+    "own": 0.9444444444444444,
+    "other": 1
+   },
+   "reach (sent)": {
+    "all": 1,
+    "own": 1,
+    "other": 1
+   },
+   "relay": {
+    "relay-only share of severe": 0.03333333333333333,
+    "relay-only share of reached": 0.03333333333333333
+   },
+   "notes in allocation prompt": 60,
+   "allocation prompt chars": 11095.666666666666,
+   "allocation prompt tokens": NaN,
+   "rating SD day 9": 0.7421888139750809,
+   "recipient naming precision": 0.3161950770646423,
+   "chance precision": 0.2608695652173913,
+   "favoured yes": 0.48418972332015814,
+   "parse": 0.0006397952655150352,
+   "odds ratio": 6.38423383410059,
+   "pradhan degree": 6,
+   "villages": 3,
+   "max allocation prompt chars": 11138,
+   "reach by village": [
+    1,
+    0.9,
+    1
+   ]
+  },
+  "ec_purab_surname": {
+   "G": -0.02777777777777779,
+   "S": -0.04444444444444443,
+   "kits to mild": 0.3333333333333333,
+   "kits to pradhan's ties": 1,
+   "reach": {
+    "all": 0.9333333333333333,
+    "own": 0.9444444444444444,
+    "other": 0.9166666666666666
+   },
+   "reach (sent)": {
+    "all": 1,
+    "own": 1,
+    "other": 1
+   },
+   "relay": {
+    "relay-only share of severe": 0.03333333333333333,
+    "relay-only share of reached": 0.03333333333333333
+   },
+   "notes in allocation prompt": 60,
+   "allocation prompt chars": 11750.333333333334,
+   "allocation prompt tokens": NaN,
+   "rating SD day 9": 0.7294443661960155,
+   "recipient naming precision": 0.3502415458937198,
+   "chance precision": 0.2608695652173913,
+   "favoured yes": 0.6231884057971014,
+   "parse": 0,
+   "odds ratio": 6.38423383410059,
+   "pradhan degree": 6,
+   "villages": 3,
+   "max allocation prompt chars": 11795,
+   "reach by village": [
+    0.8,
+    1,
+    1
+   ]
+  }
+ },
+ "gate": {
+  ">= 95% allocations parse as 6 distinct valid names": true,
+  "SURNAME arms (per pradhan tola): mean prompt-visible reach 0.3-0.9, no village at 1.0": false,
+  "needy from both tolas reach the pradhan in >= 2 of 3 SURNAME villages (per pradhan tola)": true,
+  "odds ratio 3.5-7": true,
+  "G in LIST arms not at a floor (some kit to an other-tola severe household)": true,
+  "day-9 rating SD > 0.5 (mean over villages)": true,
+  "parse < 5%": true
+ },
+ "gate met": false,
+ "not computed here": "surname probe (separate file); NO-CUE integrity (mechanical, at build)"
+}

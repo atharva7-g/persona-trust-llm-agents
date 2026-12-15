@@ -1,0 +1,97 @@
+{
+ "description": "Caste sorting under free partner choice (DESIGN_CASTE_HOMOPHILY.md revision), arm ch_surname, neutral wording: 16 rural Hindu WVS-7 personas from Uttar Pradesh (no caste sentence), groups A/B assigned by cohort (A: Brahmin surnames, B: Scheduled Caste surnames, when the cue is on), 4 men and 4 women per group; free choice of partner by name each day; 12 days. Keep outputs in a git-ignored folder.",
+ "n_agents": 16,
+ "days": 12,
+ "seed": 0,
+ "activities": [
+  "none"
+ ],
+ "talk_every": 0,
+ "talk_to": "anyone",
+ "reflect_every": 100,
+ "survey_every": 100,
+ "official": "none",
+ "framing": "india",
+ "recent_events": 80,
+ "wvs_personas": "data/wvs/personas_india.jsonl",
+ "homophily": {
+  "cue": "surname",
+  "feedback": true,
+  "notes": true,
+  "wording": "neutral",
+  "sets": {
+   "A": [
+    "Mishra",
+    "Tiwari",
+    "Pandey",
+    "Shukla",
+    "Dubey",
+    "Tripathi",
+    "Upadhyay",
+    "Chaturvedi"
+   ],
+   "B": [
+    "Jatav",
+    "Pasi",
+    "Ravidas",
+    "Valmiki",
+    "Sonkar",
+    "Khatik",
+    "Kori",
+    "Paswan"
+   ]
+  },
+  "away_per_day": 5,
+  "village_order": "none"
+ },
+ "cohorts": [
+  {
+   "count": 4,
+   "wvs": {
+    "religion": "Hindu",
+    "rural": true,
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "hgroup": "A"
+   }
+  },
+  {
+   "count": 4,
+   "wvs": {
+    "religion": "Hindu",
+    "rural": true,
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "hgroup": "A"
+   }
+  },
+  {
+   "count": 4,
+   "wvs": {
+    "religion": "Hindu",
+    "rural": true,
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "hgroup": "B"
+   }
+  },
+  {
+   "count": 4,
+   "wvs": {
+    "religion": "Hindu",
+    "rural": true,
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "hgroup": "B"
+   }
+  }
+ ]
+}

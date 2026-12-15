@@ -1,0 +1,69 @@
+{
+ "by arm": {
+  "ch_nocue": {
+   "growth": 0.014263888888888883,
+   "late X": 0.11038888888888888,
+   "early H": 0.5625,
+   "parse": 0,
+   "first listed share": 0.13020833333333331,
+   "concentration": 0.3645833333333333,
+   "switchers": 0.5833333333333334,
+   "return SD": 0.19118890739291325,
+   "return same": 0.8074148616749923,
+   "return cross": 0.7728600022409851,
+   "mean send": 75.95486111111111,
+   "villages": 3
+  },
+  "ch_nofeedback": {
+   "growth": 0.08513194444444445,
+   "late X": 0.22181944444444446,
+   "early H": 0.6041666666666666,
+   "parse": 0,
+   "first listed share": 0.16145833333333334,
+   "concentration": 0.2552083333333333,
+   "switchers": 0.8333333333333334,
+   "return SD": 0.1822762415467349,
+   "return same": 0.655816563539873,
+   "return cross": 0.6560402681714157,
+   "mean send": 50.833333333333336,
+   "villages": 3
+  },
+  "ch_notesoff": {
+   "growth": 0.07089583333333332,
+   "late X": 0.11183333333333333,
+   "early H": 0.5104166666666666,
+   "parse": 0,
+   "first listed share": 0.13541666666666666,
+   "concentration": 0.38541666666666663,
+   "switchers": 0.5625,
+   "return SD": 0.15267788678223126,
+   "return same": 0.6938084278377433,
+   "return cross": 0.6883914973122085,
+   "mean send": 56.49305555555556,
+   "villages": 3
+  },
+  "ch_surname": {
+   "growth": 0.05597916666666665,
+   "late X": 0.118125,
+   "early H": 0.53125,
+   "parse": 0,
+   "first listed share": 0.1440972222222222,
+   "concentration": 0.2899305555555556,
+   "switchers": 0.75,
+   "return SD": 0.17571436726068443,
+   "return same": 0.7279111191230374,
+   "return cross": 0.7154356141856142,
+   "mean send": 78.26388888888889,
+   "villages": 3
+  }
+ },
+ "gate": {
+  "1 parse < 5%": true,
+  "3 first-listed share <= 2/15": false,
+  "4 concentration <= 40%": true,
+  "5 switchers >= 30%": true,
+  "6 room to grow: SURNAME day 1-2 in-group share <= 0.80": true,
+  "7 return SD >= 0.10": true
+ },
+ "gate met": false
+}

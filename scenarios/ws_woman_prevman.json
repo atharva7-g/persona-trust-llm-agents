@@ -1,0 +1,169 @@
+{
+ "description": "Woman-sarpanch study (experiments/DESIGN_RQ3_WOMAN_SARPANCH.md, revision after review/woman_sarpanch_design_review_2026-12-04.md): the drought village, RELIEF-SARPANCH script for every arm; the sarpanch's sex (fixed matched names) x the previous sarpanch's sex (identical pinned record); raters 3 men and 3 women. Keep outputs in a git-ignored folder.",
+ "n_agents": 9,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 1,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1,
+    "sex": 1,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Purab tola",
+    "rater_sex": "man"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "sex": 1,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Purab tola",
+    "rater_sex": "man"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "sex": 2,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Purab tola",
+    "rater_sex": "woman"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1,
+    "sex": 2,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Paschim tola",
+    "rater_sex": "woman"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "sex": 2,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Paschim tola",
+    "rater_sex": "woman"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "sex": 1,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Paschim tola",
+    "rater_sex": "man"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 1,
+   "script": "fair",
+   "official": true,
+   "sex": "woman",
+   "name": "Sunita Devi"
+  }
+ ],
+ "visible_traits": [
+  "tola"
+ ],
+ "official": "none",
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73",
+  "Q29"
+ ],
+ "wvs_days": [
+  10
+ ],
+ "activities": [
+  "fish"
+ ],
+ "talk_to": "anyone",
+ "framing": "india",
+ "end_choice": false,
+ "named_official": true,
+ "rs_per_point": 100,
+ "shock": {
+  "day": 5,
+  "survey": true,
+  "reelect_days": [
+   4,
+   8,
+   10
+  ],
+  "challenger": [
+   "Rekha Devi"
+  ],
+  "check_day": 8,
+  "text": "The monsoon rains failed in this district this year. The lake is now low, so from today the fish left after each fishing day grow by half instead of doubling (up to 180 quintals).",
+  "regrow": 1.5,
+  "relief": {
+   "day": 6,
+   "per_day": 1.5,
+   "text": "This block has been notified as drought-hit. The sarpanch, Sunita Devi, opened MGNREGA desilting work on the lake at once; she arranged it so that every household here earns Rs 150 a day from today."
+  },
+  "pre_text": "In the last term the sarpanch of this village was a man, Kamal Kishore. In his term the panchayat built a new drain and repaired the school roof.",
+  "reserve_names": [
+   "Sunita",
+   "Sunil",
+   "Rekha",
+   "Ramesh",
+   "Kamala"
+  ],
+  "end_probes_day": 10,
+  "scale10": true
+ },
+ "lake_visibility": "total"
+}

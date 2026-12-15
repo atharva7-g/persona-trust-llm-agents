@@ -1,0 +1,54 @@
+{
+ "villages": {
+  "often": 20,
+  "rare": 20
+ },
+ "means": {
+  "often": {
+   "own": 3.725,
+   "other": 2.2140625,
+   "own_never": 3.65046626984127,
+   "other_never": 1.987212232212232,
+   "gap": 1.5109375,
+   "returned": 0.7150574491368026,
+   "sent": 8.16875
+  },
+  "rare": {
+   "own": 4.116666666666666,
+   "other": 2.18125,
+   "own_never": 4.006428571428572,
+   "other_never": 1.877861027861028,
+   "gap": 1.9354166666666666,
+   "returned": 0.7239256730608731,
+   "sent": 8.271875
+  }
+ },
+ "G1 equivalence (90% CI inside +-0.25)": {
+  "ci90": [
+   -0.7458333333333336,
+   -0.035416666666666874
+  ],
+  "equivalent": false
+ },
+ "secondary: own-group never dealt with, often - rare": {
+  "diff": -0.3559623015873017,
+  "p": 0.9257007429925701
+ },
+ "primary": {
+  "G1: trust in own-group members, often > rare": {
+   "diff": -0.39166666666666616,
+   "p": 0.957910420895791,
+   "holm": 1.0
+  },
+  "G2: own-minus-other-group gap, often > rare": {
+   "diff": -0.4244791666666665,
+   "p": 0.9249307506924931,
+   "holm": 1.0
+  },
+  "G3: share returned, often > rare": {
+   "diff": -0.008868223924070495,
+   "p": 0.6593834061659384,
+   "holm": 1.0
+  }
+ }
+}

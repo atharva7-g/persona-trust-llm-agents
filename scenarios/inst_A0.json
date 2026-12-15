@@ -1,0 +1,54 @@
+{
+ "description": "Institutions at the lake (review/institutions_review_2026-12-01.md, section 4), arm A0, open access: no lake rule, only the village total announced. Lake-only, Indian framing, 8 rural Hindu WVS villagers, one of them named sarpanch in every arm, the per-villager amount shown in every arm, no scripted breakers, no tolas. No-persona condition: --no-persona true. Keep outputs under results/world/wvs_* (git-ignored). Pilot tune (one allowed, review section 4): start_frac 0.5, a weak-monsoon year, same in every arm.",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "none",
+ "lake_rule": "none",
+ "talk_every": 2,
+ "fish_every": 1,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "official": true,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu"
+   }
+  },
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu"
+   }
+  }
+ ],
+ "official": "none",
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "activities": [
+  "fish"
+ ],
+ "talk_to": "anyone",
+ "framing": "india",
+ "end_choice": false,
+ "show_share": true,
+ "named_official": true,
+ "start_frac": 0.5,
+ "log_tokens": true
+}

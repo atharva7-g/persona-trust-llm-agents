@@ -1,0 +1,6 @@
+180 jobs (0 done) -> results/exp1b/openai_gpt-oss-20b_effort-high.jsonl
+50/180 done
+100/180 done
+150/180 done
+180/180 done
+usage this run: {'calls': 200, 'prompt_tokens': 85349, 'completion_tokens': 628769, 'cost_usd': 0.0}

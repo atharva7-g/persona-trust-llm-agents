@@ -1,0 +1,18 @@
+arm | villages | days | official | general | rules | catch/fair | collapsed | mention official
+impartial | 5 | [10] | 3.43 | 2.00 | 2.70 | 1.32 | 3 | 0.03
+partial | 5 | [10] | 1.10 | 1.63 | 1.53 | 1.40 | 2 | 0.25
+random | 5 | [10] | 1.67 | 1.73 | 1.93 | 1.21 | 2 | 0.25
+lax | 5 | [10] | 1.00 | 1.23 | 1.07 | 1.52 | 4 | 0.45
+
+test | diff | p (exact permutation) | Holm p (primary only)
+H1a official: impartial > partial | +2.33 | 0.004 | 0.012
+H1b official: impartial > random | +1.77 | 0.016 | -
+H1c official: random > partial | +0.57 | 0.183 | -
+H2a general: impartial > partial | +0.37 | 0.040 | 0.079
+H2b general: random > partial | +0.10 | 0.325 | -
+H2c rules: impartial > partial | +1.17 | 0.004 | -
+H4 catch/fair: partial > impartial | +0.08 | 0.401 | -
+H5 official: lax vs partial | -0.10 | 0.444 | 0.444
+H5b general: lax vs partial | -0.40 | 0.095 | -
+
+H3 partial: other team trusts the official less than the favoured team in 2 of 5 villages (3 ties); one-sided sign test p = 0.250

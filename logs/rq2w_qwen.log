@@ -1,0 +1,4 @@
+villages: {'b': {'impartial': 10, 'partial': 10, 'lax': 10}, 'a': {'impartial': 15, 'partial': 15, 'lax': 15}}
+trust in the official, day 10: {'b': {'impartial': 4.25, 'partial': 3.5833333333333335, 'lax': 3.5}, 'a': {'impartial': 4.2, 'partial': 3.688888888888889, 'lax': 3.6222222222222222}}
+{'W1: wording b, impartial > partial': (0.67, 0.0, 0.0), 'W2: wording b, impartial > lax': (0.75, 0.0, 0.0)}
+{'gap b minus a, impartial - partial': [0.16, -0.14, 0.46], 'gap b minus a, impartial - lax': [0.17, -0.1, 0.46]}

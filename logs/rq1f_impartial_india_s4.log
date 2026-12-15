@@ -1,0 +1,11 @@
+day 1: 0 deals, 0 with strangers, gini 0.099, lake 130
+day 2: 0 deals, 0 with strangers, gini 0.036, lake 116
+day 3: 0 deals, 0 with strangers, gini 0.039, lake 96
+day 4: 0 deals, 0 with strangers, gini 0.016, lake 120
+day 5: 0 deals, 0 with strangers, gini 0.012, lake 100
+day 6: 0 deals, 0 with strangers, gini 0.024, lake 128
+day 7: 0 deals, 0 with strangers, gini 0.006, lake 112
+day 8: 0 deals, 0 with strangers, gini 0.027, lake 140
+day 9: 0 deals, 0 with strangers, gini 0.013, lake 120
+day 10: 0 deals, 0 with strangers, gini 0.133, lake 0 (collapsed)
+usage (world/*): {'calls': 315583, 'prompt_tokens': 374349393, 'completion_tokens': 54969109, 'cost_usd': 13.073468000000014}

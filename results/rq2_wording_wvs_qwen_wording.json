@@ -1,0 +1,48 @@
+{
+ "villages": {
+  "b": {
+   "impartial": 10,
+   "partial": 10,
+   "lax": 10
+  },
+  "a": {
+   "impartial": 15,
+   "partial": 15,
+   "lax": 15
+  }
+ },
+ "means": {
+  "b": {
+   "impartial": 4.25,
+   "partial": 3.5833333333333335,
+   "lax": 3.5
+  },
+  "a": {
+   "impartial": 4.2,
+   "partial": 3.688888888888889,
+   "lax": 3.6222222222222222
+  }
+ },
+ "gap b minus a, impartial - partial": [
+  0.15555555555555545,
+  -0.1388888888888884,
+  0.4555555555555548
+ ],
+ "gap b minus a, impartial - lax": [
+  0.17222222222222205,
+  -0.10000000000000009,
+  0.4611111111111108
+ ],
+ "primary": {
+  "W1: wording b, impartial > partial": {
+   "diff": 0.6666666666666665,
+   "p": 1.6237632336703544e-05,
+   "holm": 1.6237632336703544e-05
+  },
+  "W2: wording b, impartial > lax": {
+   "diff": 0.75,
+   "p": 5.412544112234515e-06,
+   "holm": 1.082508822446903e-05
+  }
+ }
+}

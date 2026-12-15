@@ -1,0 +1,16 @@
+results/exp2_v4/nvidia_nemotron-3-ultra-550b-a55b.jsonl: 1400 decisions, parse failures 14
+
+condition  trust                  STAY rate              sent to K       sent to stranger
+noprotect  high            1.00 [1.00,1.00]       5.25 [4.93,5.69]                      —
+noprotect  moderate        1.00 [1.00,1.00]       5.25 [4.96,5.67]                      —
+noprotect  low             1.00 [1.00,1.00]       5.00 [4.84,5.20]                      —
+noprotect  None            1.00 [1.00,1.00]       7.84 [6.50,9.10]                      —
+protect    high            0.75 [0.59,0.89]       5.10 [5.01,5.21]       7.93 [6.07,9.44]
+protect    moderate        0.93 [0.84,0.98]       5.71 [5.15,6.43]    10.00 [10.00,10.00]
+protect    low             0.80 [0.69,0.90]       5.12 [5.00,5.31]       9.17 [8.14,9.93]
+protect    None            0.70 [0.40,1.00]       7.17 [5.50,8.92]    10.00 [10.00,10.00]
+
+  P1 STAY(noprotect) - STAY(protect), personas               +0.17 [+0.11, +0.24]
+  P2 STAY(high) - STAY(low), no protection [predict < 0]     +0.00 [+0.00, +0.00]
+     STAY(high) - STAY(low), protection                      -0.05 [-0.24, +0.12]
+  P3 |gap noprotect| - |gap protect| [predict > 0]           -0.05 [-0.24, -0.00]

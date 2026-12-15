@@ -1,0 +1,6 @@
+elected_impartial {'official': 4.23, 'general': 3.37, 'rules': 4.3}
+appointed_impartial {'official': 4.22, 'general': 3.42, 'rules': 4.32}
+elected_partial {'official': 3.82, 'general': 3.33, 'rules': 4.02}
+appointed_partial {'official': 3.6, 'general': 3.37, 'rules': 3.98}
+{'E1: partial official, elected vs appointed (two-sided)': (0.22, 0.138, 0.277), 'E2: impartial official, elected vs appointed (two-sided)': (0.02, 1.0, 1.0)}
+{'E3: trust lost to partiality, appointed minus elected (impartial - partial gap)': [0.2, -0.1, 0.5]}

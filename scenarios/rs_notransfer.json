@@ -1,0 +1,110 @@
+{
+ "n_agents": 24,
+ "days": 20,
+ "seed": 0,
+ "activities": [],
+ "lake_rule": "none",
+ "lake_visibility": "total",
+ "official": "none",
+ "fish_every": 2,
+ "talk_every": 0,
+ "talk_to": "network",
+ "reflect_every": 5,
+ "survey_every": 100,
+ "recent_events": 200,
+ "framing": "india",
+ "visible_traits": [
+  "tola"
+ ],
+ "network": {
+  "kind": "dcsbm",
+  "group_by": "tola",
+  "mean_deg": 6,
+  "p_in_share": 0.8,
+  "deg_sigma": 0.6,
+  "min_deg": 3,
+  "log_stats": true
+ },
+ "description": "Informal risk-sharing (experiments/DESIGN_RISK_SHARING.md, revision after review/risk_sharing_design_review_2026-12-07.md): 24 rural Hindu WVS-7 personas from Uttar Pradesh (personas_india.jsonl, no caste sentence), Purab tola 14 and Paschim tola 10, fixed tola-local note network (caste-news spec); income Rs 300 a day with work, Rs 0 on illness spells (2-4 days) or no-work days, drawn per seed independent of tola; food Rs 0-300; 20 days, horizon not told. Keep outputs in a git-ignored folder. Arm: NO-TRANSFER (SURNAME without the money action).",
+ "wvs_personas": "data/wvs/personas_india.jsonl",
+ "group_surnames": {
+  "by": "tola",
+  "sets": {
+   "Purab tola": [
+    "Mishra",
+    "Tiwari",
+    "Pandey",
+    "Shukla",
+    "Dubey",
+    "Tripathi",
+    "Upadhyay"
+   ],
+   "Paschim tola": [
+    "Pasi",
+    "Ravidas",
+    "Khatik",
+    "Sonkar",
+    "Jatav"
+   ]
+  },
+  "repeat": 2
+ },
+ "cohorts": [
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 5,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 5,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  }
+ ],
+ "risk": {
+  "transfers": false,
+  "notes": true,
+  "other_costs": 50,
+  "start_cash": 100,
+  "village_order": "shuffled",
+  "food_mode": "fixed"
+ }
+}

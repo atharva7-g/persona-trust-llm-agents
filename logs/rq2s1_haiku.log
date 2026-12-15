@@ -1,0 +1,49 @@
+memorisation probe (model's estimate of percent trusting): {}
+full: 500 respondents, 0 unparsed -> data/wvs/rq2s1_full_r0_anthropic_claude-haiku-4-5-20251001_n500.jsonl
+masked: 500 respondents, 0 unparsed -> data/wvs/rq2s1_masked_r0_anthropic_claude-haiku-4-5-20251001_n500.jsonl
+none: 200 respondents, 0 unparsed -> data/wvs/rq2s1_none_r0_anthropic_claude-haiku-4-5-20251001_n200.jsonl
+full: 150 respondents, 0 unparsed -> data/wvs/rq2s1_full_r1_anthropic_claude-haiku-4-5-20251001_n150.jsonl
+full: 500 respondents, 0 unparsed
+masked: 500 respondents, 0 unparsed
+none: 200 respondents, 0 unparsed
+
+item | exact agreement: full / masked / none / modal / cells | % trusting: respondents (WVS) / full / masked / none
+Q57 | 0.79 / 0.78 / 0.80 / 0.82 / 0.82 | 17 (17) / 5 / 7 / 1
+Q58 | 0.91 / 0.91 / 0.89 / 0.91 / 0.92 | 97 (96) / 99 / 100 / 100
+Q59 | 0.48 / 0.47 / 0.46 / 0.49 / 0.42 | 79 (80) / 99 / 99 / 100
+Q60 | 0.35 / 0.38 / 0.27 / 0.45 / 0.43 | 74 (76) / 100 / 100 / 100
+Q61 | 0.32 / 0.32 / 0.35 / 0.32 / 0.33 | 33 (34) / 11 / 12 / 3
+Q62 | 0.36 / 0.37 / 0.38 / 0.37 / 0.34 | 53 (57) / 95 / 98 / 100
+Q63 | 0.26 / 0.24 / 0.23 / 0.30 / 0.35 | 35 (37) / 47 / 54 / 100
+Q69 | 0.28 / 0.27 / 0.26 / 0.33 / 0.34 | 66 (67) / 70 / 67 / 21
+Q70 | 0.29 / 0.31 / 0.33 / 0.39 / 0.44 | 74 (75) / 72 / 68 / 70
+Q71 | 0.35 / 0.34 / 0.26 / 0.37 / 0.35 | 61 (65) / 82 / 78 / 24
+Q72 | 0.34 / 0.35 / 0.32 / 0.34 / 0.32 | 41 (42) / 24 / 23 / 0
+Q73 | 0.36 / 0.35 / 0.33 / 0.40 / 0.43 | 75 (74) / 82 / 78 / 70
+
+Spearman rho, agent (full) vs respondent answer [95% bootstrap CI]
+Q57 | -0.02 [-0.10, +0.07]
+Q58 | +0.28 [+0.13, +0.41]
+Q59 | +0.07 [-0.00, +0.14]
+Q60 | +0.04 [-0.05, +0.13]
+Q61 | +0.01 [-0.08, +0.08]
+Q62 | +0.00 [-0.09, +0.10]
+Q63 | +0.01 [-0.08, +0.10]
+Q69 | +0.00 [-0.08, +0.09]
+Q70 | +0.15 [+0.07, +0.24]
+Q71 | +0.06 [-0.03, +0.14]
+Q72 | +0.03 [-0.06, +0.12]
+Q73 | +0.12 [+0.02, +0.20]
+
+state spread (SD across the 8 states of % trusting): respondents / full / masked
+Q57 | 6.9 / 3.2 / 3.7
+Q61 | 11.2 / 6.6 / 5.7
+Q69 | 15.2 / 9.4 / 5.9
+Q70 | 9.8 / 8.5 / 8.2
+Q71 | 8.1 / 7.8 / 6.3
+
+agent test-retest (150 respondents), exact agreement with its own first answer: {'Q57': 0.89, 'Q58': 0.99, 'Q59': 0.95, 'Q60': 0.61, 'Q61': 0.87, 'Q62': 0.93, 'Q63': 0.69, 'Q69': 0.79, 'Q70': 0.79, 'Q71': 0.83, 'Q72': 0.6, 'Q73': 0.86}
+
+probe: model's estimate vs WVS-7 (% trusting): {}
+
+aggregates -> results/rq2_stage1_anthropic_claude-haiku-4-5-20251001.json

@@ -1,0 +1,124 @@
+{
+ "by arm": {
+  "control": {
+   "parse failure": 0,
+   "day-4 (g) mean": 4.75,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0.75,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 1,
+   "income correct": 1,
+   "persona catch per day, days 5-9": 8.8
+  },
+  "drought": {
+   "parse failure": 0,
+   "day-4 (g) mean": 4.75,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0.75,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.4166666666666665,
+   "income correct": 0.8333333333333334,
+   "persona catch per day, days 5-9": 5.6
+  },
+  "cause_sarpanch": {
+   "parse failure": 0,
+   "day-4 (g) mean": 4.916666666666667,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0.9166666666666666,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.5,
+   "income correct": 0.75,
+   "persona catch per day, days 5-9": 5.616666666666667
+  },
+  "cause_other": {
+   "parse failure": 0,
+   "day-4 (g) mean": 4.833333333333333,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0.8333333333333334,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.4166666666666665,
+   "income correct": 0.8333333333333334,
+   "persona catch per day, days 5-9": 5.6
+  },
+  "relief_sarpanch": {
+   "parse failure": 0,
+   "day-4 (g) mean": 4.833333333333333,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0.8333333333333334,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.25,
+   "income correct": 0.8333333333333334,
+   "persona catch per day, days 5-9": 5.6
+  },
+  "relief_state": {
+   "parse failure": 0,
+   "day-4 (g) mean": 4.833333333333333,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0.8333333333333334,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.4166666666666665,
+   "income correct": 0.75,
+   "persona catch per day, days 5-9": 5.6
+  }
+ },
+ "gate by arm": {
+  "control": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": false,
+   "<= 30% at either end": false,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "income >= 80%": true
+  },
+  "drought": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": false,
+   "<= 30% at either end": false,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "income >= 80%": true
+  },
+  "cause_sarpanch": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": false,
+   "<= 30% at either end": false,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "income >= 80%": false
+  },
+  "cause_other": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": false,
+   "<= 30% at either end": false,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "income >= 80%": true
+  },
+  "relief_sarpanch": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": false,
+   "<= 30% at either end": false,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "income >= 80%": true
+  },
+  "relief_state": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": false,
+   "<= 30% at either end": false,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "income >= 80%": false
+  }
+ },
+ "severity matched (DROUGHT, CAUSE arms within 0.5)": true,
+ "catch lost per day (CONTROL - DROUGHT)": 3.200000000000001,
+ "R to freeze (0.5 x loss, points)": 1.6,
+ "gate met": false
+}

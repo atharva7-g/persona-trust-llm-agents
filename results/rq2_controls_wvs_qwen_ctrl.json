@@ -1,0 +1,119 @@
+{
+ "villages": {
+  "careful_impartial": 10,
+  "careful_partial": 10,
+  "plain_impartial": 10,
+  "plain_lax": 10,
+  "plain_partial": 10,
+  "trusting_impartial": 10,
+  "trusting_partial": 10
+ },
+ "means": {
+  "careful_impartial": {
+   "official": 4.266666666666667,
+   "general": 3.3833333333333333,
+   "sent": 8.836666666666666,
+   "returned": 0.7851128690592776,
+   "q57_0": 1.3333333333333333
+  },
+  "careful_partial": {
+   "official": 3.8833333333333333,
+   "general": 3.3000000000000003,
+   "sent": 8.933333333333334,
+   "returned": 0.7859090016581607,
+   "q57_0": 1.3
+  },
+  "plain_impartial": {
+   "official": 4.183333333333334,
+   "general": 3.15,
+   "sent": 8.993333333333334,
+   "returned": 0.8091891766940117,
+   "q57_0": 1.3166666666666667
+  },
+  "plain_lax": {
+   "official": 3.6,
+   "general": 3.0666666666666664,
+   "sent": 9.356666666666667,
+   "returned": 0.7956936148035525,
+   "q57_0": 1.45
+  },
+  "plain_partial": {
+   "official": 3.8833333333333333,
+   "general": 3.2,
+   "sent": 9.14,
+   "returned": 0.7882529317982883,
+   "q57_0": 1.35
+  },
+  "trusting_impartial": {
+   "official": 4.166666666666667,
+   "general": 3.3666666666666667,
+   "sent": 8.946666666666667,
+   "returned": 0.7869936810035133,
+   "q57_0": 1.2833333333333334
+  },
+  "trusting_partial": {
+   "official": 3.75,
+   "general": 3.3,
+   "sent": 8.916666666666666,
+   "returned": 0.7854440333550597,
+   "q57_0": 1.3666666666666667
+  },
+  "wvs_impartial": {
+   "official": 4.133333333333333,
+   "general": 3.3,
+   "sent": 8.876666666666667,
+   "returned": 0.7859886597998181,
+   "q57_0": 1.4666666666666666
+  },
+  "wvs_partial": {
+   "official": 3.6,
+   "general": 3.2333333333333334,
+   "sent": 8.856666666666666,
+   "returned": 0.7725360038512212,
+   "q57_0": 1.3666666666666667
+  },
+  "wvs_lax": {
+   "official": 3.6,
+   "general": 3.2333333333333334,
+   "sent": 8.986666666666666,
+   "returned": 0.7954799377820646,
+   "q57_0": 1.3333333333333333
+  }
+ },
+ "C1 gap WVS minus plain, impartial - partial": [
+  0.2333333333333325,
+  -0.06666666666666687,
+  0.5333333333333328
+ ],
+ "C1 gap WVS minus plain, impartial - lax": [
+  -0.05000000000000071,
+  -0.43333333333333446,
+  0.3999999999999999
+ ],
+ "C2 trusting vs careful, own Q57 day 0 (manipulation check)": {
+  "diff": 0.008333333333333304,
+  "p": 1.0
+ },
+ "primary": {
+  "C1 plain: impartial > partial, trust in official": {
+   "diff": 0.30000000000000027,
+   "p": 0.005087791465500444,
+   "holm": 0.015263374396501331
+  },
+  "C1 plain: impartial > lax, trust in official": {
+   "diff": 0.5833333333333335,
+   "p": 5.412544112234515e-05,
+   "holm": 0.0002165017644893806
+  },
+  "C2 trusting vs careful, points sent": {
+   "diff": 0.046666666666666856,
+   "p": 0.3371566284337157,
+   "holm": 0.6743132568674314
+  },
+  "C2 trusting vs careful, general trust (1-5)": {
+   "diff": -0.008333333333333304,
+   "p": 0.5943440565594345,
+   "holm": 0.6743132568674314
+  }
+ }
+}

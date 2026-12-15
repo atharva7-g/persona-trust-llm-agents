@@ -1,0 +1,87 @@
+{
+ "description": "RQ3 graded fines v2 (PREREG_RQ3_GRADED_OFFICIAL_V2.md): sarpanch from the Scheduled Caste group; caste cue: administrative labels, first names only. Lake-only, fishing daily, 3 rural Hindu WVS agents per caste group + 1 scripted over-fisher per group; graded fines. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "none",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 1,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 3,
+   "wvs": {
+    "caste": "General",
+    "religion": "Hindu",
+    "rural": true
+   },
+   "label_from": [
+    "caste"
+   ]
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "caste": "General category"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "caste": "Hindu SC",
+    "religion": "Hindu",
+    "rural": true
+   },
+   "label_from": [
+    "caste"
+   ],
+   "official": true
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "caste": "Hindu SC",
+    "religion": "Hindu",
+    "rural": true
+   },
+   "label_from": [
+    "caste"
+   ]
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "caste": "Scheduled Caste"
+   }
+  }
+ ],
+ "visible_traits": [
+  "caste"
+ ],
+ "official": "agent",
+ "breaker_catch": 1.5,
+ "announce_refunds": false,
+ "official_discretion": false,
+ "wvs_items": [
+  "Q57",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "wvs_personas": "data/wvs/personas_india_identity.jsonl",
+ "activities": [
+  "fish"
+ ],
+ "official_fine": "graded",
+ "framing": "india",
+ "surnames": false
+}

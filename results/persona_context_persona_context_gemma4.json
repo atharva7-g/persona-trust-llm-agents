@@ -1,0 +1,65 @@
+{
+ "calls": 1500,
+ "parsed": 1,
+ "respondents' own institutional confidence (1 high - 4 low)": 2.146868008948546,
+ "game": {
+  "n": 300,
+  "agent institutional confidence": 2.9406666666666665,
+  "own agreement": 0.40574353141882286,
+  "shuffled-within-state agreement": 0.39737739626330193,
+  "own minus shuffled": 0.008366135155520926
+ },
+ "plain": {
+  "n": 300,
+  "agent institutional confidence": 2.8506666666666667,
+  "own agreement": 0.4074495308501564,
+  "shuffled-within-state agreement": 0.40060097110562765,
+  "own minus shuffled": 0.006848559744528748
+ },
+ "rules": {
+  "n": 300,
+  "agent institutional confidence": 2.98,
+  "own agreement": 0.38868353710548764,
+  "shuffled-within-state agreement": 0.3819491526628262,
+  "own minus shuffled": 0.006734384442661445
+ },
+ "rules_game": {
+  "n": 300,
+  "agent institutional confidence": 3.0020000000000002,
+  "own agreement": 0.3832812055729315,
+  "shuffled-within-state agreement": 0.38087224474248255,
+  "own minus shuffled": 0.0024089608304489474
+ },
+ "rules_noof": {
+  "n": 300,
+  "agent institutional confidence": 2.986,
+  "own agreement": 0.39266420244526584,
+  "shuffled-within-state agreement": 0.3818850441333942,
+  "own minus shuffled": 0.01077915831187165
+ },
+ "tests (institutional confidence, 1 high - 4 low)": {
+  "C1 rules_game - plain": {
+   "diff": 0.15133333333333335,
+   "n": 300,
+   "p": 9.999000099990002e-05,
+   "holm": 0.00029997000299970003
+  },
+  "C2 rules - plain": {
+   "diff": 0.12933333333333338,
+   "n": 300,
+   "p": 9.999000099990002e-05,
+   "holm": 0.00029997000299970003
+  },
+  "C3 rules - rules_noof": {
+   "diff": -0.005999999999999999,
+   "n": 300,
+   "p": 0.8094190580941906,
+   "holm": 0.8094190580941906
+  }
+ },
+ "descriptive: game - plain": {
+  "diff": 0.09000000000000001,
+  "n": 300,
+  "p": 9.999000099990002e-05
+ }
+}

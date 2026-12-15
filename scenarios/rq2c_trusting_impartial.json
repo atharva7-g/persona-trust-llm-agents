@@ -1,0 +1,70 @@
+{
+ "description": "RQ2 control C2 (PREREG_RQ2_CONTROLS.md), impartial official: all 6 persona agents built from WVS-7 India respondents who answered Q57 = 1 (most people can be trusted); the persona text leaves out the trust items. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 3,
+   "wvs": {
+    "Q57": 1
+   },
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 3,
+   "wvs": {
+    "Q57": 1
+   },
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "official": "impartial",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ]
+}

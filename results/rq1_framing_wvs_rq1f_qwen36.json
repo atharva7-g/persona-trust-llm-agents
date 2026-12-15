@@ -1,0 +1,63 @@
+{
+ "villages": {
+  "impartial_orig": 12,
+  "partial_orig": 12,
+  "impartial_india": 12,
+  "partial_india": 12
+ },
+ "trust in official": {
+  "impartial_orig": 3.25,
+  "partial_orig": 1.7222222222222223,
+  "impartial_india": 3.2222222222222223,
+  "partial_india": 1.5694444444444444
+ },
+ "effect": {
+  "orig": 1.5277777777777777,
+  "india": 1.652777777777778
+ },
+ "primary": {
+  "F1: official effect under Indian framing (impartial > partial)": {
+   "diff": 1.652777777777778,
+   "p": 9.99990000099999e-06,
+   "holm": 1.999980000199998e-05
+  },
+  "F2: effect differs by framing (two-sided)": {
+   "diff": 0.12500000000000022,
+   "p": 0.74356,
+   "holm": 0.74356
+  }
+ },
+ "F2 equivalence (90% CI inside +-0.5)": {
+  "ci90": [
+   -0.4027777777777779,
+   0.6666666666666665
+  ],
+  "equivalent": false
+ },
+ "secondary: general trust": {
+  "impartial_orig": 2.25,
+  "partial_orig": 2.0305555555555554,
+  "impartial_india": 2.263888888888889,
+  "partial_india": 1.9583333333333333
+ },
+ "secondary: catch / fair share": {
+  "impartial_orig": 1.0855547185034105,
+  "partial_orig": 1.0671329302357768,
+  "impartial_india": 1.123306258432502,
+  "partial_india": 1.1352844441107173
+ },
+ "behavioural: share voting for automatic rules (costs 1 point)": {
+  "impartial_orig": 0.3888888888888889,
+  "partial_orig": 0.4722222222222222,
+  "impartial_india": 0.5972222222222222,
+  "partial_india": 0.6805555555555556
+ },
+ "behavioural: automatic-vote share, partial > impartial (orig)": {
+  "diff": 0.08333333333333331,
+  "p": 0.27718722812771873
+ },
+ "behavioural: automatic-vote share, partial > impartial (india)": {
+  "diff": 0.08333333333333337,
+  "p": 0.20235797642023579
+ }
+}

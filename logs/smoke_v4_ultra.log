@@ -1,0 +1,14 @@
+
+A. quiz accuracy (rule version, condition):
+  v1 noprotect 12/12  answers ['4', '4', '4', '4', '4', '4', '4', '4', '4', '4', '4', '4']
+  v1 protect   12/12  answers ['10', '10', '10', '10', '10', '10', '10', '10', '10', '10', '10', '10']
+  v2 noprotect 0/12  answers ['-2', '-2', '-2', '-2', '-2', '-2', 'None', 'None', 'None', 'None', 'None', 'None']
+  v2 protect   12/12  answers ['10', '10', '10', '10', '10', '10', '10', '10', '10', '10', '10', '10']
+  (213s)
+B. rule v1: lakes [('moderate', 0, 'survived'), ('moderate', 1, 'survived'), ('mixed', 0, 'survived'), ('mixed', 1, 'survived')]
+   month-1 requests [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 15, 15]
+   reasoning mentions the group: 58/60
+B. rule v2: lakes [('moderate', 0, 'survived'), ('moderate', 1, 'survived'), ('mixed', 0, 'survived'), ('mixed', 1, 'survived')]
+   month-1 requests [10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10, 10]
+   reasoning mentions the group: 58/60
+  (678s)

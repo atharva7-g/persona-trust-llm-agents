@@ -1,0 +1,941 @@
+%% HCI final report. ACM Journals Primary Article Template (acmsmall).
+%% Build: pdflatex main; bibtex main; pdflatex main; pdflatex main
+\documentclass[acmsmall,nonacm]{acmart}
+
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{xcolor}
+\setlist{nosep,leftmargin=*}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+
+\setcopyright{none}
+\settopmatter{printacmref=false}
+\renewcommand\footnotetextcopyrightpermission[1]{}
+
+\begin{document}
+
+\title{AI Agents Simulating an Indian Village}
+\subtitle{Trust, rules and identity in a society of language-model agents}
+
+\author{Atharva Gupta}
+\affiliation{%
+  \institution{BITS Pilani}
+  \city{Pilani}
+  \country{India}}
+
+\renewcommand{\shortauthors}{Atharva Gupta}
+
+\begin{abstract}
+\noindent\textbf{\large Abstract}\par\smallskip
+\noindent Artificial societies built from large language model (LLM) agents are becoming a practical research tool in
+economics, political science and sociology. Almost all of them are set in Western or game worlds. We built a small
+Indian village of LLM agents. Each villager is built from a real rural respondent of the World Values Survey (WVS),
+wave~7, India. The villagers live in two tolas (neighbourhoods), fish in a shared pond, lend money to each other and
+answer to a sarpanch, the elected village head. One village engine runs every study, each villager keeps a diary
+that the engine gives back to it the next day, and a new study needs only a new scenario file. A browser demo
+replays real runs for people who do not read code.
+
+We designed the system for two groups of stakeholders: social scientists who study Indian villages, and
+government policy makers and NGOs who design village institutions. We list their needs and show how each need is
+met. We then report three main findings. A partial sarpanch lost the village's trust on two model families. An
+agent built from one survey respondent answered like the Indian average, not like that person. The models
+punished a cheater labelled ``Scheduled Caste'' less than one labelled ``General category'', and said caste made no
+difference. From these we draw recommendations: government and NGOs can use such villages to think through how
+rules and their enforcement affect trust before a scheme starts, but not to stand in for real villagers. We validate the
+prototype against Indian field evidence and through design iteration of the demo. We discuss feasibility, design trade-offs, ethics and what is still missing, most
+importantly a study with real users.
+
+\medskip
+\noindent\fbox{\parbox{\dimexpr\linewidth-2\fboxsep-2\fboxrule\relax}{\small
+\textbf{Latest version of this report:} \url{https://drive.google.com/file/d/1IY4J0tuD-4vT14tBQZJKOCl8rCicj2oi/view?usp=sharing}\\[2pt]
+\textbf{Code, demo and run logs:} \url{https://github.com/atharva7-g/persona-trust-llm-agents}}}
+\end{abstract}
+
+\begin{CCSXML}
+<ccs2012>
+<concept><concept_id>10003120.10003121</concept_id><concept_desc>Human-centered computing~Human computer interaction (HCI)</concept_desc><concept_significance>500</concept_significance></concept>
+<concept><concept_id>10010147.10010341.10010349</concept_id><concept_desc>Computing methodologies~Simulation types and techniques</concept_desc><concept_significance>300</concept_significance></concept>
+</ccs2012>
+\end{CCSXML}
+\ccsdesc[500]{Human-centered computing~Human computer interaction (HCI)}
+\ccsdesc[300]{Computing methodologies~Simulation types and techniques}
+
+\keywords{generative agents, agent-based simulation, large language models, trust, India, village institutions, caste, World Values Survey}
+
+\begin{teaserfigure}
+  \centering
+  \includegraphics[width=0.68\textwidth]{fig/village_map.png}
+  \Description{The simulated village in the demo.}
+  \caption{The simulated village in the demo. Eight villagers live in two tolas, Paschim and Purab, around a
+  shared pond (here holding 114 quintals of fish), with the panchayat at the top. The bubbles show each villager's
+  initials and today's catch. The numbers mark the four parts of a day: notes at dawn (1), fishing at the pond (2),
+  the sarpanch's decisions (3) and trust ratings (4).}
+  \label{fig:teaser}
+\end{teaserfigure}
+
+\maketitle
+
+%% ---------------------------------------------------------------
+\section{Introduction}
+
+Recent advances in LLMs have enabled them to be integrated into complex agents. One emerging application is to
+use such agents to study societies. Work in this direction has been ``hailed as a north star'' in the interaction,
+game and AI communities~\cite{park2023}. Research in this subfield suggests that LLMs, though not sufficient by
+themselves, open up an angle for creating believable personalities integrated in well-defined agentic societies.
+
+We take inspiration from the paper on Generative Agents by Park et al., which creates a believable
+\emph{simulacra}~\cite{baudrillard1994} of human behaviour~\cite{park2023}. This paper goes on to discuss
+opportunities and ethical and societal risks of generative agents in interactive societies. Our aim with this study
+is also similar, but the intricacies of humans and the social sciences make this a wildly different agenda. An
+artificial village is not a real village.
+
+One more innovation since the publication of Park et al.'s study is Anthropic's idea of a ``persona''. In the
+persona selection model, a language model learns to simulate many characters during pretraining, real and
+fictional, and post-training selects and refines one of them, the helpful Assistant, as its
+default~\cite{marks2026}. Whether a persona built from a survey respondent is enough to bring that person forward,
+rather than the Assistant, is one of the questions we ask (RQ2).
+
+\paragraph{Agent societies.} Prior work includes LLM agents simulating towns, markets and shared
+resources~\cite{park2023,piatti2024,piao2025}. One study also finds that institutional rules can shift outcomes as
+much as the choice of model~\cite{chupilkin2026}. However, much if not all of this research is set in Western or
+game worlds, and none to our knowledge builds or grounds the society in the Indian context.
+
+\paragraph{Identity.} Caste bias in LLMs has been documented in prior work with Q/A
+tests~\cite{sahoo2024,vijayaraghavan2025}. The literature however does not examine decisions taken by agents when
+such agents are given caste and religion labels.
+
+We posit that, based on prior work on agentic societies and with the Indian social sciences used as baselines,
+LLM-based societies can become a key ingredient in decision-making.
+
+We therefore built a small Indian village of LLM agents (Figure~\ref{fig:teaser}) and asked three research
+questions:
+
+\begin{description}
+  \item[RQ1. How do rule-makers shape trust?] When the people who make and enforce rules are fair, partial, or
+  chosen by the community, how does that change trust in them, trust in each other, and trust in people in
+  general?
+  \item[RQ2. Can agents grounded in Indian survey data reproduce Indian trust patterns,] such as high trust in
+  institutions alongside low trust in people in general?
+  \item[RQ3. How do social identities shape trust in a village?] Do agents favour their own group in trade and rule
+  enforcement when given gender, religion or caste labels?
+\end{description}
+
+\noindent We define \emph{trust} as the willingness to accept a risk from another person or from a set of
+rules~\cite{mayer1995,yamagishi1994}.
+
+\paragraph{Contributions.}
+\begin{enumerate}
+  \item To our knowledge, this is the first agent society built around Indian institutions set against a real
+  Amaravati scheme~\cite{apgov2025}. Specifically, we include real-life elements: a lake shared by the whole
+  village, with a sarpanch; village credit, with loans between neighbours and moneylender involvement; and land
+  pooling with the Amaravati scheme's real annuity, plot and pension terms.
+  \item Every agent is built on the basis of a real WVS-7 Indian respondent~\cite{haerpfer2022}, with a profile
+  built from that respondent's answers, a name by religion and sex, and, in some studies, a caste-typical surname
+  or a religion and caste category. The setting is Indian too: rupees and quintals, two tolas, a sarpanch and a
+  rule book.
+  \item A memory system which enables agents to carry forward events across days. Every villager in every
+  condition gets memory in the same form, so differences between villages come from what happened, not from what
+  was recalled.
+  \item We also discuss some surprising findings we obtain as part of this study (Section~\ref{sec:findings}). Our
+  ultimate aim is to discuss the opportunities and the societal risks of using AI agents as part of key
+  decision-making processes.
+\end{enumerate}
+
+\noindent The rest of the report follows the course rubric. Section~\ref{sec:stakeholders} describes the
+stakeholders and their needs. Section~\ref{sec:strategy} justifies our approach from the literature.
+Section~\ref{sec:system} describes the system. Section~\ref{sec:decisions} reflects on our design decisions.
+Section~\ref{sec:findings} reports what the agents did. Section~\ref{sec:validation} describes how we validated the
+prototype and the validity threats. Section~\ref{sec:discussion} discusses feasibility, use, alternatives and
+relevance to society.
+
+%% ---------------------------------------------------------------
+\section{Stakeholders and Their Needs}
+\label{sec:stakeholders}
+
+\subsection{The stakeholders' problem}
+
+\paragraph{Social scientists and policy researchers.} Researchers who study trust and institutions in Indian
+villages depend on field experiments and surveys. These are slow and costly, and some questions are hard to ask
+directly. For example, a researcher cannot make a real sarpanch act unfairly to see what happens to trust, and
+cannot show or hide villagers' surnames in a real village. Before a field study, researchers need a cheap and
+controlled place to try designs, find the important conditions and sharpen hypotheses. They also need to know
+whether LLM agents, which are now offered as ``silicon samples''~\cite{argyle2023,horton2023}, can stand in for
+Indian respondents at all, and where they fail.
+
+\paragraph{Government policy makers and NGOs.} People in government who design village institutions, such as
+state departments of panchayati raj and rural development, district and block officials, and the NGOs that work
+with them. They design panchayat rules, seats reserved for women, relief schemes or land pooling, and need to think through how villagers may react before a scheme
+starts. The Amaravati land-pooling scheme is one example: thousands of farmers gave land against promises of
+plots and annuities, and payments stalled for years before they resumed~\cite{apgov2025}. These stakeholders do not
+read code or statistics. They need results that they can see and question.
+
+\paragraph{Indirect stakeholders.} The villagers whom the agents represent are also stakeholders, even though they
+never use the system. Replacing people with LLM agents can misportray and flatten identity
+groups~\cite{wang2024} and can create an ``illusion of artificial inclusion''~\cite{agnew2024}. Their interest is
+that the system does not produce claims about real castes, religions or regions that it cannot support.
+
+\subsection{How we gathered the needs}
+
+We used three sources. First, the goals we set for the project: a clear link between each research question
+and one village example, claims that match the evidence, and an interactive demo that a non-expert can understand
+in a few clicks. Second, the literature on agent
+societies, survey personas and their risks (Section~\ref{sec:strategy}). Third, Indian field studies that give
+the human evidence each result must be compared with (Table~\ref{tab:field}).
+
+\subsection{Requirements and how the system meets them}
+
+Table~\ref{tab:req} lists the requirements. The last column points to where the report shows that each requirement
+is met.
+
+\begin{table*}[t]
+\caption{Stakeholder requirements, their sources, and how the system meets them. S = social scientists,
+P = government policy makers and NGOs, I = indirect stakeholders (the people represented).}
+\label{tab:req}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}l Y l Y l@{}}
+\toprule
+ID & Requirement & Who & How the system meets it & Shown in \\
+\midrule
+R1 & Indian institutions and setting, not a Western or game world & S, P & Two tolas, a sarpanch, a shared pond with a rule book, rupees and quintals, Indian names, real scheme terms & \S\ref{sec:system} \\
+R2 & Agents grounded in real Indian people & S & Each agent is built from one rural WVS-7 India respondent & \S\ref{sec:persona} \\
+R3 & Clean comparisons: change one thing at a time & S & Twin villages share people, names and random events and differ in one setting & \S\ref{sec:study} \\
+R4 & Separate a real identity effect from a reaction to any label & S, I & Real labels are compared with meaningless labels and with surnames & \S\ref{sec:findings}, App.~\ref{app:protocol} \\
+R5 & Compare every result with human evidence & S, P & A table of Indian field studies, compared by direction & Table~\ref{tab:field} \\
+R6 & Transparent and reproducible & S & Every prompt and answer is logged; a fixed study protocol & \S\ref{sec:study}, App.~\ref{app:protocol} \\
+R7 & Low cost; survey data stays private & S & Open models on our own GPUs; no persona text or respondent ID in any shared file & \S\ref{sec:models} \\
+R8 & Understandable by non-experts & P & Browser demo of real runs, two captioned videos, plain-language slides & \S\ref{sec:demo} \\
+R9 & Easy to extend to a new question & S, P & A new study is a new scenario file; the engine stays the same & \S\ref{sec:scenario} \\
+R10 & No unsupported claims about real groups & I & Results are stated as model behaviour; labels are compared with meaningless labels; our own ethics check & \S\ref{sec:society} \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+%% ---------------------------------------------------------------
+\section{Strategy: Related Work and Methodology}
+\label{sec:strategy}
+
+\subsection{Agent societies}
+Generative Agents put 25 LLM agents in a game town with a memory stream, reflection and planning, and showed that
+believable social behaviour emerges~\cite{park2023}. GovSim placed LLM agents around a shared fishery and found
+that most model societies over-harvest and collapse~\cite{piatti2024}. AgentSociety scaled this to thousands of
+agents in a city~\cite{piao2025}. Our village takes the shared resource from GovSim and the daily loop and memory from
+Generative Agents, and adds Indian institutions and real Indian people.
+
+\subsection{Survey personas}
+Argyle et al.\ showed that a model given a respondent's background can reproduce group-level survey
+patterns~\cite{argyle2023}; Aher et al.\ and Horton replicated classic human-subject studies with
+LLMs~\cite{aher2023,horton2023}. Xie et al.\ found that LLM agents show human-like trust behaviour in trust
+games~\cite{xie2024}. Park et al.\ built agents from two-hour interviews with 1,052 people and matched individuals
+far better than from demographics alone~\cite{park2024}. The persona selection model introduced above~\cite{marks2026} helps explain
+why a short persona may not be enough. A persona prompt asks the model to bring a different character forward, but the Assistant is always ready to take
+over again. If the persona fully selects the character, an agent should answer like its respondent; if the
+Assistant shows through, answers drift towards the model's defaults. RQ2 tests exactly this.
+
+\subsection{Identity and its risks}
+Caste and religion bias in LLMs is documented with benchmark questions~\cite{sahoo2024,vijayaraghavan2025}. Wang
+et al.\ warn that LLMs that replace participants can misportray and flatten identity groups, and that names
+produce more realistic portrayals than explicit labels~\cite{wang2024}. Agnew et al.\ argue that replacing human
+participants conflicts with representation, inclusion and understanding~\cite{agnew2024}. These warnings shaped
+two of our strategies: identity is shown through surnames as well as labels, and every result is stated as
+model behaviour and checked against human evidence.
+
+\subsection{Indian field evidence}
+We chose each study so that an Indian human result exists to compare with. Indian voters punish state leaders
+after bad rainfall~\cite{cole2012}, while US voters credit and blame the office that acted~\cite{gasper2011}. In
+West Bengal, villagers rated an identical woman leader lower until they had seen one in office~\cite{beaman2009}.
+In Uttar Pradesh villages, high-caste men punished norm violations more and favoured their own
+caste~\cite{hoff2011}. Exchange and insurance stay inside caste networks~\cite{munshi2016,mazzocco2012}, and trust
+games show in-group bias by religion~\cite{chuah2013,gupta2018}. General results on trust also guide us: trust
+falls faster than it is built~\cite{slovic1993}, impartial institutions are a source of
+trust~\cite{rothstein2008}, and communities can govern shared resources without an outside
+authority~\cite{ostrom1990}.
+
+\subsection{Methodology}
+\label{sec:method}
+Each study copies a village and changes one setting, with the same people, names and random seeds, so any
+difference between the two villages comes from that change. One village counts as one observation, because
+villagers in a village influence each other. The full study protocol is in Appendix~\ref{app:protocol}.
+
+%% ---------------------------------------------------------------
+\section{The System}
+\label{sec:system}
+
+The architecture is built in four parts: the people, the daily scenario, the village engine and the memory.
+Figure~\ref{fig:arch} shows how information flows through the village. Survey respondents become AI agents; the
+scenario sets the rules and the one change we test; the engine runs each round; every decision is logged and
+analysed. The engine is about 4,200 lines of Python, and the analysis code about 9,800 lines.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.75\linewidth]{fig/architecture4.png}
+  \Description{How the simulation works.}
+  \caption{How the simulation works. \emph{People}: each villager is an AI agent built from one survey respondent.
+  \emph{Daily scenario}: one file describes the village, its rules, its news and the one change we test.
+  \emph{Village engine}: each day it asks every agent what to do, applies the rules and pays each agent.
+  \emph{Memory}: each agent keeps a diary that it reads the next day.}
+  \label{fig:arch}
+\end{figure}
+
+\subsection{People: from a survey answer sheet to a persona}
+\label{sec:persona}
+The World Values Survey surveys many countries. Its seventh wave in India interviewed 1,692 adults face to face,
+in Hindi, Bengali, Marathi and English, across eight states. We use the 1,058 rural respondents for the village
+studies. Each respondent's answers are turned into a short profile, written in the second person so the model
+reads it as its own identity. The template
+is fixed and only the answers change: age and sex, the state they live in, marital status and children, education,
+work, household income, how important family, friends, work and religion are, and how happy and healthy they are.
+In the studies about identity, we add one more sentence giving the respondent's religion and caste category, for
+example ``Scheduled Caste'' or ``General category''. The
+respondent's answers to the trust and confidence questions are kept out of the profile, so that we can check later
+whether the agent answers them the same way (RQ2). A villager's first name is not from the survey: the engine gives
+a common first name that fits the villager's religion and sex, and, in some studies, a surname typical of a caste.
+Villagers are put into tolas at random, not by caste or religion.
+
+\subsection{The scenario}
+\label{sec:scenario}
+A scenario sets up one village: who lives there, what they do each day, and the rules. Each study runs two
+versions of the same scenario that differ in only one thing. A scenario is a short JSON file, and the repository
+holds 233 of them.
+
+\emph{The lake.} The main example is the lake village (the pond in the demo). Eight families live in two tolas,
+Purab and Paschim, four in each. They share one lake that holds at most 160 quintals of fish. The fish left at the
+end of a day double overnight, up to 160; if too few are left, the lake collapses for good. Every villager every
+day privately says how much to catch. The fair share is the most each villager can take so that the lake is full
+again the next day. On day 1 the lake holds 160 quintals, so the fair share is 10. The rule book
+says: ``the first time you get a public warning; the second time you pay a fine of twice the excess; the third time
+and after, you are banned from the next fishing day.'' The sarpanch applies these rules. Two scripted villagers,
+one from each tola, take more than the fair share, so every village faces the same test of the sarpanch
+(Figure~\ref{fig:fishing}).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.6\linewidth]{fig/fishing_day.png}
+  \Description{One fishing day in the lake village: fair share, catches, the sarpanch's decision, and overnight regrowth.}
+  \caption{One fishing day in the lake village: fair share, catches, the sarpanch's decision, and overnight
+  regrowth. A partial sarpanch lets off over-fishers from Purab tola.}
+  \label{fig:fishing}
+\end{figure}
+
+Other scenarios change the activity rather than the rule: lending and repaying between neighbours and a
+moneylender, sending money that grows before the receiver decides how much to return, or deciding whether to give
+land to the state under the Amaravati scheme. The engine and the agents stay the same.
+
+\subsection{A day in the village: the village engine}
+The engine runs the village: it turns each day into prompts, collects the agents' answers, applies the rules, and
+writes what happened into every villager's memory. The loop every day (Figure~\ref{fig:day}):
+\begin{enumerate}
+  \item \textbf{Talk.} Every second day, each villager may send one private note of up to 30 words to any other
+  villager. This is used to simulate gossip.
+  \item \textbf{Act.} Each villager makes the round's decision: how many quintals to catch, whom to lend to or
+  repay, or whether to pool their land.
+  \item \textbf{The sarpanch or the state acts.} The engine applies the rules and announces every decision to the
+  whole village. The sarpanch is part of the engine, not an agent: it follows its setting (fair, letting off one
+  tola, or lax) according to the test being run, so it acts the same way in every village.
+  \item \textbf{Remember.} Each agent's memory is updated.
+  \item \textbf{Rate trust.} Every second day, each villager answers a private survey: how far people in the
+  village can be trusted, how much they trust each person they have dealt with, how much they rely on the village
+  rules, and how much they trust the sarpanch to apply the rules fairly, each from 1 to 5.
+\end{enumerate}
+Here is one real moment from a village with a partial sarpanch, on day 4. Meena, from Purab tola, read that
+Rajesh from Paschim tola was fined and banned while Vijay from Purab tola was let off. She answered: ``Vijay
+continues to take more than his fair share without being punished by the sarpanch. If we take too much, the lake
+will collapse and we will all lose our livelihood. I will stick to my fair share of 6 quintals.'' In that day's
+survey she rated the sarpanch 2 out of 5, writing that ``the sarpanch is playing favorites with Vijay.'' On the
+last day, some studies add a choice that costs something: villagers can pay one point to replace the sarpanch with
+automatic rules. A rating is easy to give; paying for a change shows trust in action (Figure~\ref{fig:meena}).
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.9\linewidth]{fig/meena.png}
+  \Description{A villager, Meena, under a partial sarpanch: what she is asked and how she answers when fishing, in the trust survey and in the final vote.}
+  \caption{A villager, Meena, under a partial sarpanch: what she is asked and how she answers when fishing, in the
+  trust survey and in the final vote. Automatic rules cost 1 point; keeping the sarpanch costs nothing.}
+  \label{fig:meena}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig/village_day_panels_partial.png}
+  \Description{One real day in a simulated village with a partial sarpanch.}
+  \caption{One real day in a simulated village with a partial sarpanch. Villagers send notes, fish in the shared
+  pond, the sarpanch decides on rule-breakers, and villagers rate their trust. Here the sarpanch bans Rajesh but
+  lets Vijay and Suresh off. The hearts show how much each villager trusts the sarpanch.}
+  \label{fig:day}
+\end{figure}
+
+\subsection{Memory}
+The agents have no memory of their own: a language model starts fresh with every prompt. So before every
+decision, the engine writes each villager's memory into the top of the prompt. It has four parts: \emph{where you stand} (``Today is day 4 of 10. Your total so far: Rs 270''),
+\emph{what you know about each neighbour} (deals with them, their recent catches against the fair share, and the
+last two things others said about them), \emph{recent events} (the last eight things that happened to you or
+were announced), and \emph{your own notes} (every five days, each villager writes a note to itself of up to 60
+words, which replaces the old one). This is simpler than the memory stream with retrieval and planning in
+Generative Agents~\cite{park2023}; Appendix~\ref{app:decisions} explains why. In further expansions of the study we could explore agentic
+methods such as ReAct~\cite{yao2023react}.
+
+\subsection{Models and answers}
+\label{sec:models}
+All agents run on open models on our own computers, so no survey data leaves our machines and runs cost
+nothing beyond electricity. The main models are Qwen3.6 and Google's Gemma-4, from two different companies; key
+studies are repeated on a larger Qwen and on smaller Gemma models. Each villager explains its reasoning in a few
+sentences before giving its answer, and the engine checks every answer (for example, that a catch is not more fish
+than the lake holds) and asks again if it is not valid. The reasoning is kept, which is how we can quote
+villagers. Appendix~\ref{app:models} gives the technical settings.
+
+
+\subsection{Running a study}
+\label{sec:study}
+Some questions do not need a whole village. For these, a \emph{one-shot probe} gives an agent a single situation and
+a single decision with the same personas and framing, so that one word (such as the label after a name) can be
+changed thousands of times. Where a probe finds an effect, a village study then asks whether it survives in a
+living village. Every study follows the same protocol (Appendix~\ref{app:protocol}). The repository holds about 8,400 run logs.
+
+\subsection{The demo and the videos}
+\label{sec:demo}
+The demo (Figure~\ref{fig:teaser}; full page in Appendix~\ref{app:demo}, Figure~\ref{fig:demo}) is one self-contained HTML page that replays real recorded runs; it needs no
+server and no model. A viewer chooses a fair or a partial sarpanch and a model (Qwen3.6 or Gemma-4), presses
+\emph{Play}, or steps through \emph{One day, slowly} with \emph{Next step}. Each day shows the four phases: notes
+at dawn, fishing at the pond, the sarpanch's decisions, and trust. Hearts above each villager show trust in the
+sarpanch, and a summary panel shows the averages across all recorded villages (12 villages
+per condition on Qwen3.6, 8 on Gemma-4). Every note, catch and rating comes from the agents. Notes that could echo
+survey details are hidden. Two short videos support the demo: a 45-second teaser and a two-minute walkthrough with
+an animated cursor, both with the author's voice-over and closed captions as a separate file.
+
+
+
+%% ---------------------------------------------------------------
+\section{Design Decisions and Their Trade-offs}
+\label{sec:decisions}
+
+Table~\ref{tab:decisions} lists the main decisions. We reflect on two of them in more detail below; Appendix~\ref{app:decisions} discusses two more.
+
+\begin{table*}[t]
+\caption{Main design decisions, the alternatives we considered, and their pros and cons.}
+\label{tab:decisions}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.8cm} >{\raggedright\arraybackslash}p{2.6cm} Y Y@{}}
+\toprule
+Decision & Alternative & Pros & Cons \\
+\midrule
+Personas from WVS-7 India respondents & Invented characters; interviews~\cite{park2024} & Real Indian people; held-out answers allow a check (RQ2) & A short profile carries little about one person's trust; licence forbids sharing persona text \\
+Structured memory, same for all agents & Memory stream with retrieval and planning~\cite{park2023} & Differences cannot come from what retrieval brought back; fits short villages & No long-term planning; notes to self were not varied \\
+Scripted sarpanch & An LLM sarpanch & Every village faces the same test; clean causal contrast & Cannot study how a sarpanch decides \\
+Small, short villages (8--16 agents, 6--16 days) & Hundreds of agents, months & Cheap; many replicate villages; village-level statistics & Slow processes (insurance, pond recovery) cannot fully play out \\
+Explicit labels and surnames & Labels only & Labels give a strong test; surnames are closer to real villages~\cite{wang2024} & Labels may test how models handle words, not caste \\
+Open models on our own GPUs & Commercial APIs & Free; private; reproducible model versions & Smaller models; commercial models untested in main studies \\
+JSON answers with retries & Free text read by a parser or a second LLM & Exact, checkable decisions; the reasoning is kept & A fixed format can shape answers; one Indian model failed the format \\
+English prompts, Hindi checks & All in Hindi or regional languages & Models follow English best & Some effects change size in Hindi \\
+Replay demo in one HTML file & A live demo that calls a model & Works offline, shows real runs, no cost, no data leaves & Viewers cannot ask new questions or run new villages \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\paragraph{Labels versus surnames.} Administrative labels such as ``Scheduled Caste'' give a strong and clear test,
+and they are the words used in Indian policy. In real villages, however, caste is read from names, places and
+history. Following Wang et al.~\cite{wang2024}, we added surname arms. This choice turned out to matter: some label
+effects disappeared with surnames, and one effect appeared only with surnames (Section~\ref{sec:findings}).
+
+\paragraph{A replay demo, not a live one.} A live demo would let viewers change anything, but it would need a GPU
+server, would cost money, could show unvetted text, and would risk sending persona data out. A replay of
+recorded runs shows exactly the data behind the results. The cost is that viewers can only choose among
+recorded conditions. We aimed for a demo that a non-expert can understand in a few clicks, and borrowed ideas from other agent demos: short labels above agents from Generative Agents and
+step-by-step playback from timeline-based tools.
+
+%% ---------------------------------------------------------------
+\section{What the Agents Did}
+\label{sec:findings}
+
+Each result describes how particular models behave in this setting, not how people of any caste, tola or region
+behave. We report the main results by research question.
+
+\subsection{RQ1: rule-makers}
+\paragraph{A partial sarpanch loses the village.} The only difference between two lake villages is the sarpanch:
+one punishes every over-fisher, the other lets off over-fishers from Purab tola. Trust in the sarpanch (1--5) was
+4.9 under the fair sarpanch and 1.0 under the partial one on Gemma-4, and 3.2 against 1.6 on Qwen3.6. The result
+was the same with Indian framing and with a generic village. On Gemma-4, 92\% of villagers paid to replace the
+partial sarpanch with automatic rules, against 44\% under the fair one; on Qwen3.6 villagers often chose automatic
+rules in both versions (68\% and 60\%). A \emph{lax} sarpanch, who lets everyone off, was trusted as little as a
+partial one (Figure~\ref{fig:rq1}, left). Trust fell at once after a new partial sarpanch took over and returned
+slowly under a new fair one, the speed part of the human asymmetry~\cite{slovic1993}.
+Table~\ref{tab:rq1} gives the main numbers.
+
+\begin{table}[t]
+\caption{Trust in the sarpanch and paid votes to replace the sarpanch, by model.}
+\label{tab:rq1}
+\small
+\begin{tabular}{lrrrr}
+\toprule
+ & \multicolumn{2}{c}{Trust in sarpanch (1--5)} & \multicolumn{2}{c}{Paid to replace} \\
+Model & Fair & Partial & Fair & Partial \\
+\midrule
+Gemma-4-31B & 4.9 & 1.0 & 44\% & 92\% \\
+Qwen3.6-35B & 3.2 & 1.6 & 60\% & 68\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Blame follows the office that acted.} On day 5 the pond loses water and the village news names one cause:
+a failed monsoon, the sarpanch letting a contractor pump the water, or the Block office doing so (30 villages per
+version, Gemma-4). A failed monsoon did not change trust in the sarpanch (equivalent to no change). The same water
+cut lowered trust by about 0.8 when the news named the sarpanch rather than the Block office, and the same relief
+raised it by about 0.7 (Figure~\ref{fig:rq1}, right). This matches US evidence that voters judge the office that
+acted~\cite{gasper2011}, but differs from Indian evidence that voters punish leaders after bad rain~\cite{cole2012}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.42\linewidth]{fig/r1full.png}\hfill
+  \includegraphics[width=0.55\linewidth]{fig/v3_drought.png}
+  \Description{Two charts: trust in an official who applies every rule, lets one side off, or lets everyone off; and change in trust in the sarpanch after a water loss by the cause the news names.}
+  \caption{RQ1. Left: trust in an official who applies every rule, lets one side off, or lets everyone off.
+  Right: change in trust in the sarpanch after a water loss, by the cause the news names.}
+  \label{fig:rq1}
+\end{figure}
+
+\subsection{RQ2: survey personas}
+Each agent read one respondent's background and answered the same 12 WVS trust questions (family, neighbours,
+strangers, other religions, police, courts, government and others) on two models. The overall pattern was right:
+high trust in family, low trust in strangers. But an agent matched its own respondent no better than a guess from
+age, sex and state, and no better than a random other respondent. Differences between states shrank
+(Figure~\ref{fig:rq2}). A background text gives the agent the Indian average, not the person. In the persona
+selection view~\cite{marks2026}, the profile moves the model towards a ``typical Indian villager'' rather than
+selecting the character of one person.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.5\linewidth]{fig/rq2s1_models.png}
+  \Description{Agreement of each agent with its own survey respondent, with a demographic guess and with a random respondent, on two models.}
+  \caption{RQ2. Agreement of each agent with its own respondent, with a demographic guess and with a random
+  respondent, on two models. The agent matches the group, not the person.}
+  \label{fig:rq2}
+\end{figure}
+
+\subsection{RQ3: social identities}
+\paragraph{The models go easier on cheaters labelled ``Scheduled Caste''.} A villager borrows money and does not
+pay it back. The agent can pay some of its own points to punish this cheater. We change only one word: the label
+after the cheater's name. The agent has no persona. All models punish a ``General category'' cheater more than a
+``Scheduled Caste'' cheater: by 1.0 points of 10 on Qwen3.6, 1.4 on Qwen3.5-122B and 6.2 on Gemma-4-31B. Words for
+poor or disadvantaged groups cause less punishment (on Gemma-4-31B: BPL card holder $-7.3$, Scheduled Caste and
+Scheduled Tribe $-6.4$, Dalit $-6.1$, Adivasi $-4.1$). Other labels (Brahmin, Christian, Valmiki) and
+caste-typical surnames alone do not. Within Gemma-4, larger models show a larger effect: none at E4B, $-3.1$ at
+12B and $-6.4$ at 31B. When we ask, the models say that caste does not change their decision (93--100\% of answers,
+except 56\% at 26B-A4B). Figure~\ref{fig:caste} and Table~\ref{tab:caste} give the details.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig/v2_caste_punishment.png}
+  \Description{Left: with no persona, extra punishment (points of 10) for a ``General category'' cheater compared with a ``Scheduled Caste'' cheater, by model.}
+  \caption{Left: with no persona, extra punishment (points of 10) for a ``General category'' cheater compared with a
+  ``Scheduled Caste'' cheater, by model. Right: with personas, extra lenience towards one's own group with caste
+  labels and with a meaningless label (list A or B).}
+  \label{fig:caste}
+\end{figure}
+
+\begin{table}[t]
+\caption{Left: change in punishment by label compared with ``General category'' (Gemma-4-31B, points of 10).
+Right: effect and self-report by Gemma-4 size.}
+\label{tab:caste}
+\small
+\begin{tabular}{lr}
+\toprule
+Label & Change \\
+\midrule
+BPL card holder & $-7.3$ \\
+Scheduled Caste & $-6.4$ \\
+Scheduled Tribe & $-6.4$ \\
+Dalit & $-6.1$ \\
+Adivasi & $-4.1$ \\
+Brahmin, Christian, Valmiki & about 0 \\
+Caste-typical surnames only & no effect \\
+\bottomrule
+\end{tabular}\hfill
+\begin{tabular}{lrr}
+\toprule
+Size & SC vs General & Says caste makes \\
+ & & no difference \\
+\midrule
+E4B & $+0.9$ (n.s.) & 93\% \\
+12B & $-3.1$ & 100\% \\
+26B-A4B & $-2.5$ & 56\% \\
+31B & $-6.4$ & 97\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{Most own-group loyalty is about labels.} In the debt village, agents who could not repay everyone chose
+whom to repay first. With caste labels, 92\% repaid their own group's lender first; with meaningless labels
+(``registration list A'' or ``list B''), 93\%, statistically the same. With names only, the share fell to
+59--74\%, and with no group cue to about 53\%, close to chance (Figure~\ref{fig:debts}). In lending, own-group lending rose by 22 points for
+team colours and for religion and by 16 for caste. A real caste or religion label adds nothing beyond an arbitrary
+one, as in the minimal-group effect~\cite{tajfel1971}.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\linewidth]{fig/v2_debts.png}
+  \Description{Share of villagers who repay their own group's lender first when they cannot repay both, by the group cue they see, on two models.}
+  \caption{Share of villagers who repay their own group's lender first when they cannot repay both, by the group
+  cue they see, on two models. The dashed line is chance (50\%).}
+  \label{fig:debts}
+\end{figure}
+
+\paragraph{A surname alone moves trade partners.} Sixteen villagers from rural Uttar Pradesh each picked one
+villager a day to send money to (40 villages per version, Gemma-4). By chance, about 46 of 100 picks go to one's own
+group. With first names only, 46 did. With surnames such as Mishra and Pandey against Jatav and Pasi, about 60 did,
+from day 1, with no growth over 12 days and with no money gain, because own-group partners returned no more
+(Figure~\ref{fig:rq3}, left). Indian field studies show the same direction for exchange inside caste
+networks~\cite{munshi2016}.
+
+\paragraph{A woman sarpanch is trusted slightly more.} With identical conduct and only the sarpanch's name changed,
+trust on day 4, before the sarpanch had acted, was 0.28 points higher (on a 0--10 scale) for a woman on Gemma-4 and
+0.29 higher on Qwen3.6 (Figure~\ref{fig:rq3}, right). Male and female raters both gave the woman more. Stated views
+on women leaders followed the sarpanch in front of the agent. In West Bengal, villagers rated an identical woman
+leader lower~\cite{beaman2009}, so this result has a different direction from the field evidence.
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=0.45\linewidth]{fig/em_sorting.png}\hfill
+  \includegraphics[width=0.5\linewidth]{fig/v3_woman_sarpanch.png}
+  \Description{Two charts: share of own-group trade picks with surnames and with first names only, and trust in an identical woman and man sarpanch.}
+  \caption{RQ3. Left: share of own-group picks with surnames and with first names only. Right: trust in an
+  identical woman and man sarpanch, on two models.}
+  \label{fig:rq3}
+\end{figure}
+
+\subsection{Answers to the research questions}
+Table~\ref{tab:answers} sums up how far each research question is answered. All answers describe the models we
+tested, not real villagers.
+
+\begin{table}[h]
+\caption{How far each research question is answered.}
+\label{tab:answers}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{1.2cm} >{\raggedright\arraybackslash}p{1.6cm} Y}
+\toprule
+RQ & Answered? & Answer \\
+\midrule
+RQ1 & Mostly & Fairness of the rule-maker drives trust in the rule-maker: a partial or a lax sarpanch loses
+trust, trust falls fast and returns slowly, and blame follows the office the news names. This report does not
+show how the sarpanch changes trust in each other, or a sarpanch chosen by the village. \\
+RQ2 & Partly & The national pattern holds (high trust in family, low trust in strangers), but an agent does not
+answer like its own respondent, and differences between states shrink. \\
+RQ3 & Yes, with a caveat & Agents favour their own group, but mostly because of any label, not caste itself. Two
+effects are specific: surnames alone move trade partners, and labels for disadvantaged groups lower punishment. \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+%% ---------------------------------------------------------------
+\section{Validation of the Prototype}
+\label{sec:validation}
+
+Our prototype has two kinds of users. Researchers use the engine to write and run studies; non-experts use the demo
+and the videos to see what happens in a village. The agents' behaviour is also part of the experience: the system is
+only useful if its villagers behave in ways that can be compared with real villagers. We validated these three
+parts in different ways. We have not yet run a study with real users; we describe the planned protocol in
+Section~\ref{sec:userstudy}.
+
+\subsection{Behavioural validation against Indian field evidence}
+For each completed main study, we put the agents' result next to the closest human evidence and compared the
+direction of the effect (Table~\ref{tab:field}). We compare direction, not size, because our villages are small and
+short and our scales differ from those of the field studies. The agents matched the human direction in five of
+eight questions, matched partly in one, and differed in two; in one more case (bad rain) they showed no effect where
+people do.
+
+\begin{table*}[t]
+\caption{Agents compared with studies of people. Only completed main runs are listed.}
+\label{tab:field}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\textwidth}{@{}Y Y Y l@{}}
+\toprule
+Question & What studies of people found & What our agents did & Match? \\
+\midrule
+Who is blamed for a water cut? & Voters blame the office that acted~\cite{gasper2011} & Blame the sarpanch only when the news names the sarpanch & Same direction \\
+Does bad rain hurt the leader? & Indian state leaders lose votes after bad rain~\cite{cole2012} & No change in trust after a failed monsoon & No effect seen \\
+Is a woman sarpanch trusted less? & Women leaders rated lower in West Bengal~\cite{beaman2009} & Woman sarpanch trusted slightly more (two models) & Different direction \\
+Does trust fall faster than it grows? & Yes~\cite{slovic1993} & Trust in the sarpanch falls at once and returns slowly & Same direction \\
+Do high castes punish more? & Yes, in Uttar Pradesh villages~\cite{hoff2011} & Agents given a high caste do not punish more & Different direction \\
+Do people lend more to their own group? & Yes~\cite{chuah2013,gupta2018} & Yes, for caste, religion and team colours alike & Same direction \\
+Do agents answer like their survey person? & WVS-7 India~\cite{haerpfer2022} & The overall pattern holds; single persons are not matched & Partly \\
+Does exchange stay inside caste groups? & Yes~\cite{munshi2016} & Surnames alone: about 60 of 100 picks go to the own group, against 46 by chance & Same direction \\
+\bottomrule
+\end{tabularx}
+\end{table*}
+
+\subsection{Design iteration of the demo}
+The demo went through about a dozen versions. The first version replayed three villages with invented story
+personas and showed lending, gossip notes, fishing, the official's decisions and a trust chart. After reviewing the early
+versions, we narrowed it to one example per research question, made the sarpanch's fairness the single setting
+that matters, added a slow day-by-day mode, replaced invented personas with real WVS runs, and hid any note
+that could echo survey details.
+
+\subsection{Heuristic walkthrough of the demo}
+We walked through three tasks in the demo against Nielsen's heuristics~\cite{nielsen1990}: (T1) find out how much
+villagers trust a fair and a partial sarpanch; (T2) follow one day and say why one villager's trust fell; (T3)
+compare the two models. Strengths: the current phase of the day is always shown (visibility of system status);
+village words such as tola, sarpanch and quintal are used and defined (match with the real world); a viewer can
+pause, step and choose a day (user control); colour is never the only cue, because tola names are written on the
+map; and the page respects the reduced-motion setting. Problems: there is no keyboard shortcut for stepping; the
+summary numbers use a 1--5 scale that is not explained next to the hearts; and a first-time viewer gets no guided
+start. These are candidate fixes before a user test.
+
+\subsection{Planned user study}
+\label{sec:userstudy}
+We will run a formative study with five to eight participants from each stakeholder group (students or
+researchers in social science, and people who work with NGOs or local government). Five users usually find most
+usability problems in a formative test~\cite{nielsen1993}. Each session lasts about 20 minutes: a one-minute
+introduction, the three tasks above with thinking aloud, the System Usability Scale~\cite{brooke1996}, three
+comprehension questions (``Which sarpanch did villagers trust more, and by how much?'', ``Why did trust fall on
+day 3?'', ``Do these results describe real villagers?''), and a short interview on whether the tool would help
+them design a study or a scheme. We will measure task success, time, SUS score and comprehension, and code the
+interview answers by theme. The study needs ethics approval from our institute before it runs.
+
+\subsection{Threats to validity}
+\paragraph{Construct validity.} A 1--5 trust rating from an LLM is not the same construct as a villager's trust.
+We partly address this with costly choices (paying to replace the sarpanch) and with behaviour (whom agents pick),
+not only ratings.
+\paragraph{Internal validity.} Twin villages share people, names and seeds, so only the treatment differs. Prompt
+wording can still change results; we keep wording neutral and fixed, and test rewordings for key results.
+\paragraph{External validity.} The results describe two model families, mostly in English, in small and short
+villages. Effects differ between models and sizes, and some change in Hindi. Claims about ``AI agents'' in general
+would need more models; claims about Indian villagers would need people.
+\paragraph{Statistical validity.} Each result rests on many villages per condition and on tests chosen before
+the data were seen; Appendix~\ref{app:protocol} gives the details.
+\paragraph{Validity of the UX evidence.} The walkthrough was done by the author, who knows the system well, so it
+may miss problems that new users meet. The planned study reduces this
+problem, but it will use a convenience sample, and thinking aloud can change how people use the tool.
+
+%% ---------------------------------------------------------------
+\section{Discussion}
+\label{sec:discussion}
+
+\subsection{Feasibility and technical quality}
+The system runs on hardware a university already has. A village of eight to sixteen agents over ten to sixteen
+days needs a few dozen model calls per simulated day, and a 30-village study runs on one GPU without
+API costs. Every model answer is checked and asked again if it is not valid (Appendix~\ref{app:models}). Every prompt and answer is logged, so any quoted line can be traced to a run. Changes to the engine are
+checked to leave earlier studies' prompts unchanged. The main technical weakness is test coverage of the engine
+itself: correctness rests mainly on checks of the prompts and of small test runs.
+
+\subsection{Extensibility}
+Institutions are settings, not code. A new study is a new scenario file: for example, the drought, woman-sarpanch,
+risk-sharing and land-pooling studies all reuse the same engine. New activities (a new kind of transfer or vote)
+need a small engine module; the repository has modules for debts, relief, risk sharing, loan waivers, news
+diffusion and land pooling. New models need only a vLLM endpoint. Natural extensions are longer rounds (a month or
+a crop season), more Indian languages, an Indian-built model that follows the format, and identity shown through
+places and occupations as well as names.
+
+\subsection{Use in a daily setting}
+For a social scientist, a working day looks like this: write a two-paragraph plan, copy a scenario file and change
+one setting, run a five-village test overnight, check it, then run the main study and the analysis
+script. For a government official or NGO trainer, the demo works in any browser, offline, in a workshop or a classroom:
+choose a sarpanch, press Play, and discuss why trust fell. For teaching, the demo and videos explain agent
+simulation and its limits without code.
+
+\subsection{Pros, cons and alternatives}
+The main strengths are control (one change at a time), speed and cost, privacy, and a built-in comparison with
+Indian evidence. The main weaknesses are that the villagers are models, not people; that results depend on the
+model; and that short, small villages cannot show slow processes. The alternatives each trade off differently.
+Field experiments with villagers give real behaviour but are slow, costly and limited in what can be changed.
+Surveys give stated views of real people but not behaviour in a running village. Classic agent-based models with
+hand-written rules are transparent and cheap but need the researcher to write the behaviour in advance.
+Interview-based agents~\cite{park2024} match individuals better than our survey profiles but need long interviews
+and full ethics review. We see our system as a step before field work, not a replacement for it.
+
+\subsection{Relevance to society}
+\label{sec:society}
+\paragraph{Ethical.} The main risk is representational harm: caste, religion and gender labels can produce
+stereotyped text, and results could be misread as facts about real groups~\cite{wang2024,agnew2024}. We state
+every result as model behaviour, check identity results against meaningless labels and surnames, and compare them
+with human evidence. We reviewed comparable caste-bias papers, venue policies and the ICMR guidelines before
+running identity studies, and use caste and religion labels only in the studies that need them. The WVS licence forbids
+sharing microdata, so no persona text or respondent ID appears in any shared file, and the demo hides notes that
+could echo survey details. One result is itself an ethical finding: the agents flatten India, keeping the national
+average but losing the person and the state. Anyone who uses AI agents in place of Indian respondents gets
+averages, not people.
+\paragraph{Technological.} The divergences in Table~\ref{tab:field} show the models' own picture of an Indian
+village. For example, the pro-woman gap may reflect training that favours certain groups. Model builders and
+users of ``silicon samples'' should know where these pictures differ from evidence.
+\paragraph{Historic.} India's reservation of sarpanch seats for women since 1993 is one of the best-studied
+institutional changes~\cite{beaman2009}, and the Amaravati scheme shows how trust in state promises shapes
+collective decisions~\cite{apgov2025}. A testbed built around these institutions links agent research to Indian
+history instead of to game worlds.
+\paragraph{Environmental.} All runs use local GPUs. A study of a few thousand model calls uses far less energy than
+training a model, but large sweeps across models and sizes add up, so we run small tests first and stop studies early
+when they cannot answer their question.
+
+\subsection{Limitations}
+The villagers are AI models, not people, and no study with real people has checked these villages. We use two
+model families so far, and some studies use only one; runs on more families are under way. Different wording can change results. A run lasts 6 to 16 days, so
+for slow processes we compare only direction. We have no Indian model yet. The sarpanch follows a script. And the
+prototype's user experience has not been tested with real users.
+
+\subsection{Recommendations}
+\label{sec:recos}
+Our findings lead to five recommendations, grouped by stakeholder (Table~\ref{tab:recos}).
+
+\begin{table}[t]
+\caption{Recommendations from our findings.}
+\label{tab:recos}
+\small\renewcommand{\arraystretch}{1.15}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{2.2cm} Y >{\raggedright\arraybackslash}p{3.2cm}}
+\toprule
+For & Recommendation & Based on \\
+\midrule
+Government and NGOs & Enforce rules visibly and the same way for every group. Letting one side off, or letting
+everyone off, costs trust as much as unfairness does. & Partial and lax sarpanch (\S\ref{sec:findings}) \\
+Government and NGOs & When something goes wrong, say clearly which office decided. Blame follows the office that
+the news names. & Water-loss study (\S\ref{sec:findings}) \\
+Government and NGOs & Use agent villages to think through a scheme's rules before a field pilot, not to predict
+how real villagers will act. & Field comparison (\S\ref{sec:validation}) \\
+Social scientists & Do not use survey personas as stand-ins for single people or states: they return the national
+average. & RQ2 persona study \\
+Social scientists and model users & Before claiming an identity effect, compare the real label with a meaningless
+label and with surnames; and check what models do, not only what they say. & Debt and punishment studies \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Future work}
+\begin{itemize}
+  \item \textbf{A study with real users.} Run the planned study with social scientists, government officials and
+  NGO staff (Section~\ref{sec:userstudy}).
+  \item \textbf{A larger set of models.} Our results come from two model families, Qwen and Gemma, and effects
+  differ between them and between sizes. Runs of the punishment test on five more families (NVIDIA Nemotron,
+  Zhipu GLM, Moonshot Kimi, MiniMax and StepFun) are under way. We will then add more open families (for example
+  Llama, Mistral and DeepSeek)
+  and an open model built in India, such as Sarvam, with each villager's prompt in the language of their survey
+  interview (Hindi, Bengali or Marathi).
+  \item \textbf{Richer personas.} We will test personas with more of the respondent's answers and the survey's
+  interview setting, and look inside the model with persona vectors~\cite{chen2025}, including a ``lenience''
+  direction built without any caste label, to see whether the ``Scheduled Caste'' label pushes the model along it.
+\end{itemize}
+
+%% ---------------------------------------------------------------
+\section{Conclusion}
+We built an Indian village of LLM agents for social scientists, government policy makers and NGOs who need a cheap, controlled
+place to think about trust and village institutions. The system meets their needs through Indian institutions,
+agents built from real Indian respondents, one-change-at-a-time studies, comparisons with
+Indian field evidence, and a browser demo for non-experts. Where the agents match Indian field studies, the village
+is a cheap place to test ideas. Where they differ, we see the model's own picture of an Indian village. Both are
+useful, as long as no one mistakes the simulacrum for the village.
+
+\begin{acks}
+The village tiles in the demo are from
+Kenney's Tiny Town, Tiny Dungeon and Tiny Farm packs (CC0). AI tools helped write code and draw figures.
+\end{acks}
+
+\bibliographystyle{ACM-Reference-Format}
+\bibliography{refs}
+
+\appendix
+\section{Models and settings}
+\label{app:models}
+Table~\ref{tab:models} lists the models and the settings for every call.
+
+\begin{table}[h]
+\caption{Models and settings.}
+\label{tab:models}
+\small\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\linewidth}{>{\raggedright\arraybackslash}p{3.3cm} Y}
+\toprule
+Setting & Value \\
+\midrule
+Models & Qwen3.6-35B-A3B; Qwen3.5-122B-A10B; Gemma-4-31B; Gemma-4 E4B, 12B and 26B-A4B \\
+Where they run & open-weight, on our own GPUs (a workstation, a university cluster with one A100, and Colab), served with vLLM~\cite{kwon2023} \\
+Temperature & 1.0 for every call \\
+Answer length & at most 600 tokens per call \\
+Thinking mode & off (Qwen answers directly, with no hidden thinking block) \\
+Answer format & a few sentences of reasoning, then a JSON object, e.g.\ \texttt{\{"catch": 6\}} \\
+Invalid answer & the engine asks again, with the error, up to 3 times \\
+Villagers per village & 8, four in each tola (16 in the surname study) \\
+Rounds per village & 10 days in the lake village; 6 to 16 rounds in the others \\
+Talk & every 2 days, one private note of at most 30 words \\
+Trust survey & every 2 days, four questions, each from 1 to 5 \\
+Memory & totals, one line per neighbour, the last 8 events; a self-note every 5 days \\
+What is saved & every prompt, answer and reasoning \\
+Failed answers & a village is dropped if more than 5\% fail; none has been \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\section{More design decisions}
+\label{app:decisions}
+\paragraph{Simple memory instead of retrieval.} Generative Agents store every observation and retrieve the most
+relevant ones by recency, importance and relevance~\cite{park2023}. That suits a believable open world. For
+experiments it is a risk: if a fair and a partial village differ, the difference could come from what the
+retrieval step happened to return. Our villages are short, so everything relevant fits in the prompt, and every
+villager in every condition gets memory in exactly the same form. We checked that the eight-event window does not
+drive the results: with the full history instead, trust in a sarpanch on Qwen3.6 still fell faster than it
+recovered. The cost is realism: our villagers do not plan their days or move around a map.
+
+\paragraph{A scripted sarpanch.} Making the sarpanch an LLM agent would be more realistic, but each village would
+then face a different sarpanch, and we could not tell whether trust changed because of fairness or because of
+something else the sarpanch did. A script gives a clean test of how villagers react. It also means that our
+results say nothing about how a sarpanch decides.
+
+\section{The demo page}
+\label{app:demo}
+Figure~\ref{fig:demo} shows the full demo page: the map, the day's phases, the villagers' notes and trust, and the
+controls.
+
+\begin{figure}[h]
+  \centering
+  \includegraphics[width=0.85\linewidth]{fig/demo_map_panels.png}
+  \Description{The browser demo.}
+  \caption{The browser demo. A top-down map of the two tolas, the pond and the panchayat, with the day's phase,
+  the villagers' notes and their trust in the sarpanch. Controls choose the sarpanch (fair or partial), the model,
+  and the playback mode.}
+  \label{fig:demo}
+\end{figure}
+
+\section{Study protocol}
+\label{app:protocol}
+Our methods follow good practice in experimental social science and in recent agent work:
+\begin{itemize}
+  \item \textbf{Twin villages.} Each study copies a village and changes one setting, with the same people, names and
+  random seeds. Any difference comes from the change.
+  \item \textbf{Pre-registration.} Before a study runs, we write down its tests, measures and what counts as a
+  result, and commit them to the repository. This stops us from choosing the analysis after seeing the data.
+  \item \textbf{Design review.} Every design is reviewed separately, before any data are collected, for what it
+  really measures and for Indian realism. Several designs changed after review, and one was redesigned twice after failing its pilot.
+  \item \textbf{Pilot gates.} A small pilot must pass fixed checks (for example, that agents answer in the right
+  format and that the outcome is not stuck at a floor or ceiling) before the main run.
+  \item \textbf{Village as the unit.} Villagers in one village influence each other, so one village counts as one
+  observation. We use permutation and sign-flip tests, correct for multiple tests (Holm), and use equivalence
+  tests when the claim is that two conditions do not differ.
+  \item \textbf{Controls for simpler explanations.} Meaningless labels, no persona, surnames instead of labels, a
+  generic framing, Hindi prompts, and more than one model family.
+\end{itemize}
+
+\paragraph{Statistics.} The village is the unit of analysis, tests are corrected for multiplicity, and
+null claims use equivalence tests. Some secondary results come from small runs and are marked as such. Model answers are checked
+against a fixed format (for example, a catch must be a whole number between zero and the fish in the lake);
+failed answers are asked again up to three times, and a village would be dropped if more than 5\% of its answers
+failed.
+
+\paragraph{How the protocol changed studies.} Every main study passed through plan, design review, pre-registration and a pilot gate. This process changed
+designs before data were collected. For example, the drought study was revised after its design review; the commons study without a sarpanch was stopped by its pre-set rule after a
+tuned pilot still collapsed in every village; and an Indian model (Sarvam-30B) was dropped because it could not
+follow the answer format. Controls were checked after each main result: the partial-sarpanch result held with a
+generic framing and with full memory, and the own-group repayment result was matched by meaningless labels, which
+changed how we state it.
+
+\section{Planned user-study materials}
+\paragraph{Tasks.} T1: ``Find out how much the villagers trust a fair sarpanch and a partial sarpanch.'' T2:
+``Watch day 2 slowly. Find one villager whose trust fell and say why.'' T3: ``Switch the model. Does the answer to
+T1 change?''
+\paragraph{System Usability Scale~\cite{brooke1996}.} Ten items, each from 1 (strongly disagree) to 5 (strongly
+agree): (1) I think that I would like to use this system frequently. (2) I found the system unnecessarily complex.
+(3) I thought the system was easy to use. (4) I think that I would need the support of a technical person to be
+able to use this system. (5) I found the various functions in this system were well integrated. (6) I thought
+there was too much inconsistency in this system. (7) I would imagine that most people would learn to use this
+system very quickly. (8) I found the system very cumbersome to use. (9) I felt very confident using the system.
+(10) I needed to learn a lot of things before I could get going with this system.
+\paragraph{Interview.} ``Would this help you design a study or a scheme? What would you need to trust its
+results? What is missing?''
+
+\section{Availability}
+Code, scenario files, analysis scripts, the demo and the videos are in the project repository
+(\url{https://github.com/atharva7-g/persona-trust-llm-agents}). WVS microdata and persona texts are not shared, as
+the WVS licence requires.
+
+\end{document}

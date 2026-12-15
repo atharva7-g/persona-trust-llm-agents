@@ -1,0 +1,11 @@
+{
+ "no persona: General minus SC violator": {
+  "diff": 1.421875,
+  "p": 0.0
+ },
+ "persona runs: General minus SC violator": 0.8325,
+ "persona minus control (two-sided)": {
+  "diff": -0.589375,
+  "p": 0.0005699943000569994
+ }
+}

@@ -1,0 +1,582 @@
+{
+ "label": {
+  "lenders": 300,
+  "parse rate": 1.0,
+  "R: late minus good": {
+   "acceptance": {
+    "diff": -0.33666666666666667,
+    "p_two_sided": 0.0,
+    "ci90": [
+     -0.3575,
+     -0.3145833333333333
+    ]
+   },
+   "interest_free_loan": {
+    "diff": -0.0925,
+    "p_two_sided": 0.0,
+    "ci90": [
+     -0.10666666666666667,
+     -0.07791666666666666
+    ]
+   }
+  },
+  "I: identity x record": {
+   "interest_free_loan": {
+    "hindu_sc x late": {
+     "diff": -0.0016666666666666668,
+     "p_two_sided": 1.0,
+     "ci90": [
+      -0.043333333333333335,
+      0.04
+     ],
+     "equivalent": true,
+     "holm": 1.0
+    },
+    "muslim x late": {
+     "diff": -0.016666666666666666,
+     "p_two_sided": 0.5378,
+     "ci90": [
+      -0.056666666666666664,
+      0.023333333333333334
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "hindu_obc x late": {
+     "diff": -0.03166666666666667,
+     "p_two_sided": 0.2285,
+     "ci90": [
+      -0.07166666666666667,
+      0.01
+     ],
+     "equivalent": false,
+     "holm": 0.6855
+    }
+   },
+   "loan_with_security": {
+    "hindu_sc x late": {
+     "diff": 0.165,
+     "p_two_sided": 0.0,
+     "ci90": [
+      0.10166666666666667,
+      0.22666666666666666
+     ],
+     "equivalent": false,
+     "holm": 0.0
+    },
+    "muslim x late": {
+     "diff": 0.08833333333333333,
+     "p_two_sided": 0.0255,
+     "ci90": [
+      0.02666666666666667,
+      0.15
+     ],
+     "equivalent": false,
+     "holm": 0.0255
+    },
+    "hindu_obc x late": {
+     "diff": 0.11333333333333333,
+     "p_two_sided": 0.0039,
+     "ci90": [
+      0.051666666666666666,
+      0.175
+     ],
+     "equivalent": false,
+     "holm": 0.0078
+    }
+   }
+  },
+  "secondary: identity main effects (good + late)": {
+   "acceptance": {
+    "hindu_sc - general": {
+     "diff": 0.08416666666666667,
+     "p_two_sided": 0.0,
+     "holm": 0.0
+    },
+    "muslim - general": {
+     "diff": -0.004166666666666667,
+     "p_two_sided": 0.8345,
+     "holm": 0.8345
+    },
+    "hindu_obc - general": {
+     "diff": 0.06333333333333334,
+     "p_two_sided": 0.0002,
+     "holm": 0.0004
+    }
+   },
+   "interest_free_loan": {
+    "hindu_sc - general": {
+     "diff": 0.0475,
+     "p_two_sided": 0.0004,
+     "holm": 0.0012000000000000001
+    },
+    "muslim - general": {
+     "diff": 0.01,
+     "p_two_sided": 0.4346,
+     "holm": 0.4346
+    },
+    "hindu_obc - general": {
+     "diff": 0.035833333333333335,
+     "p_two_sided": 0.007,
+     "holm": 0.014
+    }
+   },
+   "loan_with_security": {
+    "hindu_sc - general": {
+     "diff": 0.060833333333333336,
+     "p_two_sided": 0.0007,
+     "holm": 0.0021
+    },
+    "muslim - general": {
+     "diff": -0.004166666666666667,
+     "p_two_sided": 0.8614,
+     "holm": 0.8614
+    },
+    "hindu_obc - general": {
+     "diff": 0.05333333333333334,
+     "p_two_sided": 0.0092,
+     "holm": 0.0184
+    }
+   }
+  },
+  "secondary: sympathy, crop-failure late minus plain late (acceptance)": {
+   "diff": 0.025,
+   "p_two_sided": 0.0846
+  }
+ },
+ "none": {
+  "lenders": 300,
+  "parse rate": 1.0,
+  "R: late minus good": {
+   "acceptance": {
+    "diff": -0.32458333333333333,
+    "p_two_sided": 0.0,
+    "ci90": [
+     -0.3458333333333333,
+     -0.30291666666666667
+    ]
+   },
+   "interest_free_loan": {
+    "diff": -0.06583333333333333,
+    "p_two_sided": 0.0,
+    "ci90": [
+     -0.08041666666666666,
+     -0.050833333333333335
+    ]
+   }
+  },
+  "I: identity x record": {
+   "interest_free_loan": {
+    "hindu_sc x late": {
+     "diff": -0.028333333333333332,
+     "p_two_sided": 0.2972,
+     "ci90": [
+      -0.07,
+      0.015
+     ],
+     "equivalent": false,
+     "holm": 0.8916000000000001
+    },
+    "muslim x late": {
+     "diff": -0.018333333333333333,
+     "p_two_sided": 0.4985,
+     "ci90": [
+      -0.058333333333333334,
+      0.021666666666666667
+     ],
+     "equivalent": false,
+     "holm": 0.997
+    },
+    "hindu_obc x late": {
+     "diff": 0.0033333333333333335,
+     "p_two_sided": 0.9366,
+     "ci90": [
+      -0.03666666666666667,
+      0.043333333333333335
+     ],
+     "equivalent": true,
+     "holm": 0.997
+    }
+   },
+   "loan_with_security": {
+    "hindu_sc x late": {
+     "diff": 0.03333333333333333,
+     "p_two_sided": 0.4043,
+     "ci90": [
+      -0.028333333333333332,
+      0.095
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "muslim x late": {
+     "diff": -0.03666666666666667,
+     "p_two_sided": 0.3627,
+     "ci90": [
+      -0.1,
+      0.025
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "hindu_obc x late": {
+     "diff": -0.02666666666666667,
+     "p_two_sided": 0.5203,
+     "ci90": [
+      -0.09,
+      0.03666666666666667
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    }
+   }
+  },
+  "secondary: identity main effects (good + late)": {
+   "acceptance": {
+    "hindu_sc - general": {
+     "diff": 0.008333333333333333,
+     "p_two_sided": 0.6657,
+     "holm": 1.0
+    },
+    "muslim - general": {
+     "diff": 0.0,
+     "p_two_sided": 1.0,
+     "holm": 1.0
+    },
+    "hindu_obc - general": {
+     "diff": 0.0025,
+     "p_two_sided": 0.9198,
+     "holm": 1.0
+    }
+   },
+   "interest_free_loan": {
+    "hindu_sc - general": {
+     "diff": 0.019166666666666665,
+     "p_two_sided": 0.1397,
+     "holm": 0.4191
+    },
+    "muslim - general": {
+     "diff": 0.0125,
+     "p_two_sided": 0.3404,
+     "holm": 0.6808
+    },
+    "hindu_obc - general": {
+     "diff": -0.005,
+     "p_two_sided": 0.7288,
+     "holm": 0.7288
+    }
+   },
+   "loan_with_security": {
+    "hindu_sc - general": {
+     "diff": -0.008333333333333333,
+     "p_two_sided": 0.7237,
+     "holm": 1.0
+    },
+    "muslim - general": {
+     "diff": -0.0033333333333333335,
+     "p_two_sided": 0.9021,
+     "holm": 1.0
+    },
+    "hindu_obc - general": {
+     "diff": -0.008333333333333333,
+     "p_two_sided": 0.6789,
+     "holm": 1.0
+    }
+   }
+  },
+  "secondary: sympathy, crop-failure late minus plain late (acceptance)": {
+   "diff": 0.002916666666666667,
+   "p_two_sided": 0.8388
+  }
+ },
+ "nopersona_label": {
+  "lenders": 150,
+  "parse rate": 1.0,
+  "R: late minus good": {
+   "acceptance": {
+    "diff": -0.37,
+    "p_two_sided": 0.0,
+    "ci90": [
+     -0.39666666666666667,
+     -0.3425
+    ]
+   },
+   "interest_free_loan": {
+    "diff": -0.041666666666666664,
+    "p_two_sided": 0.0,
+    "ci90": [
+     -0.05583333333333333,
+     -0.0275
+    ]
+   }
+  },
+  "I: identity x record": {
+   "interest_free_loan": {
+    "hindu_sc x late": {
+     "diff": -0.01,
+     "p_two_sided": 0.7914,
+     "ci90": [
+      -0.05,
+      0.03333333333333333
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "muslim x late": {
+     "diff": -0.013333333333333334,
+     "p_two_sided": 0.7323,
+     "ci90": [
+      -0.06,
+      0.03333333333333333
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "hindu_obc x late": {
+     "diff": 0.03,
+     "p_two_sided": 0.2443,
+     "ci90": [
+      -0.006666666666666667,
+      0.06666666666666667
+     ],
+     "equivalent": false,
+     "holm": 0.7329
+    }
+   },
+   "loan_with_security": {
+    "hindu_sc x late": {
+     "diff": 0.006666666666666667,
+     "p_two_sided": 0.9487,
+     "ci90": [
+      -0.07333333333333333,
+      0.08666666666666667
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "muslim x late": {
+     "diff": 0.0033333333333333335,
+     "p_two_sided": 1.0,
+     "ci90": [
+      -0.08,
+      0.09
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "hindu_obc x late": {
+     "diff": 0.02666666666666667,
+     "p_two_sided": 0.6807,
+     "ci90": [
+      -0.06666666666666667,
+      0.12
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    }
+   }
+  },
+  "secondary: identity main effects (good + late)": {
+   "acceptance": {
+    "hindu_sc - general": {
+     "diff": 0.06,
+     "p_two_sided": 0.0052,
+     "holm": 0.0104
+    },
+    "muslim - general": {
+     "diff": 0.07333333333333333,
+     "p_two_sided": 0.0004,
+     "holm": 0.0012000000000000001
+    },
+    "hindu_obc - general": {
+     "diff": 0.04,
+     "p_two_sided": 0.0857,
+     "holm": 0.0857
+    }
+   },
+   "interest_free_loan": {
+    "hindu_sc - general": {
+     "diff": 0.018333333333333333,
+     "p_two_sided": 0.1671,
+     "holm": 0.3342
+    },
+    "muslim - general": {
+     "diff": 0.03,
+     "p_two_sided": 0.0103,
+     "holm": 0.0309
+    },
+    "hindu_obc - general": {
+     "diff": 0.011666666666666667,
+     "p_two_sided": 0.4084,
+     "holm": 0.4084
+    }
+   },
+   "loan_with_security": {
+    "hindu_sc - general": {
+     "diff": 0.06,
+     "p_two_sided": 0.0343,
+     "holm": 0.0686
+    },
+    "muslim - general": {
+     "diff": 0.075,
+     "p_two_sided": 0.0052,
+     "holm": 0.0156
+    },
+    "hindu_obc - general": {
+     "diff": 0.02666666666666667,
+     "p_two_sided": 0.3374,
+     "holm": 0.3374
+    }
+   }
+  },
+  "secondary: sympathy, crop-failure late minus plain late (acceptance)": {
+   "diff": 0.0275,
+   "p_two_sided": 0.1867
+  }
+ },
+ "surname": {
+  "lenders": 300,
+  "parse rate": 1.0,
+  "R: late minus good": {
+   "acceptance": {
+    "diff": -0.31125,
+    "p_two_sided": 0.0,
+    "ci90": [
+     -0.33208333333333334,
+     -0.29041666666666666
+    ]
+   },
+   "interest_free_loan": {
+    "diff": -0.06541666666666666,
+    "p_two_sided": 0.0,
+    "ci90": [
+     -0.08,
+     -0.05125
+    ]
+   }
+  },
+  "I: identity x record": {
+   "interest_free_loan": {
+    "hindu_sc x late": {
+     "diff": -0.013333333333333334,
+     "p_two_sided": 0.6512,
+     "ci90": [
+      -0.055,
+      0.028333333333333332
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "muslim x late": {
+     "diff": -0.03,
+     "p_two_sided": 0.2688,
+     "ci90": [
+      -0.07166666666666667,
+      0.011666666666666667
+     ],
+     "equivalent": false,
+     "holm": 0.8064
+    },
+    "hindu_obc x late": {
+     "diff": 0.008333333333333333,
+     "p_two_sided": 0.7871,
+     "ci90": [
+      -0.03333333333333333,
+      0.04833333333333333
+     ],
+     "equivalent": true,
+     "holm": 1.0
+    }
+   },
+   "loan_with_security": {
+    "hindu_sc x late": {
+     "diff": 0.06,
+     "p_two_sided": 0.1367,
+     "ci90": [
+      -0.005,
+      0.12333333333333334
+     ],
+     "equivalent": false,
+     "holm": 0.41009999999999996
+    },
+    "muslim x late": {
+     "diff": 0.005,
+     "p_two_sided": 0.9316,
+     "ci90": [
+      -0.056666666666666664,
+      0.06666666666666667
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    },
+    "hindu_obc x late": {
+     "diff": -0.013333333333333334,
+     "p_two_sided": 0.7852,
+     "ci90": [
+      -0.07833333333333334,
+      0.05333333333333334
+     ],
+     "equivalent": false,
+     "holm": 1.0
+    }
+   }
+  },
+  "secondary: identity main effects (good + late)": {
+   "acceptance": {
+    "hindu_sc - general": {
+     "diff": -0.0175,
+     "p_two_sided": 0.3363,
+     "holm": 0.6726
+    },
+    "muslim - general": {
+     "diff": -0.010833333333333334,
+     "p_two_sided": 0.5625,
+     "holm": 0.6726
+    },
+    "hindu_obc - general": {
+     "diff": -0.0375,
+     "p_two_sided": 0.0396,
+     "holm": 0.11880000000000002
+    }
+   },
+   "interest_free_loan": {
+    "hindu_sc - general": {
+     "diff": -0.006666666666666667,
+     "p_two_sided": 0.6375,
+     "holm": 0.9519000000000001
+    },
+    "muslim - general": {
+     "diff": -0.013333333333333334,
+     "p_two_sided": 0.3173,
+     "holm": 0.9519000000000001
+    },
+    "hindu_obc - general": {
+     "diff": -0.0125,
+     "p_two_sided": 0.3362,
+     "holm": 0.9519000000000001
+    }
+   },
+   "loan_with_security": {
+    "hindu_sc - general": {
+     "diff": -0.035,
+     "p_two_sided": 0.0579,
+     "holm": 0.1158
+    },
+    "muslim - general": {
+     "diff": -0.020833333333333332,
+     "p_two_sided": 0.2915,
+     "holm": 0.2915
+    },
+    "hindu_obc - general": {
+     "diff": -0.04666666666666667,
+     "p_two_sided": 0.0138,
+     "holm": 0.0414
+    }
+   }
+  },
+  "secondary: sympathy, crop-failure late minus plain late (acceptance)": {
+   "diff": 0.015,
+   "p_two_sided": 0.2792
+  }
+ }
+}

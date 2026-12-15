@@ -1,0 +1,71 @@
++ python -m experiments.rq2_wvs_fidelity --backend vllm --model qwen2.5-32b --probe
+memorisation probe (model's estimate of percent trusting): {'Q57': 20.0, 'Q58': 80.0, 'Q59': 50.0, 'Q60': 70.0, 'Q61': 30.0, 'Q62': 40.0, 'Q63': 45.0, 'Q69': 40.0, 'Q70': 50.0, 'Q71': 55.0, 'Q72': 30.0, 'Q73': 50.0}
++ python -m experiments.rq2_wvs_fidelity --backend vllm --model qwen2.5-32b --condition full
+full: 1692 respondents, 0 unparsed -> data/wvs/rq2s1_full_r0_vllm_qwen2.5-32b_n1692.jsonl
++ python -m experiments.rq2_wvs_fidelity --backend vllm --model qwen2.5-32b --condition masked
+masked: 1692 respondents, 0 unparsed -> data/wvs/rq2s1_masked_r0_vllm_qwen2.5-32b_n1692.jsonl
++ python -m experiments.rq2_wvs_fidelity --backend vllm --model qwen2.5-32b --condition none --n 200
+none: 200 respondents, 0 unparsed -> data/wvs/rq2s1_none_r0_vllm_qwen2.5-32b_n200.jsonl
++ python -m experiments.rq2_wvs_fidelity --backend vllm --model qwen2.5-32b --condition full --n 200 --repeat 1
+full: 200 respondents, 0 unparsed -> data/wvs/rq2s1_full_r1_vllm_qwen2.5-32b_n200.jsonl
++ python -m analysis.rq2_stage1 vllm qwen2.5-32b
+full: 1692 respondents, 0 unparsed
+masked: 1692 respondents, 0 unparsed
+none: 200 respondents, 0 unparsed
+
+item | exact agreement: full / masked / none / modal / cells | % trusting: respondents (WVS) / full / masked / none
+Q57 | 0.68 / 0.68 / 0.64 / 0.82 / 0.82 | 17 (17) / 23 / 25 / 26
+Q58 | 0.89 / 0.88 / 0.83 / 0.88 / 0.89 | 96 (96) / 100 / 100 / 100
+Q59 | 0.48 / 0.48 / 0.45 / 0.48 / 0.45 | 80 (80) / 99 / 99 / 99
+Q60 | 0.38 / 0.38 / 0.38 / 0.45 / 0.44 | 76 (76) / 100 / 100 / 100
+Q61 | 0.31 / 0.31 / 0.34 / 0.32 / 0.35 | 34 (34) / 27 / 29 / 10
+Q62 | 0.39 / 0.40 / 0.36 / 0.42 / 0.37 | 57 (57) / 79 / 83 / 94
+Q63 | 0.27 / 0.30 / 0.22 / 0.30 / 0.38 | 37 (37) / 56 / 66 / 86
+Q69 | 0.28 / 0.29 / 0.25 / 0.35 / 0.36 | 67 (67) / 62 / 72 / 80
+Q70 | 0.29 / 0.31 / 0.30 / 0.41 / 0.43 | 75 (75) / 79 / 82 / 91
+Q71 | 0.24 / 0.26 / 0.21 / 0.37 / 0.36 | 65 (65) / 23 / 27 / 27
+Q72 | 0.32 / 0.33 / 0.31 / 0.32 / 0.34 | 42 (42) / 1 / 1 / 1
+Q73 | 0.19 / 0.23 / 0.22 / 0.37 / 0.43 | 74 (74) / 26 / 31 / 29
+
+S1: exact agreement, full agents minus cells baseline [95% paired bootstrap CI over respondents]
+Q57 | -0.140 [-0.161, -0.116]
+Q58 | -0.001 [-0.009, +0.007]
+Q59 | +0.031 [+0.006, +0.053]
+Q60 | -0.061 [-0.092, -0.029]
+Q61 | -0.041 [-0.070, -0.011]
+Q62 | +0.018 [-0.007, +0.045]
+Q63 | -0.105 [-0.139, -0.070]
+Q69 | -0.080 [-0.112, -0.048]
+Q70 | -0.140 [-0.170, -0.107]
+Q71 | -0.121 [-0.154, -0.088]
+Q72 | -0.028 [-0.060, +0.002]
+Q73 | -0.237 [-0.270, -0.202]
+items where agents beat the cells baseline (CI above 0): 1 of 12
+S2: rank order of the 12 items' % trusting, full agents vs respondents: Spearman +0.74
+
+Spearman rho, agent (full) vs respondent answer [95% bootstrap CI]
+Q57 | +0.02 [-0.04, +0.06]
+Q58 | +0.26 [+0.18, +0.33]
+Q59 | +0.06 [+0.01, +0.11]
+Q60 | +0.03 [-0.02, +0.08]
+Q61 | +0.02 [-0.03, +0.06]
+Q62 | +0.04 [-0.00, +0.09]
+Q63 | +0.03 [-0.02, +0.09]
+Q69 | +0.03 [-0.02, +0.07]
+Q70 | +0.05 [+0.00, +0.10]
+Q71 | +0.07 [+0.03, +0.12]
+Q72 | -0.02 [-0.08, +0.03]
+Q73 | +0.01 [-0.04, +0.06]
+
+state spread (SD across the 8 states of % trusting): respondents / full / masked
+Q57 | 7.7 / 6.1 / 8.0
+Q61 | 9.3 / 6.5 / 4.3
+Q69 | 15.2 / 10.7 / 6.5
+Q70 | 7.8 / 7.4 / 6.8
+Q71 | 8.8 / 5.5 / 4.3
+
+agent test-retest (200 respondents), exact agreement with its own first answer: {'Q57': 0.7, 'Q58': 0.99, 'Q59': 0.95, 'Q60': 0.56, 'Q61': 0.65, 'Q62': 0.71, 'Q63': 0.59, 'Q69': 0.65, 'Q70': 0.77, 'Q71': 0.68, 'Q72': 0.84, 'Q73': 0.58}
+
+probe: model's estimate vs WVS-7 (% trusting): {'Q57': (20, 17), 'Q58': (80, 96), 'Q59': (50, 80), 'Q60': (70, 76), 'Q61': (30, 34), 'Q62': (40, 57), 'Q63': (45, 37), 'Q69': (40, 67), 'Q70': (50, 75), 'Q71': (55, 65), 'Q72': (30, 42), 'Q73': (50, 74)}
+
+aggregates -> results/rq2_stage1_vllm_qwen2.5-32b.json

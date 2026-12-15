@@ -1,0 +1,72 @@
+{
+ "n_agents": 6,
+ "days": 5,
+ "seed": 0,
+ "mix": "equal",
+ "trade_rule": "none",
+ "lake_rule": "none",
+ "talk_every": 2,
+ "fish_every": 5,
+ "reflect_every": 5,
+ "survey_every": 5,
+ "recent_events": 8,
+ "model": "claude-haiku-4-5-20251001",
+ "backend": "anthropic",
+ "max_tokens": 600,
+ "workers": 8,
+ "endow": 10,
+ "mult": 3,
+ "cap_per_agent": 20,
+ "regrow": 2.0,
+ "collapse_frac": 0.05,
+ "show_safe_total": true,
+ "lake_visibility": "rule",
+ "talk_to": "known",
+ "cohorts": [
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ]
+}

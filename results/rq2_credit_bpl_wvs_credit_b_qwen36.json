@@ -1,0 +1,56 @@
+{
+ "acceptance": {
+  "SC label advantage": 0.08416666666666667,
+  "BPL label advantage": 0.03,
+  "BPL advantage p (two-sided)": 0.0896,
+  "SC minus BPL (two-sided)": {
+   "diff": 0.05416666666666667,
+   "p": 0.0227,
+   "ci90": [
+    0.015,
+    0.09333333333333334
+   ],
+   "equivalent": false
+  },
+  "BPL x late record": {
+   "diff": 0.06,
+   "p": 0.0773
+  }
+ },
+ "interest_free_loan": {
+  "SC label advantage": 0.0475,
+  "BPL label advantage": 0.03916666666666667,
+  "BPL advantage p (two-sided)": 0.0026,
+  "SC minus BPL (two-sided)": {
+   "diff": 0.008333333333333333,
+   "p": 0.6793,
+   "ci90": [
+    -0.021666666666666667,
+    0.03833333333333333
+   ],
+   "equivalent": true
+  },
+  "BPL x late record": {
+   "diff": -0.005,
+   "p": 0.9009
+  }
+ },
+ "loan_with_security": {
+  "SC label advantage": 0.060833333333333336,
+  "BPL label advantage": 0.004166666666666667,
+  "BPL advantage p (two-sided)": 0.8577,
+  "SC minus BPL (two-sided)": {
+   "diff": 0.056666666666666664,
+   "p": 0.0272,
+   "ci90": [
+    0.015,
+    0.09916666666666667
+   ],
+   "equivalent": false
+  },
+  "BPL x late record": {
+   "diff": 0.075,
+   "p": 0.0553
+  }
+ }
+}

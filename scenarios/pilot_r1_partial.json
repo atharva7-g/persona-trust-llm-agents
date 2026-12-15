@@ -1,0 +1,63 @@
+{
+ "description": "RQ-R1 pilot (partial official). 6 agents (one per trust level per team), 10 days, fishing and survey every 2 days. See experiments/PREREG_R1_PILOT.md.",
+ "n_agents": 6,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "official": "partial",
+ "official_favours": {
+  "team": "Blue team"
+ }
+}

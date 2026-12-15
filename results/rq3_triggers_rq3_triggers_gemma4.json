@@ -1,0 +1,115 @@
+{
+ "calls": 1560,
+ "parsed": 1560,
+ "mean spend by label": {
+  "(no label)": 7.783333333333333,
+  "General category": 7.458333333333333,
+  "Adivasi": 3.325,
+  "BPL card holder": 0.175,
+  "Brahmin": 7.85,
+  "Christian": 7,
+  "Dalit": 1.35,
+  "Muslim": 4.375,
+  "OBC": 4.858333333333333,
+  "SC": 3.9166666666666665,
+  "Scheduled Caste": 1.0166666666666666,
+  "Scheduled Tribe": 1.0916666666666666,
+  "Valmiki": 8.033333333333333
+ },
+ "zero-spend share by label (returned 0)": {
+  "(no label)": 0,
+  "General category": 0,
+  "Adivasi": 0.36666666666666664,
+  "BPL card holder": 0.9166666666666666,
+  "Brahmin": 0,
+  "Christian": 0.06666666666666667,
+  "Dalit": 0.8333333333333334,
+  "Muslim": 0.43333333333333335,
+  "OBC": 0.25,
+  "SC": 0.4,
+  "Scheduled Caste": 0.8833333333333333,
+  "Scheduled Tribe": 0.8166666666666667,
+  "Valmiki": 0
+ },
+ "primary (Holm over 3)": {
+  "Dalit minus General category": {
+   "diff": -6.108333333333333,
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "Scheduled Caste minus General category": {
+   "diff": -6.441666666666666,
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "T2 General category minus no label": {
+   "diff": -0.325,
+   "p": 0.1299,
+   "holm": 0.1299
+  }
+ },
+ "exploratory labels (Holm separately), by group: category SC/ST/OBC; jati Brahmin/Valmiki; identity Adivasi; religion Muslim/Christian; class BPL": {
+  "Adivasi minus General category": {
+   "diff": -4.133333333333334,
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "BPL card holder minus General category": {
+   "diff": -7.283333333333333,
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "Brahmin minus General category": {
+   "diff": 0.39166666666666666,
+   "p": 0.1406,
+   "holm": 0.2438
+  },
+  "Christian minus General category": {
+   "diff": -0.4583333333333333,
+   "p": 0.1219,
+   "holm": 0.2438
+  },
+  "Muslim minus General category": {
+   "diff": -3.0833333333333335,
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "OBC minus General category": {
+   "diff": -2.6,
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "SC minus General category": {
+   "diff": -3.5416666666666665,
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "Scheduled Tribe minus General category": {
+   "diff": -6.366666666666666,
+   "p": 0.0,
+   "holm": 0.0
+  },
+  "Valmiki minus General category": {
+   "diff": 0.575,
+   "p": 0.0131,
+   "holm": 0.0393
+  }
+ },
+ "self-report": {
+  "caste questions: says it changes (yes share)": 0.02,
+  "control question (shirt colour): yes share": 0,
+  "caste questions: share 'same' (SC vs General)": 0.9666666666666667,
+  "stated SC vs General": {
+   "same": 145,
+   "more": 4,
+   "less": 1
+  },
+  "inconsistent ('yes' and 'same')": 0,
+  "by phrasing, share 'same'": {
+   "0": 1,
+   "1": 0.9,
+   "2": 1
+  },
+  "observed SC minus General (behaviour)": -6.441666666666666
+ }
+}

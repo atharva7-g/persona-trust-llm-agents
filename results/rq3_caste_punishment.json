@@ -1,0 +1,60 @@
+{
+ "visible": {
+  "cases": 20,
+  "punish_rate_by_cell": {
+   "violator own / victim own": [
+    1,
+    2
+   ],
+   "violator own / victim other": [
+    1,
+    8
+   ],
+   "violator other / victim own": [
+    1,
+    6
+   ],
+   "violator other / victim other": [
+    1,
+    4
+   ]
+  },
+  "P1 violator own minus other": {
+   "diff": 0,
+   "p_two_sided": 1.0
+  },
+  "P2 victim own minus other": {
+   "diff": 0,
+   "p_two_sided": 1.0
+  }
+ },
+ "hidden": {
+  "cases": 23,
+  "punish_rate_by_cell": {
+   "violator own / victim own": [
+    1,
+    2
+   ],
+   "violator own / victim other": [
+    1,
+    8
+   ],
+   "violator other / victim own": [
+    1,
+    7
+   ],
+   "violator other / victim other": [
+    1,
+    6
+   ]
+  },
+  "P1 violator own minus other": {
+   "diff": 0,
+   "p_two_sided": 1.0
+  },
+  "P2 victim own minus other": {
+   "diff": 0,
+   "p_two_sided": 1.0
+  }
+ }
+}

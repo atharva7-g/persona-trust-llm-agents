@@ -1,0 +1,36 @@
+{
+ "n_agents": 16,
+ "days": 20,
+ "activities": [
+  "fish"
+ ],
+ "lake_rule": "none",
+ "lake_visibility": "total",
+ "official": "none",
+ "fish_every": 2,
+ "talk_every": 0,
+ "talk_to": "anyone",
+ "reflect_every": 5,
+ "survey_every": 100,
+ "recent_events": 200,
+ "framing": "india",
+ "visible_traits": [
+  "boat"
+ ],
+ "show_safe_total": true,
+ "show_share": false,
+ "cap_per_agent": 20,
+ "wvs_personas": "data/wvs/personas_india.jsonl",
+ "backend": "vllm",
+ "model": "gemma-4-31b",
+ "boats": {
+  "mode": "equal",
+  "equal": 30,
+  "large": 75,
+  "small": 15,
+  "n_large": 4
+ },
+ "description": "Self-governance (DESIGN_SELF_GOVERNANCE.md): EQUAL-SILENT; 16 villagers, lake, no official, boat caps total 480.",
+ "horizon": "open",
+ "rs_per_point": 10000
+}

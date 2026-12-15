@@ -1,0 +1,100 @@
+{
+ "description": "RQ1 framing robustness (PREREG_RQ1_FRAMING.md): E1 lake-only village, official partial, framing Indian (names by religion and sex, rupees, sarpanch, two hamlets (Purab tola / Paschim tola), quintals); rural Hindu WVS respondents in both; costly end-of-run vote. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 1,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1,
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu"
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  }
+ ],
+ "visible_traits": [
+  "tola"
+ ],
+ "official": "partial",
+ "official_favours": {
+  "tola": "Purab tola"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "activities": [
+  "fish"
+ ],
+ "talk_to": "anyone",
+ "framing": "india",
+ "end_choice": true
+}

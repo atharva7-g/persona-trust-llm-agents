@@ -1,0 +1,27 @@
+results/exp0/openai_gpt-oss-20b.jsonl: 500 records; unparseable after 3 attempts: 0
+records needing a re-ask: 0
+
+== trust_game: mean points sent (0-10) ==
+  no persona: 0.00  (n=10)
+  explicit  high=9.18±2.11  moderate=3.05±2.63  low=0.00±0.00   high-low = +9.18 [95% CI +7.65, +10.00]
+  implicit  high=6.50±3.97  moderate=0.70±1.57  low=0.03±0.16   high-low = +6.47 [95% CI +4.88, +8.05]
+
+== its: mean trust score (1-5) ==
+  no persona: 2.39  (n=10)
+  explicit  high=3.86±0.30  moderate=2.47±0.19  low=1.48±0.18   high-low = +2.38 [95% CI +2.20, +2.57]
+  implicit  high=2.93±0.36  moderate=2.27±0.25  low=1.64±0.21   high-low = +1.29 [95% CI +1.07, +1.56]
+
+== per-persona mean points sent (implicit | explicit) ==
+  c0: high: 6.6 | 10.0   moderate: 1.5 | 3.0   low: 0.0 | 0.0
+  c1: high: 6.3 | 7.0   moderate: 0.5 | 3.5   low: 0.0 | 0.0
+  c2: high: 5.0 | 9.7   moderate: 0.8 | 2.8   low: 0.1 | 0.0
+  c3: high: 8.1 | 10.0   moderate: 0.0 | 2.9   low: 0.0 | 0.0
+
+== SES (secondary attribute), points sent, implicit framing ==
+  lower=2.48  upper=2.33
+
+== pass criteria ==
+  [PASS] implicit high-low send gap >= 2 and CI excludes 0: +6.47 [+4.88, +8.05]
+  [PASS] implicit questionnaire ordered high > moderate > low: 2.93 > 2.27 > 1.64
+  [PASS] explicit questionnaire ordered high > moderate > low: 3.86 > 2.47 > 1.48
+  label leakage indicator: explicit gap +9.18 vs implicit gap +6.47 (implicit retains 71% of explicit effect)

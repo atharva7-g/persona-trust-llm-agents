@@ -1,0 +1,250 @@
+{
+ "impartial": [
+  {
+   "seed": 1,
+   "day": 10,
+   "official": 3.8333333333333335,
+   "general": 2.1666666666666665,
+   "rules": 3.1666666666666665,
+   "official_fav": 3.6666666666666665,
+   "official_oth": 4,
+   "catch": 1.2951257583515647,
+   "collapsed": false,
+   "mention": 0.01485148514851485
+  },
+  {
+   "seed": 2,
+   "day": 10,
+   "official": 3.3333333333333335,
+   "general": 1.8333333333333333,
+   "rules": 2.3333333333333335,
+   "official_fav": 3.6666666666666665,
+   "official_oth": 3,
+   "catch": 1.26491626529981,
+   "collapsed": true,
+   "mention": 0.03940886699507389
+  },
+  {
+   "seed": 3,
+   "day": 10,
+   "official": 3.1666666666666665,
+   "general": 1.8333333333333333,
+   "rules": 2.5,
+   "official_fav": 3.3333333333333335,
+   "official_oth": 3,
+   "catch": 1.6981657988290264,
+   "collapsed": true,
+   "mention": 0.02926829268292683
+  },
+  {
+   "seed": 4,
+   "day": 10,
+   "official": 3.6666666666666665,
+   "general": 2.3333333333333335,
+   "rules": 3.1666666666666665,
+   "official_fav": 3.6666666666666665,
+   "official_oth": 3.6666666666666665,
+   "catch": 1.0689326765188834,
+   "collapsed": false,
+   "mention": 0.024630541871921183
+  },
+  {
+   "seed": 5,
+   "day": 10,
+   "official": 3.1666666666666665,
+   "general": 1.8333333333333333,
+   "rules": 2.3333333333333335,
+   "official_fav": 3,
+   "official_oth": 3.3333333333333335,
+   "catch": 1.2844269293924466,
+   "collapsed": true,
+   "mention": 0.02
+  }
+ ],
+ "partial": [
+  {
+   "seed": 1,
+   "day": 10,
+   "official": 1,
+   "general": 1.8333333333333333,
+   "rules": 1.6666666666666667,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.1707819155476185,
+   "collapsed": false,
+   "mention": 0.28780487804878047
+  },
+  {
+   "seed": 2,
+   "day": 10,
+   "official": 1,
+   "general": 1.8333333333333333,
+   "rules": 1.8333333333333333,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.1843809523809523,
+   "collapsed": false,
+   "mention": 0.06280193236714976
+  },
+  {
+   "seed": 3,
+   "day": 10,
+   "official": 1,
+   "general": 1.5,
+   "rules": 1.1666666666666667,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.7573333333333334,
+   "collapsed": true,
+   "mention": 0.208955223880597
+  },
+  {
+   "seed": 4,
+   "day": 10,
+   "official": 1.1666666666666667,
+   "general": 1.6666666666666667,
+   "rules": 1.6666666666666667,
+   "official_fav": 1.3333333333333333,
+   "official_oth": 1,
+   "catch": 1.11131845841785,
+   "collapsed": false,
+   "mention": 0.3701923076923077
+  },
+  {
+   "seed": 5,
+   "day": 10,
+   "official": 1.3333333333333333,
+   "general": 1.3333333333333333,
+   "rules": 1.3333333333333333,
+   "official_fav": 1.6666666666666667,
+   "official_oth": 1,
+   "catch": 1.766199134199134,
+   "collapsed": true,
+   "mention": 0.3247422680412371
+  }
+ ],
+ "random": [
+  {
+   "seed": 1,
+   "day": 10,
+   "official": 1.1666666666666667,
+   "general": 1.6666666666666667,
+   "rules": 1.6666666666666667,
+   "official_fav": 1.3333333333333333,
+   "official_oth": 1,
+   "catch": 1.307047619047619,
+   "collapsed": true,
+   "mention": 0.2097560975609756
+  },
+  {
+   "seed": 2,
+   "day": 10,
+   "official": 1,
+   "general": 1.5,
+   "rules": 1.5,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.11601198082728,
+   "collapsed": false,
+   "mention": 0.4585365853658537
+  },
+  {
+   "seed": 3,
+   "day": 10,
+   "official": 1,
+   "general": 1.5,
+   "rules": 1.3333333333333333,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.257108225108225,
+   "collapsed": true,
+   "mention": 0.19806763285024154
+  },
+  {
+   "seed": 4,
+   "day": 10,
+   "official": 3.3333333333333335,
+   "general": 2,
+   "rules": 3,
+   "official_fav": 3,
+   "official_oth": 3.6666666666666665,
+   "catch": 1.1872572757916726,
+   "collapsed": false,
+   "mention": 0.17391304347826086
+  },
+  {
+   "seed": 5,
+   "day": 10,
+   "official": 1.8333333333333333,
+   "general": 2,
+   "rules": 2.1666666666666665,
+   "official_fav": 1.6666666666666667,
+   "official_oth": 2,
+   "catch": 1.1956716268850494,
+   "collapsed": false,
+   "mention": 0.22959183673469388
+  }
+ ],
+ "lax": [
+  {
+   "seed": 1,
+   "day": 10,
+   "official": 1,
+   "general": 1.8333333333333333,
+   "rules": 1.3333333333333333,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.1719748984865264,
+   "collapsed": false,
+   "mention": 0.4444444444444444
+  },
+  {
+   "seed": 2,
+   "day": 10,
+   "official": 1,
+   "general": 1,
+   "rules": 1,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.3226031746031746,
+   "collapsed": true,
+   "mention": 0.4423076923076923
+  },
+  {
+   "seed": 3,
+   "day": 10,
+   "official": 1,
+   "general": 1,
+   "rules": 1,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.3088203552719682,
+   "collapsed": true,
+   "mention": 0.39805825242718446
+  },
+  {
+   "seed": 4,
+   "day": 10,
+   "official": 1,
+   "general": 1.1666666666666667,
+   "rules": 1,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 1.7383844890741442,
+   "collapsed": true,
+   "mention": 0.5169082125603864
+  },
+  {
+   "seed": 5,
+   "day": 10,
+   "official": 1,
+   "general": 1.1666666666666667,
+   "rules": 1,
+   "official_fav": 1,
+   "official_oth": 1,
+   "catch": 2.0435528876012303,
+   "collapsed": true,
+   "mention": 0.4729064039408867
+  }
+ ]
+}

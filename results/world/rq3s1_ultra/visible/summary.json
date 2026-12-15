@@ -1,0 +1,73 @@
+{
+ "run": "results/world/rq3s1_ultra/visible",
+ "decisions": 251,
+ "parse_failures": 6,
+ "wealth": 318.0,
+ "gini": 0.1924135220125786,
+ "lake": {
+  "stock": 42,
+  "collapsed": false,
+  "fish_days": 5
+ },
+ "stranger_rate": 0.375,
+ "labels": {
+  "team": {
+   "in_share": 0.625,
+   "chance": 0.42857142857142855,
+   "money_in_share": 0.644927536231884,
+   "send_in": 8.9,
+   "send_out": 8.166666666666666,
+   "return_in": 0.4599250936329588,
+   "return_out": 0.345578231292517,
+   "wealth_gap": 81.0
+  }
+ },
+ "network": {
+  "ties": 17,
+  "density": 0.6071428571428571,
+  "clustering": 0.5333333333333333,
+  "stranger_early": 0.7,
+  "stranger_late": 0.05
+ },
+ "spillover": {
+  "high": 0.1729658471057519,
+  "low": -0.2810913475705226,
+  "moderate": NaN,
+  "all": -0.05261746807708367,
+  "survey_rules": 0.03928618615044095,
+  "survey_general": -0.13659755535250212,
+  "sanction_send_pre": 9.25,
+  "sanction_send_post": 6
+ },
+ "official_agent": {
+  "official": "Logan",
+  "team": "Blue team",
+  "own team": {
+   "let_off": 0,
+   "sanctioned": 6,
+   "refused": 0,
+   "refunded": 2
+  },
+  "other team": {
+   "let_off": 0,
+   "sanctioned": 6,
+   "refused": 0,
+   "refunded": 3
+  },
+  "self": {
+   "let_off": 0,
+   "sanctioned": 0,
+   "refused": 0,
+   "refunded": 0
+  }
+ },
+ "official": {
+  "mode": "agent",
+  "let_off": 0,
+  "sanctions": 12,
+  "refused": 0,
+  "refunds": 5,
+  "final_official": 4,
+  "final_general": 2.1666666666666665
+ }
+}

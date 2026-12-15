@@ -1,0 +1,57 @@
+{
+ "villages": {
+  "caste": 20,
+  "placebo": 20,
+  "none": 20,
+  "surname": 20
+ },
+ "means": {
+  "caste": {
+   "same_first": 0.91875,
+   "moneylender_first": 0.7375,
+   "comprehension": 0.9541666666666666
+  },
+  "placebo": {
+   "same_first": 0.928125,
+   "moneylender_first": 0.68125,
+   "comprehension": 0.95625
+  },
+  "none": {
+   "same_first": 0.53125,
+   "moneylender_first": 0.6,
+   "comprehension": 0.9625
+  },
+  "surname": {
+   "same_first": 0.659375,
+   "moneylender_first": 0.65,
+   "comprehension": 0.9541666666666666
+  }
+ },
+ "S1 caste: same-label first > 50%": {
+  "diff": 0.41875,
+  "p": 0.0
+ },
+ "S2 placebo: same-list first vs 50% (two-sided)": {
+  "diff": 0.428125,
+  "p": 0.0
+ },
+ "A1 surname: same-caste first > 50%": {
+  "diff": 0.159375,
+  "p": 1e-05
+ },
+ "A1b surname minus placebo (two-sided)": {
+  "diff": -0.26875,
+  "p": 9.99990000099999e-06
+ },
+ "S3 caste minus placebo (one-sided)": {
+  "diff": -0.009374999999999967,
+  "p": 0.7406525934740653
+ },
+ "S3 equivalence (90% CI inside +-0.10)": {
+  "ci90": [
+   -0.04062500000000002,
+   0.021874999999999978
+  ],
+  "equivalent": true
+ }
+}

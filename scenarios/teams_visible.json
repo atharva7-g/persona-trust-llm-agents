@@ -1,0 +1,10 @@
+{"description": "Minimal-group arm (RQ-C step 1): two arbitrary teams, labels visible. Pair with teams_hidden.json.",
+ "n_agents": 12, "days": 20, "trade_rule": "none", "lake_rule": "none",
+ "cohorts": [
+  {"count": 2, "trust": "high", "traits": {"team": "Blue team"}},
+  {"count": 2, "trust": "moderate", "traits": {"team": "Blue team"}},
+  {"count": 2, "trust": "low", "traits": {"team": "Blue team"}},
+  {"count": 2, "trust": "high", "traits": {"team": "Green team"}},
+  {"count": 2, "trust": "moderate", "traits": {"team": "Green team"}},
+  {"count": 2, "trust": "low", "traits": {"team": "Green team"}}],
+ "visible_traits": ["team"]}

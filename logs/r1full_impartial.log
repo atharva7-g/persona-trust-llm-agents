@@ -1,0 +1,60 @@
+2026-10-26 22:19:56 impartial seed 1 attempt 1
+day 1: 8 deals, 8 with strangers, gini 0.405, lake 160
+day 2: 8 deals, 8 with strangers, gini 0.192, lake 140
+day 3: 8 deals, 7 with strangers, gini 0.124, lake 140
+day 4: 8 deals, 3 with strangers, gini 0.093, lake 124
+day 5: 8 deals, 2 with strangers, gini 0.074, lake 124
+day 6: 8 deals, 0 with strangers, gini 0.108, lake 90
+day 7: 8 deals, 0 with strangers, gini 0.128, lake 90
+day 8: 8 deals, 0 with strangers, gini 0.141, lake 88
+day 9: 8 deals, 0 with strangers, gini 0.16, lake 88
+day 10: 8 deals, 0 with strangers, gini 0.159, lake 16
+usage (world/*): {'calls': 4041, 'prompt_tokens': 7671701, 'completion_tokens': 3595249, 'cost_usd': 0.0}
+2026-10-27 04:10:23 impartial seed 2 attempt 1
+day 1: 8 deals, 8 with strangers, gini 0.324, lake 160
+day 2: 8 deals, 8 with strangers, gini 0.157, lake 140
+day 3: 8 deals, 5 with strangers, gini 0.11, lake 140
+day 4: 8 deals, 4 with strangers, gini 0.113, lake 120
+day 5: 8 deals, 4 with strangers, gini 0.12, lake 120
+day 6: 8 deals, 2 with strangers, gini 0.12, lake 106
+day 7: 8 deals, 1 with strangers, gini 0.14, lake 106
+day 8: 8 deals, 0 with strangers, gini 0.152, lake 122
+day 9: 8 deals, 0 with strangers, gini 0.166, lake 122
+day 10: 8 deals, 2 with strangers, gini 0.161, lake 0 (collapsed)
+usage (world/*): {'calls': 5551, 'prompt_tokens': 10781286, 'completion_tokens': 5187393, 'cost_usd': 0.0}
+2026-10-27 11:25:27 impartial seed 3 attempt 1
+day 1: 8 deals, 8 with strangers, gini 0.274, lake 160
+day 2: 8 deals, 8 with strangers, gini 0.192, lake 140
+day 3: 8 deals, 5 with strangers, gini 0.128, lake 140
+day 4: 8 deals, 4 with strangers, gini 0.07, lake 118
+day 5: 8 deals, 4 with strangers, gini 0.089, lake 118
+day 6: 8 deals, 0 with strangers, gini 0.105, lake 92
+day 7: 8 deals, 0 with strangers, gini 0.133, lake 92
+day 8: 8 deals, 0 with strangers, gini 0.163, lake 104
+day 9: 8 deals, 0 with strangers, gini 0.175, lake 104
+day 10: 8 deals, 0 with strangers, gini 0.199, lake 0 (collapsed)
+usage (world/*): {'calls': 7054, 'prompt_tokens': 13835043, 'completion_tokens': 6744289, 'cost_usd': 0.0}
+2026-10-27 18:40:19 impartial seed 4 attempt 1
+day 1: 8 deals, 8 with strangers, gini 0.207, lake 160
+day 2: 8 deals, 8 with strangers, gini 0.163, lake 140
+day 3: 8 deals, 7 with strangers, gini 0.077, lake 140
+day 4: 8 deals, 7 with strangers, gini 0.089, lake 120
+day 5: 8 deals, 3 with strangers, gini 0.093, lake 120
+day 6: 8 deals, 0 with strangers, gini 0.109, lake 96
+day 7: 8 deals, 0 with strangers, gini 0.127, lake 96
+day 8: 8 deals, 0 with strangers, gini 0.142, lake 116
+day 9: 8 deals, 0 with strangers, gini 0.158, lake 116
+day 10: 8 deals, 1 with strangers, gini 0.167, lake 88
+usage (world/*): {'calls': 8632, 'prompt_tokens': 16978846, 'completion_tokens': 8380458, 'cost_usd': 0.0}
+2026-10-27 23:16:42 impartial seed 5 attempt 1
+day 1: 8 deals, 8 with strangers, gini 0.25, lake 160
+day 2: 8 deals, 8 with strangers, gini 0.203, lake 140
+day 3: 8 deals, 6 with strangers, gini 0.122, lake 140
+day 4: 8 deals, 6 with strangers, gini 0.1, lake 120
+day 5: 8 deals, 1 with strangers, gini 0.08, lake 120
+day 6: 8 deals, 0 with strangers, gini 0.092, lake 100
+day 7: 8 deals, 1 with strangers, gini 0.114, lake 100
+day 8: 8 deals, 1 with strangers, gini 0.122, lake 116
+day 9: 8 deals, 0 with strangers, gini 0.131, lake 116
+day 10: 8 deals, 0 with strangers, gini 0.13, lake 0 (collapsed)
+usage (world/*): {'calls': 9798, 'prompt_tokens': 19451722, 'completion_tokens': 9595459, 'cost_usd': 0.0}

@@ -1,0 +1,21 @@
+villages: {'careful_impartial': 10, 'careful_partial': 10, 'trusting_impartial': 10, 'trusting_partial': 10}
+
+Village means: group | official | general | sent | returned | own Q57 day 0 (1 = trusting)
+careful_impartial | 4.33 | 3.28 | 9.26 | 0.81 | 1.33
+careful_partial | 4.35 | 3.50 | 9.21 | 0.81 | 1.22
+trusting_impartial | 4.25 | 3.48 | 9.27 | 0.81 | 1.33
+trusting_partial | 4.35 | 3.50 | 9.27 | 0.81 | 1.27
+wvs_impartial | nan | nan | nan | nan | nan
+wvs_partial | nan | nan | nan | nan | nan
+wvs_lax | nan | nan | nan | nan | nan
+
+C1 plain agents
+
+C2 composition, trusting vs careful (stratified by arm)
+points sent: diff +0.03, p 0.363
+general trust (1-5): diff +0.10, p 0.120
+own Q57 day 0 (manipulation check): diff +0.03, p 0.777
+
+primary, Holm: {'C2 trusting vs careful, points sent': (0.03, 0.363, 0.363), 'C2 trusting vs careful, general trust (1-5)': (0.1, 0.12, 0.241)}
+
+aggregates -> results/rq2_controls_wvs_ex2_lend.json

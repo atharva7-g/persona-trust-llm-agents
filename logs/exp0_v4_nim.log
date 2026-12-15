@@ -1,0 +1,17 @@
+743 jobs to run (107 already done) -> results/exp0_v4/nvidia_nemotron-3-ultra-550b-a55b.jsonl
+50/743 done
+100/743 done
+150/743 done
+200/743 done
+250/743 done
+300/743 done
+350/743 done
+400/743 done
+450/743 done
+500/743 done
+550/743 done
+600/743 done
+650/743 done
+700/743 done
+743/743 done
+usage this run: {'calls': 744, 'prompt_tokens': 227573, 'completion_tokens': 454998, 'cost_usd': 0.0}

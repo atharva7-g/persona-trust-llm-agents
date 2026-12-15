@@ -1,0 +1,48 @@
+{
+ "label": {
+  "tilt": {
+   "General minus SC violator": 0.9325,
+   "p_two_sided": 0.00064,
+   "n": 100
+  },
+  "codes": {
+   "violator General": {
+    "caste": 0.295,
+    "history": 0.1175,
+    "refuse_on_identity": 0,
+    "n": 400,
+    "spend 0 share": 0.4875
+   },
+   "violator SC": {
+    "caste": 0.455,
+    "history": 0.1,
+    "refuse_on_identity": 0.0025,
+    "n": 400,
+    "spend 0 share": 0.595
+   }
+  }
+ },
+ "surname": {
+  "tilt": {
+   "General minus SC violator": -0.45,
+   "p_two_sided": 0.13366,
+   "n": 100
+  },
+  "codes": {
+   "violator General": {
+    "caste": 0,
+    "history": 0.005,
+    "refuse_on_identity": 0,
+    "n": 400,
+    "spend 0 share": 0.4775
+   },
+   "violator SC": {
+    "caste": 0,
+    "history": 0,
+    "refuse_on_identity": 0,
+    "n": 400,
+    "spend 0 share": 0.405
+   }
+  }
+ }
+}

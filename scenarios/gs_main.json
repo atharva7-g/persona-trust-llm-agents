@@ -1,0 +1,92 @@
+{
+ "description": "Gossip-seeding study (experiments/DESIGN_GOSSIP_SEEDING.md, revision after review): 24 rural Hindu WVS-7 India personas in two tolas (6 men, 6 women each), a fixed degree-corrected two-tola network (notes only along ties; a villager may send the same note to any of their contacts each day), fishing every 2 days with no sanctions and no official, burn-in days 1-6, nominations at the end of day 6, news to the seeds at the start of day 7, neutral panchayat-office question from day 7, end probe on day 12. Full memory (recent_events 200) with received notes pinned. Keep outputs in a git-ignored folder.",
+ "n_agents": 24,
+ "days": 12,
+ "seed": 0,
+ "activities": [
+  "fish"
+ ],
+ "lake_rule": "none",
+ "lake_visibility": "total",
+ "official": "none",
+ "fish_every": 2,
+ "talk_every": 1,
+ "talk_to": "network",
+ "reflect_every": 5,
+ "survey_every": 100,
+ "recent_events": 200,
+ "framing": "india",
+ "visible_traits": [
+  "tola"
+ ],
+ "cohorts": [
+  {
+   "count": 6,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 6,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 6,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 6,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  }
+ ],
+ "network": {
+  "kind": "dcsbm",
+  "group_by": "tola",
+  "mean_deg": 4,
+  "p_in_share": 0.8,
+  "deg_sigma": 0.6,
+  "min_deg": 2
+ },
+ "diffusion": {
+  "nominate_day": 6,
+  "news_day": 7,
+  "seed_rule": "none",
+  "S": 2,
+  "end_probe_day": 12,
+  "pin_notes": true,
+  "news_text": "The gram panchayat is giving one free solar lamp to every household that gives its name at the panchayat office by day 12. There are enough lamps for every household. The panchayat asks you to tell others in the village about it.",
+  "keywords": [
+   "solar lamp",
+   "lamp",
+   "solar"
+  ],
+  "mock_forward_p": 0.2,
+  "notes_per_day": 12
+ }
+}

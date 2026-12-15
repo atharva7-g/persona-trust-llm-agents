@@ -1,0 +1,22 @@
+1000 jobs to run (0 already done) -> results/exp0/qwen2.5_7b.jsonl
+50/1000 done
+100/1000 done
+150/1000 done
+200/1000 done
+250/1000 done
+300/1000 done
+350/1000 done
+400/1000 done
+450/1000 done
+500/1000 done
+550/1000 done
+600/1000 done
+650/1000 done
+700/1000 done
+750/1000 done
+800/1000 done
+850/1000 done
+900/1000 done
+950/1000 done
+1000/1000 done
+usage this run: {'calls': 1000, 'prompt_tokens': 289800, 'completion_tokens': 58112, 'cost_usd': 0.0}

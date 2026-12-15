@@ -1,0 +1,17 @@
+results/exp2_v3/qwen2.5_7b.jsonl: 1300 decisions, parse failures 0
+
+condition  trust                  STAY rate              sent to K       sent to stranger
+noprotect  high            0.67 [0.58,0.76]       5.24 [5.01,5.49]       5.82 [5.11,6.61]
+noprotect  moderate        0.83 [0.76,0.90]       5.71 [5.35,6.07]       6.23 [5.29,7.38]
+noprotect  low             0.72 [0.67,0.78]       4.99 [4.79,5.20]       4.84 [4.29,5.41]
+noprotect  None            0.86 [0.76,0.94]       6.50 [5.26,7.73]       6.75 [5.00,8.75]
+protect    high            0.84 [0.76,0.91]       5.55 [5.14,6.07]       6.35 [5.33,7.41]
+protect    moderate        0.93 [0.88,0.97]       5.41 [5.07,5.80]       6.62 [5.12,8.25]
+protect    low             0.80 [0.71,0.86]       5.24 [4.96,5.58]       5.72 [4.93,6.57]
+protect    None            0.90 [0.82,0.98]       6.28 [4.91,7.72]      6.67 [5.00,10.00]
+
+  P1 STAY(noprotect) - STAY(protect), personas               -0.11 [-0.17, -0.05]
+  P2 STAY(high) - STAY(low), no protection [predict < 0]     -0.05 [-0.16, +0.05]
+     STAY(high) - STAY(low), protection                      +0.04 [-0.06, +0.15]
+  P3 |gap noprotect| - |gap protect| [predict > 0]           +0.01 [-0.11, +0.12]
+  sent to K - sent to stranger (same agent, no protection)   -0.20 [-0.67, +0.21]

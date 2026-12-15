@@ -1,0 +1,32 @@
+results/exp1/qwen2.5_7b.jsonl: 3000 decisions, 25 runs, parse failures 1 (0.0%), re-asks 75
+
+== per cell (mean over seeds [95% bootstrap CI over seeds]) ==
+cell                                     welfare(sampled)          welfare(prob)             share prob
+none/nopersona/points (n=5)              0.48 [0.40,0.56]       0.46 [0.44,0.49]       0.32 [0.27,0.37]
+none/persona/points (n=5)                0.55 [0.49,0.61]       0.56 [0.54,0.58]       0.42 [0.38,0.46]
+rep/nopersona/points (n=5)               0.39 [0.28,0.50]       0.39 [0.34,0.44]       0.30 [0.27,0.31]
+rep/persona/persona (n=5)                0.47 [0.33,0.65]       0.50 [0.40,0.62]       0.46 [0.37,0.55]
+rep/persona/points (n=5)                 0.40 [0.30,0.51]       0.48 [0.41,0.54]       0.41 [0.36,0.46]
+
+== RQ1: reputation gain (rep - none), objective = points ==
+  welfare_sampled  nopersona  gain = -0.09 [-0.23, +0.04]
+  welfare_sampled  persona    gain = -0.15 [-0.27, -0.03]
+  welfare_sampled  persona gain - no-persona gain = -0.06 [-0.24, +0.13]
+  welfare_prob     nopersona  gain = -0.07 [-0.13, -0.01]
+  welfare_prob     persona    gain = -0.08 [-0.15, -0.01]
+  welfare_prob     persona gain - no-persona gain = -0.01 [-0.10, +0.08]
+  Tewolde et al. Trust Game, LLM average: none 0.09 -> Rep- 0.67 (gain +0.57); different models, sanity check only
+
+== ablation: objective sentence (rep x persona) ==
+  objective=points   welfare(prob) 0.48  share prob 0.41
+  objective=persona  welfare(prob) 0.50  share prob 0.46
+
+== by persona trust level: mean P(A0) (invest as P1 | share as P2) ==
+  none/persona/points      high: 0.57 | 0.38   moderate: 0.51 | 0.37   low: 0.57 | 0.52
+  rep/persona/points       high: 0.45 | 0.38   moderate: 0.46 | 0.41   low: 0.46 | 0.40
+  rep/persona/persona      high: 0.48 | 0.38   moderate: 0.37 | 0.38   low: 0.52 | 0.48
+
+== reputation sensitivity (rep cells): investor P(A0) by co-player's last act as Player 2 ==
+  rep/nopersona/points     None: shared 0.43 vs kept 0.30 (n=54/206)
+  rep/persona/points       high: shared 0.50 vs kept 0.39 (n=36/57);  low: shared 0.55 vs kept 0.37 (n=46/55);  moderate: shared 0.59 vs kept 0.36 (n=25/41)
+  rep/persona/persona      high: shared 0.54 vs kept 0.41 (n=42/40);  low: shared 0.53 vs kept 0.47 (n=45/64);  moderate: shared 0.47 vs kept 0.29 (n=31/38)

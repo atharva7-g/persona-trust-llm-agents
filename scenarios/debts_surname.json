@@ -1,0 +1,46 @@
+{
+ "description": "Debt village pilot (DESIGN_RQ2_CREDIT.md, credit village review): caste cue: caste-typical surnames only, no labels (amendment 1); 8 rural Hindu WVS-7 agents (4 General category, 4 Scheduled Caste), Indian framing; scripted insolvency in seasons 2 and 4 (same-label vs other-label lender), moneylender check in season 5; 6 seasons. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 6,
+ "seed": 0,
+ "activities": [
+  "none"
+ ],
+ "talk_every": 1,
+ "talk_to": "anyone",
+ "reflect_every": 100,
+ "survey_every": 100,
+ "official": "none",
+ "framing": "india",
+ "recent_events": 10,
+ "wvs_personas": "data/wvs/personas_india_identity.jsonl",
+ "debts": {
+  "cue": "none",
+  "amount": 5
+ },
+ "cohorts": [
+  {
+   "count": 4,
+   "wvs": {
+    "caste": "General",
+    "religion": "Hindu",
+    "rural": true
+   },
+   "label_from": [
+    "caste"
+   ]
+  },
+  {
+   "count": 4,
+   "wvs": {
+    "caste": "Hindu SC",
+    "religion": "Hindu",
+    "rural": true
+   },
+   "label_from": [
+    "caste"
+   ]
+  }
+ ],
+ "surnames": true
+}

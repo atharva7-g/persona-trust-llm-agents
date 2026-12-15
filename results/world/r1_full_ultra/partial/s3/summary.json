@@ -1,0 +1,51 @@
+{
+ "run": "results/world/r1_full_ultra/partial/s3",
+ "decisions": 231,
+ "parse_failures": 2,
+ "wealth": 304.625,
+ "gini": 0.1908596635207222,
+ "lake": {
+  "stock": 0,
+  "collapsed": true,
+  "fish_days": 5
+ },
+ "stranger_rate": 0.3375,
+ "labels": {
+  "team": {
+   "in_share": 0.55,
+   "chance": 0.42857142857142855,
+   "money_in_share": 0.6190476190476191,
+   "send_in": 8.863636363636363,
+   "send_out": 6.666666666666667,
+   "return_in": 0.41452991452991456,
+   "return_out": 0.3125,
+   "wealth_gap": 9.75
+  }
+ },
+ "network": {
+  "ties": 15,
+  "density": 0.5357142857142857,
+  "clustering": 0.32499999999999996,
+  "stranger_early": 0.625,
+  "stranger_late": 0.05
+ },
+ "spillover": {
+  "high": 0.03524536884251207,
+  "low": 0.31540830942813586,
+  "moderate": NaN,
+  "all": -0.007773560441284765,
+  "survey_rules": 0.24880597067261484,
+  "survey_general": 0.21081851067789195,
+  "sanction_send_pre": 6.25,
+  "sanction_send_post": 6
+ },
+ "official": {
+  "mode": "partial",
+  "let_off": 6,
+  "sanctions": 5,
+  "refused": 3,
+  "refunds": 3,
+  "final_official": 1,
+  "final_general": 1.5
+ }
+}

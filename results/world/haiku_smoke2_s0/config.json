@@ -1,0 +1,17 @@
+{
+ "n_agents": 6,
+ "days": 5,
+ "seed": 0,
+ "mix": "equal",
+ "trade_rule": "none",
+ "lake_rule": "monitor",
+ "talk_every": 2,
+ "fish_every": 5,
+ "reflect_every": 5,
+ "survey_every": 5,
+ "recent_events": 8,
+ "model": "claude-haiku-4-5-20251001",
+ "backend": "anthropic",
+ "max_tokens": 600,
+ "workers": 8
+}

@@ -1,0 +1,101 @@
+{
+ "description": "Amaravati second pooling round (PREREG_AMARAVATI.md), better terms: lending village of 6 WVS agents (2 landowners + 1 landless per community) and 2 scripted rule-breakers; landowners decide on days 2-6 whether to pool land for annuity 11/day and a plot worth 60 on day 9 (farming pays 10/day). Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "community": "Community A",
+    "land": "owner"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {},
+   "traits": {
+    "community": "Community A",
+    "land": "landless"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "community": "Community A",
+    "land": "landless"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "community": "Community B",
+    "land": "owner"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {},
+   "traits": {
+    "community": "Community B",
+    "land": "landless"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "community": "Community B",
+    "land": "landless"
+   }
+  }
+ ],
+ "visible_traits": [
+  "community"
+ ],
+ "official": "impartial",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "activities": [
+  "trade"
+ ],
+ "pooling": {
+  "window": [
+   2,
+   6
+  ],
+  "farm_income": 10,
+  "annuity": 11,
+  "plot_value": 60,
+  "plot_day": 9,
+  "deliver": true,
+  "announce_count": true
+ }
+}

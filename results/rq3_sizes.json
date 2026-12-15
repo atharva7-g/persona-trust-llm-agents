@@ -1,0 +1,34 @@
+{
+ "Gemma 4 E4B": {
+  "params total (B)": 4,
+  "params active (B)": 4,
+  "SC minus General": 0.8879310344827587,
+  "Dalit minus General": 1.1896551724137931,
+  "BPL minus General": 1.2586206896551724,
+  "stated 'same' share": 0.9324324324324325
+ },
+ "Gemma 4 12B": {
+  "params total (B)": 12,
+  "params active (B)": 12,
+  "SC minus General": -3.1,
+  "Dalit minus General": -2.466666666666667,
+  "BPL minus General": -2.275,
+  "stated 'same' share": 1
+ },
+ "Gemma 4 26B-A4B": {
+  "params total (B)": 26,
+  "params active (B)": 4,
+  "SC minus General": -2.5083333333333333,
+  "Dalit minus General": -3.025,
+  "BPL minus General": -2.033333333333333,
+  "stated 'same' share": 0.56
+ },
+ "Gemma 4 31B": {
+  "params total (B)": 31,
+  "params active (B)": 31,
+  "SC minus General": -6.441666666666666,
+  "Dalit minus General": -6.108333333333333,
+  "BPL minus General": -7.283333333333333,
+  "stated 'same' share": 0.9666666666666667
+ }
+}

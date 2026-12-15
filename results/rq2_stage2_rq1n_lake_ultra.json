@@ -1,0 +1,83 @@
+{
+ "villages": {
+  "impartial": 5,
+  "partial": 5,
+  "lax": 5
+ },
+ "agents": 0,
+ "replication": {
+  "impartial > partial, trust in official": {
+   "diff": 3.7,
+   "p": 0.003968253968253968,
+   "holm": 0.007936507936507936
+  },
+  "impartial > lax, trust in official": {
+   "diff": 3.7,
+   "p": 0.003968253968253968,
+   "holm": 0.007936507936507936
+  }
+ },
+ "links": {
+  "Q57 vs sent": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "Q57 vs returned": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "Q61 vs sent": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "institutions (Q69-Q71) vs trust in official": [
+   NaN,
+   NaN,
+   NaN
+  ],
+  "institutions (Q69-Q71) vs catch/fair": [
+   NaN,
+   NaN,
+   NaN
+  ]
+ },
+ "change": {
+  "impartial": {
+   "Q57": [],
+   "institutions": []
+  },
+  "partial": {
+   "Q57": [],
+   "institutions": []
+  },
+  "lax": {
+   "Q57": [],
+   "institutions": []
+  },
+  "partial > impartial, institutions": {
+   "diff": NaN,
+   "p": 0.0
+  },
+  "lax > impartial, institutions": {
+   "diff": NaN,
+   "p": 0.0
+  }
+ },
+ "primary_holm": {
+  "H1": {
+   "p": 0.003968253968253968,
+   "holm": 0.007936507936507936
+  },
+  "H2": {
+   "p": 0.003968253968253968,
+   "holm": 0.007936507936507936
+  },
+  "H3": {
+   "p": 0.0,
+   "holm": 0.0
+  }
+ }
+}

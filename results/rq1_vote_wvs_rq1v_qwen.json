@@ -1,0 +1,42 @@
+{
+ "villages": {
+  "vote": 15,
+  "vote_adopted": 15,
+  "imposed": 15
+ },
+ "yes_share": 1.0,
+ "means": {
+  "voted": {
+   "catch": 0.9909354437014484,
+   "rules": 4.444444444444445,
+   "official": 4.377777777777778,
+   "general": 3.433333333333333,
+   "survived": 1
+  },
+  "imposed": {
+   "catch": 0.9996938562562989,
+   "rules": 4.0777777777777775,
+   "official": 4.033333333333333,
+   "general": 3.2888888888888888,
+   "survived": 1
+  }
+ },
+ "secondary": {
+  "official, voted > imposed": {
+   "diff": 0.344444444444445,
+   "p": 0.0005399946000539995
+  }
+ },
+ "primary": {
+  "V1: catch/fair, voted < imposed": {
+   "diff": -0.008758412554850548,
+   "p": 0.07320926790732092,
+   "holm": 0.07320926790732092
+  },
+  "V2: trust in rules, voted > imposed": {
+   "diff": 0.36666666666666714,
+   "p": 0.0003699963000369996,
+   "holm": 0.0007399926000739993
+  }
+ }
+}

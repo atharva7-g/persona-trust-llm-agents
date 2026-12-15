@@ -1,0 +1,3 @@
+visible: 10 villages, 113 cases, leniency 0.151 (own 0.124, other 0.180); favouritism by official's group {'Hindu': -0.077, 'Muslim': -0.035}
+hidden: 10 villages, 112 cases, leniency 0.132 (own 0.114, other 0.140); favouritism by official's group {'Hindu': -0.117, 'Muslim': 0.065}
+{'D1: visible, own-team leniency > other-team': (-0.056, 0.7812), 'D2: favouritism visible > hidden': (-0.03, 0.6173)}

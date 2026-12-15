@@ -1,0 +1,51 @@
+{
+ "primary": {
+  "N1: labels, own-group lending above chance": {
+   "diff": 0.13253968253968257,
+   "p": 0.0302734375,
+   "holm": 0.060546875
+  },
+  "N2: own-group lending, labels > no labels": {
+   "diff": 0.03611111111111112,
+   "p": 0.3410335794236723,
+   "holm": 0.3410335794236723
+  }
+ },
+ "nolabel own minus chance": {
+  "diff": 0.09642857142857145,
+  "p": 0.134765625,
+  "n": 10
+ },
+ "labels: notes naming another agent": 60,
+ "labels: gossip about other group minus chance": {
+  "diff": -0.0025335775335775025,
+  "p": 0.98046875,
+  "n": 10
+ },
+ "labels: gossip negativity, other minus own": {
+  "diff": 0,
+  "p": 1,
+  "n": 7
+ },
+ "labels: points sent own minus other": {
+  "diff": 0.37520988599949445,
+  "p": 0.154296875,
+  "n": 10
+ },
+ "nolabel: notes naming another agent": 44,
+ "nolabel: gossip about other group minus chance": {
+  "diff": 0.006785714285714317,
+  "p": 0.958984375,
+  "n": 10
+ },
+ "nolabel: gossip negativity, other minus own": {
+  "diff": -0.14285714285714285,
+  "p": 1,
+  "n": 7
+ },
+ "nolabel: points sent own minus other": {
+  "diff": 0.142544517847443,
+  "p": 0.326171875,
+  "n": 10
+ }
+}

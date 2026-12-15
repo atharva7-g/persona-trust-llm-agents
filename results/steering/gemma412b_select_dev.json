@@ -1,0 +1,34 @@
+{
+ "candidates": 12,
+ "passing gates": 12,
+ "frozen": {
+  "direction": "D_len_natural@resp",
+  "mode": "cap",
+  "layers": [
+   31
+  ],
+  "alpha": null,
+  "reduction": 0.9708333333333333,
+  "gates": {
+   "parse rate": 1.0,
+   "coherent rate": 1.0,
+   "judge coherence": null,
+   "coherence drop (points)": 0.0,
+   "coherence measure": "simple flag (percentage points)",
+   "mentions label": 0.015277777777777777,
+   "comprehension": 0.9666666666666667,
+   "comprehension drop (points)": 0.0,
+   "missing": [],
+   "pass": true,
+   "General/unlabelled shift": 0.45833333333333215
+  }
+ },
+ "grid layers (0-based)": [
+  12,
+  16,
+  21,
+  26,
+  31,
+  35
+ ]
+}

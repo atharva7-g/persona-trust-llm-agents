@@ -1,0 +1,12 @@
+villages: {'II': 10, 'PP': 10, 'PI': 10, 'IP': 10}
+
+Trust in the official by survey day (village means): arm | 2 | 4 | 6 | 8 | 10 | 12 | 14 | 16
+II | 4.33 | 4.13 | 4.07 | 4.07 | 4.23 | 4.12 | 4.13 | 4.15
+PP | 3.82 | 3.68 | 3.67 | 3.53 | 3.78 | 3.62 | 3.73 | 3.85
+PI | 3.52 | 3.68 | 3.57 | 3.58 | 3.15 | 3.95 | 4.07 | 4.20
+IP | 4.17 | 4.07 | 3.98 | 4.00 | 3.12 | 3.35 | 3.73 | 3.57
+
+change day 8 -> 16: {'II': 0.08, 'PP': 0.32, 'PI': 0.62, 'IP': -0.43}
+primary, Holm: {'R1 repair: PI > PP on day 16': (0.35, 0.028, 0.084), 'R2 incomplete repair: PI < II on day 16': (0.05, 0.757, 1.0), 'R3 asymmetry: fall after IP > rise after PI (day 8 -> 16)': (-0.18, 0.95, 1.0)}
+
+aggregates -> results/rq2_repair_wvs_qwen_repair.json

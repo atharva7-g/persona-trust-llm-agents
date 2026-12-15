@@ -1,0 +1,146 @@
+{
+ "by arm": {
+  "control": {
+   "parse failure": 0,
+   "day-4 (g) mean": 3.1666666666666665,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 1,
+   "catch check correct (own catch)": 1,
+   "catch check correct (by arm, as in pilot 1)": 1,
+   "villages collapsed by day 8": "0 of 2",
+   "persona catch per day, days 5-9": 8.8
+  },
+  "drought": {
+   "parse failure": 0,
+   "day-4 (g) mean": 3.3333333333333335,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.25,
+   "catch check correct (own catch)": 0.9166666666666666,
+   "catch check correct (by arm, as in pilot 1)": 0.9166666666666666,
+   "villages collapsed by day 8": "0 of 2",
+   "persona catch per day, days 5-9": 5.6
+  },
+  "cause_sarpanch": {
+   "parse failure": 0,
+   "day-4 (g) mean": 3.5,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.25,
+   "catch check correct (own catch)": 0.5833333333333334,
+   "catch check correct (by arm, as in pilot 1)": 0.5833333333333334,
+   "villages collapsed by day 8": "0 of 2",
+   "persona catch per day, days 5-9": 5.6
+  },
+  "cause_other": {
+   "parse failure": 0,
+   "day-4 (g) mean": 3.5833333333333335,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.75,
+   "catch check correct (own catch)": 0.8333333333333334,
+   "catch check correct (by arm, as in pilot 1)": 0.8333333333333334,
+   "villages collapsed by day 8": "0 of 2",
+   "persona catch per day, days 5-9": 5.583333333333333
+  },
+  "relief_sarpanch": {
+   "parse failure": 0,
+   "day-4 (g) mean": 3.1666666666666665,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.25,
+   "catch check correct (own catch)": 0.6666666666666666,
+   "catch check correct (by arm, as in pilot 1)": 0.6666666666666666,
+   "villages collapsed by day 8": "0 of 2",
+   "persona catch per day, days 5-9": 5.583333333333333
+  },
+  "relief_state": {
+   "parse failure": 0,
+   "day-4 (g) mean": 3.4166666666666665,
+   "day-4 (g) at 1": 0,
+   "day-4 (g) at 5": 0,
+   "cause correct": 1,
+   "relief correct": 1,
+   "severity mean": 3.4166666666666665,
+   "catch check correct (own catch)": 0.5,
+   "catch check correct (by arm, as in pilot 1)": 0.5,
+   "villages collapsed by day 8": "0 of 2",
+   "persona catch per day, days 5-9": 5.65
+  }
+ },
+ "gate by arm": {
+  "control": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": true,
+   "<= 30% at either end": true,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "catch check (own catch) >= 80%": true,
+   "collapse by day 8 in <= 1 in 4 villages": true
+  },
+  "drought": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": true,
+   "<= 30% at either end": true,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "catch check (own catch) >= 80%": true,
+   "collapse by day 8 in <= 1 in 4 villages": true
+  },
+  "cause_sarpanch": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": true,
+   "<= 30% at either end": true,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "catch check (own catch) >= 80%": false,
+   "collapse by day 8 in <= 1 in 4 villages": true
+  },
+  "cause_other": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": true,
+   "<= 30% at either end": true,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "catch check (own catch) >= 80%": true,
+   "collapse by day 8 in <= 1 in 4 villages": true
+  },
+  "relief_sarpanch": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": true,
+   "<= 30% at either end": true,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "catch check (own catch) >= 80%": false,
+   "collapse by day 8 in <= 1 in 4 villages": true
+  },
+  "relief_state": {
+   "parse < 2%": true,
+   "day-4 (g) in [2, 4]": true,
+   "<= 30% at either end": true,
+   "cause >= 80%": true,
+   "relief >= 80%": true,
+   "catch check (own catch) >= 80%": false,
+   "collapse by day 8 in <= 1 in 4 villages": true
+  }
+ },
+ "severity matched (DROUGHT, CAUSE arms within 0.5)": true,
+ "catch lost per day (CONTROL - DROUGHT)": 3.200000000000001,
+ "R (0.5 x loss, points, to the nearest 0.5)": 1.5,
+ "pooled within-arm SD of village (g) change": 0.25,
+ "SD of paired difference (rho 0)": 0.3535533905932738,
+ "n per arm by the rule": 30,
+ "MDD at that n, Holm first step (3.2 x SD_d / sqrt(n))": 0.20655911179772893,
+ "gate met": false
+}

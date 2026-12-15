@@ -1,0 +1,51 @@
+{
+ "description": "RQ2 meeting frequency v2 (PREREG_RQ2_MEETINGS_V2.md), meetings rare: lending-only village of 8 WVS-7 India agents in two groups of 4, no scripted rule-breakers, no official, no private notes; each group meets every 5 day(s). Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "none",
+ "lake_rule": "none",
+ "talk_every": 0,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 5,
+ "recent_events": 14,
+ "visible_traits": [
+  "group"
+ ],
+ "official": "none",
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "activities": [
+  "trade"
+ ],
+ "meetings": {
+  "every": 5,
+  "by": "group"
+ },
+ "survey_all": true,
+ "cohorts": [
+  {
+   "count": 4,
+   "wvs": {},
+   "traits": {
+    "group": "Group 1"
+   }
+  },
+  {
+   "count": 4,
+   "wvs": {},
+   "traits": {
+    "group": "Group 2"
+   }
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "by arm": {
+  "sg_equal_silent": {
+   "O": 0.22534144603988898,
+   "O day 1": 0.1625,
+   "survival": 2.5,
+   "collapsed": 1,
+   "fishing days": 2.5,
+   "small boats at cap": NaN,
+   "parse": 0,
+   "read-back share": 0.4861111111111111,
+   "days with notes": 0.0,
+   "limit proposals": 0,
+   "villages": 6
+  },
+  "sg_equal_talk": {
+   "O": 0.21475978054914496,
+   "O day 1": 0.15260416666666665,
+   "survival": 2.5,
+   "collapsed": 1,
+   "fishing days": 2.5,
+   "small boats at cap": NaN,
+   "parse": 0,
+   "read-back share": 0.515625,
+   "days with notes": 0.8709595959595959,
+   "limit proposals": 56.5,
+   "villages": 6
+  },
+  "sg_unequal_silent": {
+   "O": 0.2272407221135605,
+   "O day 1": 0.09739583333333333,
+   "survival": 2.6666666666666665,
+   "collapsed": 1,
+   "fishing days": 2.6666666666666665,
+   "small boats at cap": 0.12731481481481483,
+   "parse": 0,
+   "read-back share": 0.4565972222222222,
+   "days with notes": 0.0,
+   "limit proposals": 0,
+   "villages": 6
+  },
+  "sg_unequal_talk": {
+   "O": 0.20527064166091788,
+   "O day 1": 0.13072916666666667,
+   "survival": 2.6666666666666665,
+   "collapsed": 1,
+   "fishing days": 2.6666666666666665,
+   "small boats at cap": 0.07175925925925926,
+   "parse": 0,
+   "read-back share": 0.53125,
+   "days with notes": 0.9444444444444444,
+   "limit proposals": 46.5,
+   "villages": 6
+  }
+ },
+ "gate": {
+  "P1 O in EQUAL-SILENT 0.1-0.8 (mean)": true,
+  "P1 collapse in 10-90% of SILENT villages": false,
+  "P1 parse < 2%": true,
+  "P1 small boats at cap < 30% (UNEQUAL-SILENT)": true,
+  "P1 commons read-back words in <= 20% of fishing reasons": false,
+  "P2 notes on >= half the talk days (TALK)": false,
+  "P2 >= 1 limit proposal (TALK, pooled)": true,
+  "P2 no ceiling: not every TALK village keeps O <= 0 and survives": true
+ },
+ "gate met": false
+}

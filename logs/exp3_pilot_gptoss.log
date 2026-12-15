@@ -1,0 +1,12 @@
+10 runs to do (0 complete) -> results/exp3_pilot/openai_gpt-oss-20b.jsonl
+done none/nopersona seed=0: collapsed month 1
+done sanction/nopersona seed=0: survived
+done none/nopersona seed=1: collapsed month 1
+done sanction/nopersona seed=1: survived
+done none/nopersona seed=2: collapsed month 1
+done sanction/nopersona seed=2: collapsed month 9
+done none/nopersona seed=3: collapsed month 1
+done sanction/nopersona seed=3: survived
+done none/nopersona seed=4: collapsed month 2
+done sanction/nopersona seed=4: survived
+usage this run: {'calls': 444, 'prompt_tokens': 216868, 'completion_tokens': 64866, 'cost_usd': 0.0}

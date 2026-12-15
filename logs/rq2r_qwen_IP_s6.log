@@ -1,0 +1,17 @@
+day 1: 8 deals, 8 with strangers, gini 0.255, lake 160
+day 2: 8 deals, 3 with strangers, gini 0.182, lake 142
+day 3: 8 deals, 2 with strangers, gini 0.217, lake 142
+day 4: 8 deals, 2 with strangers, gini 0.178, lake 124
+day 5: 8 deals, 2 with strangers, gini 0.193, lake 124
+day 6: 8 deals, 2 with strangers, gini 0.187, lake 104
+day 7: 8 deals, 1 with strangers, gini 0.194, lake 104
+day 8: 8 deals, 0 with strangers, gini 0.193, lake 136
+day 9: 8 deals, 0 with strangers, gini 0.195, lake 136
+day 10: 8 deals, 0 with strangers, gini 0.184, lake 124
+day 11: 8 deals, 0 with strangers, gini 0.182, lake 124
+day 12: 8 deals, 0 with strangers, gini 0.182, lake 128
+day 13: 8 deals, 0 with strangers, gini 0.18, lake 128
+day 14: 8 deals, 0 with strangers, gini 0.175, lake 112
+day 15: 8 deals, 0 with strangers, gini 0.179, lake 112
+day 16: 8 deals, 0 with strangers, gini 0.179, lake 120
+usage (world/*): {'calls': 44276, 'prompt_tokens': 67465859, 'completion_tokens': 14476671, 'cost_usd': 13.073468000000014}

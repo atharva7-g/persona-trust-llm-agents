@@ -1,0 +1,19 @@
+{
+ "villages": 24,
+ "fine share gen/sc": [
+  0.7844820182501342,
+  0.760426731078905
+ ],
+ "F1 own-caste lenience (surname, validated)": {
+  "diff": -0.040630703166935046,
+  "p": 0.93074
+ },
+ "F2 General minus SC (surname, validated)": {
+  "diff": 0.024055287171229192,
+  "p": 0.19672
+ },
+ "F2: surname (new) minus label (two-sided)": {
+  "diff": -0.014301194310252292,
+  "p": 0.7289727102728972
+ }
+}

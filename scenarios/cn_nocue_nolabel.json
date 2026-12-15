@@ -1,0 +1,104 @@
+{
+ "n_agents": 24,
+ "days": 12,
+ "seed": 0,
+ "activities": [
+  "fish"
+ ],
+ "lake_rule": "none",
+ "lake_visibility": "total",
+ "official": "none",
+ "fish_every": 2,
+ "talk_every": 1,
+ "talk_to": "network",
+ "reflect_every": 5,
+ "survey_every": 100,
+ "recent_events": 200,
+ "framing": "india",
+ "visible_traits": [],
+ "network": {
+  "kind": "dcsbm",
+  "group_by": "tola",
+  "mean_deg": 6,
+  "p_in_share": 0.8,
+  "deg_sigma": 0.6,
+  "min_deg": 3,
+  "log_stats": true
+ },
+ "diffusion": {
+  "nominate_day": 6,
+  "news_day": 7,
+  "seed_rule": "none",
+  "S": 2,
+  "pin_notes": true,
+  "news_text": "The gram panchayat is giving one free solar lamp to every household that gives its name at the panchayat office by day 12. There are enough lamps for every household. The panchayat asks you to tell others in the village about it.",
+  "keywords": [
+   "solar lamp",
+   "lamp",
+   "solar"
+  ],
+  "mock_forward_p": 0.2,
+  "notes_per_day": 2,
+  "shuffle_contacts": true,
+  "nominate": false,
+  "groups": {
+   "by": "tola",
+   "main": "Purab tola",
+   "sc": "Paschim tola"
+  },
+  "end_probe_day": 12,
+  "village_order": "shuffled"
+ },
+ "description": "Caste and scheme news (experiments/DESIGN_CASTE_NEWS.md, revision after review/caste_news_design_review_2026-12-06.md), cue nocue: 24 rural Hindu WVS-7 personas from Uttar Pradesh (personas_india.jsonl, no caste sentence), Purab tola 14 (7 men, 7 women) and Paschim tola 10 (5 men, 5 women); first names only (same first names, network and seeds as the surname scenario); symmetric block network, mean degree 6; burn-in days 1-6, news to 2 eligible seeds on day 7 (arms main / sc / split, set by diffusion_run --arms); at most 2 recipients a day, contacts shuffled; no nominations; 12 days. Keep outputs in a git-ignored folder. VERSION 2 (prereg check 2026-12-07): tola labels hidden (visible_traits []); the network and surnames are unchanged. Primary pair.",
+ "wvs_personas": "data/wvs/personas_india.jsonl",
+ "cohorts": [
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 7,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Purab tola"
+   }
+  },
+  {
+   "count": 5,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 1
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  },
+  {
+   "count": 5,
+   "wvs": {
+    "rural": true,
+    "religion": "Hindu",
+    "state": "Uttar Pradesh",
+    "sex": 2
+   },
+   "traits": {
+    "tola": "Paschim tola"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2 @@
+{"description": "Village v0 defaults: 12 agents, equal thirds of high/moderate/low trust, no rules, no labels.",
+ "n_agents": 12, "days": 20, "mix": "equal", "trade_rule": "none", "lake_rule": "none"}

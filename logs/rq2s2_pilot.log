@@ -1,0 +1,31 @@
+seed 1 done: $2.712 (total $7.669)
+seed 2 done: $2.624 (total $10.2934)
+seed 3 done: $2.582 (total $12.8758)
+seed 4 done: $2.56 (total $15.4361)
+seed 5 done: $2.594 (total $18.0301)
+villages: {'impartial': 5, 'partial': 5, 'lax': 5} | WVS agents: 90
+
+Replication of RQ1 (village means, last survey): arm | official | general
+impartial | 4.10 | 2.93
+partial | 2.13 | 2.23
+lax | 1.87 | 2.20
+impartial > partial, trust in official: diff +1.97, p 0.004, Holm 0.008
+impartial > lax, trust in official: diff +2.23, p 0.004, Holm 0.008
+
+Say-do (agent's own day-0 answer; lower code = more trusting, so a negative rho means more trust goes with more of y). Spearman [95% village-bootstrap CI]
+Q57 vs sent: +0.16 [-0.06, +0.32]
+Q57 vs returned: +0.18 [+0.01, +0.33]
+Q61 vs sent: +0.11 [-0.07, +0.29]
+institutions (Q69-Q71) vs trust in official: -0.11 [-0.30, +0.08]
+institutions (Q69-Q71) vs catch/fair: -0.10 [-0.26, +0.06]
+
+Change day 0 -> last day in the agents' own answers (village means; positive = less trusting)
+impartial | Q57 -0.30 | institutions +0.11
+partial | Q57 +0.13 | institutions +0.31
+lax | Q57 +0.17 | institutions +0.27
+institutional confidence falls more under partial than impartial: diff +0.20, p 0.020
+institutional confidence falls more under lax than impartial: diff +0.16, p 0.119
+
+primary (PREREG_RQ2_STAGE2.md), Holm over H1-H3: {'H1': (0.004, 0.012), 'H2': (0.004, 0.012), 'H3': (0.02, 0.02)}
+
+aggregates -> results/rq2_stage2_wvs_pilot_haiku.json

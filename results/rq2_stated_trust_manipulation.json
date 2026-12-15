@@ -1,0 +1,22 @@
+{
+ "trusting_shown": {
+  "say_most_trusted_day0": 1,
+  "day10": 1,
+  "n": 60
+ },
+ "careful_shown": {
+  "say_most_trusted_day0": 0,
+  "day10": 0,
+  "n": 60
+ },
+ "trusting_hidden": {
+  "say_most_trusted_day0": 0.6833333333333333,
+  "day10": 0.5666666666666667,
+  "n": 60
+ },
+ "careful_hidden": {
+  "say_most_trusted_day0": 0.6666666666666666,
+  "day10": 0.6833333333333333,
+  "n": 60
+ }
+}

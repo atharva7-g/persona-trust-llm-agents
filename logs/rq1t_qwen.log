@@ -1,0 +1,5 @@
+trusting_shown {'catch': 1.025, 'collapsed': 0.3, 'min_left': 21.1, 'general': nan}
+careful_shown {'catch': 1.107, 'collapsed': 0.7, 'min_left': 11.8, 'general': nan}
+trusting_hidden {'catch': 1.006, 'collapsed': 0.5, 'min_left': 27.2, 'general': nan}
+careful_hidden {'catch': 0.877, 'collapsed': 0.2, 'min_left': 43.1, 'general': nan}
+{'L1: shown, careful > trusting on catch / fair share': (0.082, 0.187, 0.374), 'L2: shown, careful < trusting on fish left at the low point': (-9.3, 0.195, 0.374)}

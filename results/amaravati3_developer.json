@@ -1,0 +1,26 @@
+{
+ "villages": {
+  "on_state": 20,
+  "st_state": 20,
+  "on_dev": 20,
+  "st_dev": 20
+ },
+ "means": {
+  "on_state": 7.4,
+  "st_state": 3.1083333333333334,
+  "on_dev": 5.658333333333333,
+  "st_dev": 4.491666666666667
+ },
+ "manipulation check: share answering 'developer'": {
+  "on_time_developer_threat": 1,
+  "stalled_developer_threat": 1
+ },
+ "D1 developer conduct effect (two-sided)": {
+  "diff": 1.166666666666666,
+  "p": 9.99990000099999e-06
+ },
+ "D2 state minus developer conduct effect (two-sided)": {
+  "diff": 3.125000000000001,
+  "p": 0.0
+ }
+}

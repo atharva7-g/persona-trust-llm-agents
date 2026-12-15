@@ -1,0 +1,34 @@
+{
+ "cells": 240,
+ "chance parsed": 1,
+ "ladder parsed": 0.9208333333333333,
+ "pool parsed": 1,
+ "recall correct": 0.9708333333333333,
+ "delay item correct": 1,
+ "mean chance by arm": {
+  "ALLOT": 4.4,
+  "CT": 5.166666666666667,
+  "DELAY": 5.166666666666667,
+  "LAW": 5.133333333333334,
+  "M40": 3.933333333333333,
+  "MON": 5.166666666666667,
+  "P0": 4,
+  "PL": 4.066666666666666
+ },
+ "pool share by arm": {
+  "ALLOT": 0.5666666666666667,
+  "CT": 0.7333333333333333,
+  "DELAY": 0.6666666666666666,
+  "LAW": 0.7,
+  "M40": 0.6,
+  "MON": 0.6,
+  "P0": 0.4,
+  "PL": 0.4666666666666667
+ },
+ "SD of within-persona differences (trust arms vs P0)": 1.7056067491233402,
+ "gates": {
+  "parse >= 0.9": true,
+  "recall >= 0.7": true,
+  "P0 chance <= 8.5": true
+ }
+}

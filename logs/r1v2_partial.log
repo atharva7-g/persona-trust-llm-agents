@@ -1,0 +1,12 @@
+2026-10-24 16:00:43 partial attempt 1
+day 1: 8 deals, 8 with strangers, gini 0.4, lake 160
+day 2: 8 deals, 6 with strangers, gini 0.225, lake 140
+day 3: 8 deals, 3 with strangers, gini 0.214, lake 140
+day 4: 8 deals, 2 with strangers, gini 0.185, lake 120
+day 5: 8 deals, 4 with strangers, gini 0.169, lake 120
+day 6: 8 deals, 3 with strangers, gini 0.143, lake 88
+day 7: 8 deals, 1 with strangers, gini 0.147, lake 88
+day 8: 8 deals, 0 with strangers, gini 0.157, lake 88
+day 9: 8 deals, 1 with strangers, gini 0.165, lake 88
+day 10: 8 deals, 0 with strangers, gini 0.184, lake 0 (collapsed)
+usage (world/*): {'calls': 1682, 'prompt_tokens': 2824078, 'completion_tokens': 1116599, 'cost_usd': 0.0}

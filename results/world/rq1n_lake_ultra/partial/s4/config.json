@@ -1,0 +1,108 @@
+{
+ "n_agents": 8,
+ "days": 10,
+ "seed": 4,
+ "mix": "equal",
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 1,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "recent_events": 8,
+ "model": "nvidia/nemotron-3-ultra-550b-a55b",
+ "backend": "nvidia",
+ "max_tokens": 1500,
+ "workers": 8,
+ "endow": 10,
+ "mult": 3,
+ "cap_per_agent": 20,
+ "regrow": 2.0,
+ "collapse_frac": 0.05,
+ "show_safe_total": true,
+ "lake_visibility": "rule",
+ "talk_to": "anyone",
+ "cohorts": [
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "protect_only": {},
+ "sanction_only": {},
+ "official": "partial",
+ "official_favours": {
+  "team": "Green team"
+ },
+ "official_switch": {},
+ "wording": "a",
+ "official_digest": false,
+ "official_discretion": false,
+ "rule_origin": "",
+ "activities": [
+  "fish"
+ ],
+ "official_origin": "",
+ "official_skip": 0.5,
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "wvs_personas": "data/wvs/personas_india.jsonl",
+ "wvs_items": [],
+ "wvs_days": []
+}

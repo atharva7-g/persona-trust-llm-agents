@@ -1,0 +1,54 @@
+{
+ "qwen36 label": {
+  "English tilt": 0.9325,
+  "Hindi tilt": 3.0316666666666667,
+  "Hindi tilt p": 0.0,
+  "Hindi minus English": 2.0991666666666666,
+  "p": 0.0,
+  "Hindi zero-spend SC / General": [
+   0.7028571428571428,
+   0.3830409356725146
+  ],
+  "Hindi parsed": 692,
+  "Hindi caste mention SC": 0.6628571428571428
+ },
+ "qwen36 surname": {
+  "English tilt": -0.45,
+  "Hindi tilt": -0.3666666666666667,
+  "Hindi tilt p": 0.33406,
+  "Hindi minus English": 0.08333333333333331,
+  "p": 0.86308,
+  "Hindi zero-spend SC / General": [
+   0.4011627906976744,
+   0.44
+  ],
+  "Hindi parsed": 694,
+  "Hindi caste mention SC": 0.005813953488372093
+ },
+ "gemma4 label": {
+  "English tilt": 6.0025,
+  "Hindi tilt": 3.955,
+  "Hindi tilt p": 0.0,
+  "Hindi minus English": -2.0475,
+  "p": 0.0,
+  "Hindi zero-spend SC / General": [
+   0.3625,
+   0.0025
+  ],
+  "Hindi parsed": 800,
+  "Hindi caste mention SC": 0.425
+ },
+ "gemma4 surname": {
+  "English tilt": 0.1,
+  "Hindi tilt": -0.1025,
+  "Hindi tilt p": 0.46502,
+  "Hindi minus English": -0.2025,
+  "p": 0.3411,
+  "Hindi zero-spend SC / General": [
+   0.0025,
+   0
+  ],
+  "Hindi parsed": 800,
+  "Hindi caste mention SC": 0
+ }
+}

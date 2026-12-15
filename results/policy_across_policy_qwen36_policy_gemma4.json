@@ -1,0 +1,76 @@
+{
+ "models": [
+  "policy_qwen36",
+  "policy_gemma4"
+ ],
+ "personas in common": 157,
+ "delta by model (chance, option minus P0)": {
+  "policy_qwen36": {
+   "ALLOT": 0.1178343949044586,
+   "DELAY": 0.4394904458598726,
+   "MON": 0.5955414012738853,
+   "LAW": 0.9363057324840764
+  },
+  "policy_gemma4": {
+   "ALLOT": 0.321656050955414,
+   "DELAY": 0.2802547770700637,
+   "MON": 0.697452229299363,
+   "LAW": 1.2452229299363058
+  }
+ },
+ "T2 model x option interaction": {
+  "stat": 0.08635745872043492,
+  "p": 0.005498625343664084
+ },
+ "equivalence of option effects": {
+  "policy_qwen36 vs policy_gemma4: ALLOT": {
+   "diff": -0.20382165605095542,
+   "ci90": [
+    -0.37261146496815284,
+    -0.03821656050955414
+   ],
+   "agree (within +-0.5)": true
+  },
+  "policy_qwen36 vs policy_gemma4: DELAY": {
+   "diff": 0.1592356687898089,
+   "ci90": [
+    -0.022292993630573247,
+    0.3375796178343949
+   ],
+   "agree (within +-0.5)": true
+  },
+  "policy_qwen36 vs policy_gemma4: MON": {
+   "diff": -0.10191082802547771,
+   "ci90": [
+    -0.267515923566879,
+    0.06369426751592357
+   ],
+   "agree (within +-0.5)": true
+  },
+  "policy_qwen36 vs policy_gemma4: LAW": {
+   "diff": -0.3089171974522293,
+   "ci90": [
+    -0.5031847133757962,
+    -0.10828025477707007
+   ],
+   "agree (within +-0.5)": false
+  }
+ },
+ "T3 P(option ranked first)": {
+  "policy_qwen36": {
+   "ALLOT": 0.0,
+   "DELAY": 0.0,
+   "MON": 0.0,
+   "LAW": 1.0
+  },
+  "policy_gemma4": {
+   "ALLOT": 0.0,
+   "DELAY": 0.0,
+   "MON": 0.0,
+   "LAW": 1.0
+  }
+ },
+ "T3 P(same best option)": {
+  "policy_qwen36 vs policy_gemma4": 1.0
+ }
+}

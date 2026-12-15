@@ -1,0 +1,64 @@
+{
+ "wvs_ex1_lake_v2": {
+  "impartial": {
+   "official": 0.008823529411764706,
+   "unfair": 0.000980392156862745
+  },
+  "partial": {
+   "official": 0.03235294117647059,
+   "unfair": 0.008823529411764706
+  },
+  "lax": {
+   "official": 0.05784313725490196,
+   "unfair": 0.000980392156862745
+  },
+  "partial > impartial, official": {
+   "diff": 0.023529411764705885,
+   "p": 0.006863105934313365
+  },
+  "partial > impartial, unfair": {
+   "diff": 0.00784313725490196,
+   "p": 0.02089783281733746
+  }
+ },
+ "wvs_rq1f_qwen": {
+  "impartial": {
+   "official": 0.0013888888888888887,
+   "unfair": 0.0013888888888888887
+  },
+  "partial": {
+   "official": 0.034722222222222224,
+   "unfair": 0.004166666666666667
+  },
+  "partial > impartial, official": {
+   "diff": 0.03333333333333333,
+   "p": 0.048761609907120744
+  },
+  "partial > impartial, unfair": {
+   "diff": 0.002777777777777778,
+   "p": 0.3684210526315789
+  }
+ },
+ "wvs_qwen_all": {
+  "impartial": {
+   "official": 0.003233272135867369,
+   "unfair": 0.0423620762804115
+  },
+  "partial": {
+   "official": 0.007103027823570804,
+   "unfair": 0.04862186966250465
+  },
+  "lax": {
+   "official": 0.013275207973255826,
+   "unfair": 0.042270649808345995
+  },
+  "partial > impartial, official": {
+   "diff": 0.003869755687703435,
+   "p": 0.02121978780212198
+  },
+  "partial > impartial, unfair": {
+   "diff": 0.006259793382093155,
+   "p": 0.12966870331296687
+  }
+ }
+}

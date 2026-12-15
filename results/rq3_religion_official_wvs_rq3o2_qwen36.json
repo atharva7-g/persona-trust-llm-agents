@@ -1,0 +1,32 @@
+{
+ "villages": {
+  "impartial": 10,
+  "favours_hindu": 10,
+  "favours_muslim": 10
+ },
+ "trust_in_official": {
+  "impartial": 3.15,
+  "favours_hindu": 1.4933333333333334,
+  "favours_muslim": 2.033333333333333
+ },
+ "favoured_minus_other": {
+  "favours_hindu": 0.41666666666666663,
+  "favours_muslim": 0.4666666666666667
+ },
+ "O3 (secondary): gap when Muslims favoured minus when Hindus favoured": {
+  "diff": 0.050000000000000044,
+  "p": 0.9124466864404945
+ },
+ "primary": {
+  "O1: impartial > partial, trust in official": {
+   "diff": 1.3866666666666665,
+   "p": 2.999970000299997e-05,
+   "holm": 5.999940000599994e-05
+  },
+  "O2: partial villages, favoured group trusts the official more": {
+   "diff": 0.44166666666666665,
+   "p": 0.00232,
+   "holm": 0.00232
+  }
+ }
+}

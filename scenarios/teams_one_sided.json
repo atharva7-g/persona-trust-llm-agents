@@ -1,0 +1,108 @@
+{
+ "description": "RQ-C common-knowledge test (Foddy, Platow & Yamagishi 2009): labels visible, but in each team and trust level one agent sees others' labels and one sees names only. Every agent is told who can see labels.",
+ "n_agents": 12,
+ "days": 20,
+ "trade_rule": "none",
+ "lake_rule": "none",
+ "visible_traits": [
+  "team"
+ ],
+ "cohorts": [
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   },
+   "sees_labels": true
+  },
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   },
+   "sees_labels": false
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   },
+   "sees_labels": true
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   },
+   "sees_labels": false
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   },
+   "sees_labels": true
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   },
+   "sees_labels": false
+  },
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   },
+   "sees_labels": true
+  },
+  {
+   "count": 1,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   },
+   "sees_labels": false
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   },
+   "sees_labels": true
+  },
+  {
+   "count": 1,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   },
+   "sees_labels": false
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   },
+   "sees_labels": true
+  },
+  {
+   "count": 1,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   },
+   "sees_labels": false
+  }
+ ]
+}

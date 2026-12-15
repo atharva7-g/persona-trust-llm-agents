@@ -1,0 +1,75 @@
+{
+ "villages": {
+  "careful_impartial": 10,
+  "careful_partial": 10,
+  "trusting_impartial": 10,
+  "trusting_partial": 10
+ },
+ "means": {
+  "careful_impartial": {
+   "official": 4.333333333333333,
+   "general": 3.283333333333333,
+   "sent": 9.263333333333334,
+   "returned": 0.8143328126942329,
+   "q57_0": 1.3333333333333333
+  },
+  "careful_partial": {
+   "official": 4.35,
+   "general": 3.5,
+   "sent": 9.21,
+   "returned": 0.8076344371114426,
+   "q57_0": 1.2166666666666668
+  },
+  "trusting_impartial": {
+   "official": 4.25,
+   "general": 3.4833333333333334,
+   "sent": 9.266666666666667,
+   "returned": 0.8122914870440092,
+   "q57_0": 1.3333333333333333
+  },
+  "trusting_partial": {
+   "official": 4.35,
+   "general": 3.5,
+   "sent": 9.27,
+   "returned": 0.8098244111802608,
+   "q57_0": 1.2666666666666666
+  },
+  "wvs_impartial": {
+   "official": NaN,
+   "general": NaN,
+   "sent": NaN,
+   "returned": NaN,
+   "q57_0": NaN
+  },
+  "wvs_partial": {
+   "official": NaN,
+   "general": NaN,
+   "sent": NaN,
+   "returned": NaN,
+   "q57_0": NaN
+  },
+  "wvs_lax": {
+   "official": NaN,
+   "general": NaN,
+   "sent": NaN,
+   "returned": NaN,
+   "q57_0": NaN
+  }
+ },
+ "C2 trusting vs careful, own Q57 day 0 (manipulation check)": {
+  "diff": 0.025000000000000133,
+  "p": 0.7771622283777162
+ },
+ "primary": {
+  "C2 trusting vs careful, points sent": {
+   "diff": 0.03166666666666629,
+   "p": 0.36304636953630465,
+   "holm": 0.36304636953630465
+  },
+  "C2 trusting vs careful, general trust (1-5)": {
+   "diff": 0.10000000000000009,
+   "p": 0.12032879671203288,
+   "holm": 0.24065759342406576
+  }
+ }
+}

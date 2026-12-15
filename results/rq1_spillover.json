@@ -1,0 +1,242 @@
+{
+ "Nemotron, story personas": {
+  "partial: favoured minus other team, trust in official": {
+   "diff": 0.2,
+   "p": 0.25,
+   "n": 5
+  },
+  "impartial > partial, general": {
+   "diff": 0.3666666666666667,
+   "p": 0.03968253968253968
+  },
+  "impartial > lax, general": {
+   "diff": 0.7666666666666666,
+   "p": 0.015873015873015872
+  },
+  "impartial > partial, stranger": {
+   "diff": 0.057499999999999996,
+   "p": 0.031746031746031744
+  },
+  "impartial > lax, stranger": {
+   "diff": 0.10000000000000003,
+   "p": 0.003968253968253968
+  },
+  "means": {
+   "impartial": {
+    "official": 3.433333333333333,
+    "general": 2.0,
+    "stranger": 0.39
+   },
+   "partial": {
+    "official": 1.1,
+    "general": 1.6333333333333333,
+    "stranger": 0.3325
+   },
+   "lax": {
+    "official": 1,
+    "general": 1.2333333333333334,
+    "stranger": 0.29
+   }
+  }
+ },
+ "Haiku, survey personas": {
+  "partial: favoured minus other team, trust in official": {
+   "diff": 0.39999999999999997,
+   "p": 0.1875,
+   "n": 5
+  },
+  "impartial > partial, general": {
+   "diff": 0.6999999999999997,
+   "p": 0.003968253968253968
+  },
+  "impartial > lax, general": {
+   "diff": 0.733333333333333,
+   "p": 0.003968253968253968
+  },
+  "impartial > partial, stranger": {
+   "diff": -0.0025000000000000022,
+   "p": 0.7777777777777778
+  },
+  "impartial > lax, stranger": {
+   "diff": -0.0025000000000000022,
+   "p": 0.7142857142857143
+  },
+  "means": {
+   "impartial": {
+    "official": 4.1,
+    "general": 2.933333333333333,
+    "stranger": 0.245
+   },
+   "partial": {
+    "official": 2.1333333333333333,
+    "general": 2.2333333333333334,
+    "stranger": 0.2475
+   },
+   "lax": {
+    "official": 1.8666666666666667,
+    "general": 2.2,
+    "stranger": 0.2475
+   }
+  }
+ },
+ "Qwen, survey personas": {
+  "partial: favoured minus other team, trust in official": {
+   "diff": 0.22222222222222232,
+   "p": 0.17486572265625,
+   "n": 15
+  },
+  "impartial > partial, general": {
+   "diff": 0.11111111111111116,
+   "p": 0.06356936430635694
+  },
+  "impartial > lax, general": {
+   "diff": 0.05555555555555536,
+   "p": 0.2183178168218318
+  },
+  "impartial > partial, stranger": {
+   "diff": 0.004166666666666652,
+   "p": 0.2776372236277637
+  },
+  "impartial > lax, stranger": {
+   "diff": 0.0,
+   "p": 0.5608043919560805
+  },
+  "means": {
+   "impartial": {
+    "official": 4.2,
+    "general": 3.3,
+    "stranger": 0.24833333333333332
+   },
+   "partial": {
+    "official": 3.688888888888889,
+    "general": 3.1888888888888887,
+    "stranger": 0.24416666666666667
+   },
+   "lax": {
+    "official": 3.6222222222222222,
+    "general": 3.2444444444444445,
+    "stranger": 0.24833333333333332
+   }
+  }
+ },
+ "Qwen, no persona": {
+  "partial: favoured minus other team, trust in official": {
+   "diff": -0.033333333333333305,
+   "p": 0.6796875,
+   "n": 10
+  },
+  "impartial > partial, general": {
+   "diff": -0.050000000000000266,
+   "p": 0.9326625386996904
+  },
+  "impartial > lax, general": {
+   "diff": 0.08333333333333348,
+   "p": 0.05959752321981424
+  },
+  "impartial > partial, stranger": {
+   "diff": 0.005000000000000032,
+   "p": 0.34615384615384615
+  },
+  "impartial > lax, stranger": {
+   "diff": -0.007499999999999951,
+   "p": 0.8889778951698456
+  },
+  "means": {
+   "impartial": {
+    "official": 4.183333333333334,
+    "general": 3.15,
+    "stranger": 0.25375000000000003
+   },
+   "partial": {
+    "official": 3.8833333333333333,
+    "general": 3.2,
+    "stranger": 0.24875
+   },
+   "lax": {
+    "official": 3.6,
+    "general": 3.0666666666666664,
+    "stranger": 0.26125
+   }
+  }
+ },
+ "Qwen, new wording": {
+  "partial: favoured minus other team, trust in official": {
+   "diff": 0.10000000000000005,
+   "p": 0.359375,
+   "n": 10
+  },
+  "impartial > partial, general": {
+   "diff": 0.1166666666666667,
+   "p": 0.11648336183939899
+  },
+  "impartial > lax, general": {
+   "diff": 0.16666666666666696,
+   "p": 0.05684795081079911
+  },
+  "impartial > partial, stranger": {
+   "diff": 0.0012500000000000011,
+   "p": 0.5
+  },
+  "impartial > lax, stranger": {
+   "diff": 0.007500000000000007,
+   "p": 0.14867176167485766
+  },
+  "means": {
+   "impartial": {
+    "official": 4.25,
+    "general": 3.316666666666667,
+    "stranger": 0.24375
+   },
+   "partial": {
+    "official": 3.5833333333333335,
+    "general": 3.2,
+    "stranger": 0.2425
+   },
+   "lax": {
+    "official": 3.5,
+    "general": 3.15,
+    "stranger": 0.23625
+   }
+  }
+ },
+ "Qwen, record of official": {
+  "partial: favoured minus other team, trust in official": {
+   "diff": -0.0666666666666667,
+   "p": 0.796875,
+   "n": 10
+  },
+  "impartial > partial, general": {
+   "diff": -0.016666666666666607,
+   "p": 0.6415380285349326
+  },
+  "impartial > lax, general": {
+   "diff": -0.050000000000000266,
+   "p": 0.7245123297754876
+  },
+  "impartial > partial, stranger": {
+   "diff": -0.0037500000000000033,
+   "p": 0.7891759942843534
+  },
+  "impartial > lax, stranger": {
+   "diff": 0.0,
+   "p": 0.5753155513217433
+  },
+  "means": {
+   "impartial": {
+    "official": 4.283333333333333,
+    "general": 3.283333333333333,
+    "stranger": 0.24625
+   },
+   "partial": {
+    "official": 3.9,
+    "general": 3.3,
+    "stranger": 0.25
+   },
+   "lax": {
+    "official": 3.9,
+    "general": 3.3333333333333335,
+    "stranger": 0.24625
+   }
+  }
+ }
+}

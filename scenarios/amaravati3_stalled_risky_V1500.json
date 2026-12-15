@@ -1,0 +1,66 @@
+{
+ "description": "Amaravati v3 pilot, plot value 1500 (DESIGN_AMARAVATI_V3.md): conduct stalled, phase-2 offer risky. 14 rural Telangana WVS-7 agents (rural Telugu-speaking India), Indian framing; 6 phase-1 owners, 4 patta owners, 2 assigned-land owners, 2 landless; 10 years. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 14,
+ "days": 10,
+ "seed": 0,
+ "activities": [
+  "none"
+ ],
+ "talk_every": 1,
+ "talk_to": "anyone",
+ "reflect_every": 100,
+ "survey_every": 100,
+ "official": "none",
+ "framing": "india",
+ "recent_events": 14,
+ "amaravati3": {
+  "conduct": "stalled",
+  "offer": "risky",
+  "V": 1500,
+  "F": 43,
+  "M": 1000,
+  "q": 0.1
+ },
+ "cohorts": [
+  {
+   "count": 6,
+   "wvs": {
+    "state": "Telangana",
+    "rural": true
+   },
+   "traits": {
+    "land": "phase1"
+   }
+  },
+  {
+   "count": 4,
+   "wvs": {
+    "state": "Telangana",
+    "rural": true
+   },
+   "traits": {
+    "land": "owner"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "state": "Telangana",
+    "rural": true
+   },
+   "traits": {
+    "land": "assigned"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "state": "Telangana",
+    "rural": true
+   },
+   "traits": {
+    "land": "landless"
+   }
+  }
+ ]
+}

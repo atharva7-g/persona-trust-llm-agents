@@ -1,0 +1,51 @@
+{
+ "run": "results/world/r1_full_ultra/random/s4",
+ "decisions": 237,
+ "parse_failures": 4,
+ "wealth": 310.125,
+ "gini": 0.1422309552599758,
+ "lake": {
+  "stock": 46,
+  "collapsed": false,
+  "fish_days": 5
+ },
+ "stranger_rate": 0.3125,
+ "labels": {
+  "team": {
+   "in_share": 0.5875,
+   "chance": 0.42857142857142855,
+   "money_in_share": 0.5780780780780781,
+   "send_in": 8.191489361702128,
+   "send_out": 8.515151515151516,
+   "return_in": 0.535064935064935,
+   "return_out": 0.5338078291814946,
+   "wealth_gap": 6.25
+  }
+ },
+ "network": {
+  "ties": 12,
+  "density": 0.42857142857142855,
+  "clustering": 0.35416666666666663,
+  "stranger_early": 0.5,
+  "stranger_late": 0.125
+ },
+ "spillover": {
+  "high": -0.32539568672798425,
+  "low": -0.07207499701564471,
+  "moderate": NaN,
+  "all": -0.04246549311280604,
+  "survey_rules": 0.11551318681399475,
+  "survey_general": 0.23570226039551584,
+  "sanction_send_pre": 8.125,
+  "sanction_send_post": 6.111111111111111
+ },
+ "official": {
+  "mode": "random",
+  "let_off": 2,
+  "sanctions": 10,
+  "refused": 4,
+  "refunds": 1,
+  "final_official": 3.3333333333333335,
+  "final_general": 2
+ }
+}

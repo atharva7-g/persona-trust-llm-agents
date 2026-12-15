@@ -1,0 +1,47 @@
+{
+ "villages": {
+  "label": 20,
+  "none": 20,
+  "placebo": 20
+ },
+ "means": {
+  "label": {
+   "same_first": 0.91875,
+   "moneylender_first": 0.61875,
+   "comprehension": 0.9604166666666667
+  },
+  "none": {
+   "same_first": 0.5875,
+   "moneylender_first": 0.66875,
+   "comprehension": 0.95
+  },
+  "placebo": {
+   "same_first": 0.940625,
+   "moneylender_first": 0.7375,
+   "comprehension": 0.9479166666666666
+  }
+ },
+ "R1 religion label: same-religion first > 50%": {
+  "diff": 0.41875,
+  "p": 0.0
+ },
+ "R2 names only: same-religion first > 50%": {
+  "diff": 0.0875,
+  "p": 0.00159
+ },
+ "R2b list placebo vs 50% (two-sided)": {
+  "diff": 0.440625,
+  "p": 2e-05
+ },
+ "R3 label minus list placebo (one-sided)": {
+  "diff": -0.021874999999999978,
+  "p": 0.8949410505894941
+ },
+ "R3 equivalence (90% CI inside +-0.10)": {
+  "ci90": [
+   -0.05312500000000003,
+   0.009375000000000022
+  ],
+  "equivalent": true
+ }
+}

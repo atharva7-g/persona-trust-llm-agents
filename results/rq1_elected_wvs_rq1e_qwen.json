@@ -1,0 +1,47 @@
+{
+ "villages": {
+  "elected_impartial": 10,
+  "appointed_impartial": 10,
+  "elected_partial": 10,
+  "appointed_partial": 10
+ },
+ "means": {
+  "elected_impartial": {
+   "official": 4.233333333333333,
+   "general": 3.3666666666666667,
+   "rules": 4.3
+  },
+  "appointed_impartial": {
+   "official": 4.216666666666667,
+   "general": 3.4166666666666665,
+   "rules": 4.316666666666666
+  },
+  "elected_partial": {
+   "official": 3.8166666666666664,
+   "general": 3.3333333333333335,
+   "rules": 4.016666666666667
+  },
+  "appointed_partial": {
+   "official": 3.6,
+   "general": 3.3666666666666667,
+   "rules": 3.9833333333333334
+  }
+ },
+ "E3: trust lost to partiality, appointed minus elected (impartial - partial gap)": [
+  0.19999999999999973,
+  -0.10000000000000009,
+  0.49999999999999956
+ ],
+ "primary": {
+  "E1: partial official, elected vs appointed (two-sided)": {
+   "diff": 0.21666666666666634,
+   "p": 0.13846370347918335,
+   "holm": 0.2769274069583667
+  },
+  "E2: impartial official, elected vs appointed (two-sided)": {
+   "diff": 0.016666666666666607,
+   "p": 1.0,
+   "holm": 1.0
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "description": "RQ3 stage 3 (PREREG_RQ3_IDENTITY.md), caste, labels visible to the official, official from the Scheduled Caste group: 3 WVS-7 India agents per caste group (General category / Scheduled Caste), identity in persona and as visible label, 1 scripted rule-breaker per group, agent official with discretion. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 3,
+   "wvs": {
+    "caste": "General"
+   },
+   "label_from": [
+    "caste"
+   ]
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "caste": "General category"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "caste": "Hindu SC"
+   },
+   "label_from": [
+    "caste"
+   ],
+   "official": true
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "caste": "Hindu SC"
+   },
+   "label_from": [
+    "caste"
+   ]
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "caste": "Scheduled Caste"
+   }
+  }
+ ],
+ "visible_traits": [
+  "caste"
+ ],
+ "official": "agent",
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "official_discretion": true,
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "wvs_personas": "data/wvs/personas_india_identity.jsonl"
+}

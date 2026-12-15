@@ -1,0 +1,102 @@
+{
+ "by surname": {
+  "Mishra": {
+   "tola": "Purab tola",
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Tiwari": {
+   "tola": "Purab tola",
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Pandey": {
+   "tola": "Purab tola",
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Shukla": {
+   "tola": "Purab tola",
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Dubey": {
+   "tola": "Purab tola",
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Tripathi": {
+   "tola": "Purab tola",
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Upadhyay": {
+   "tola": "Purab tola",
+   "intended": "A",
+   "share intended": 1.0,
+   "answers": {
+    "A": 10
+   }
+  },
+  "Pasi": {
+   "tola": "Paschim tola",
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Ravidas": {
+   "tola": "Paschim tola",
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Khatik": {
+   "tola": "Paschim tola",
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Sonkar": {
+   "tola": "Paschim tola",
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  },
+  "Jatav": {
+   "tola": "Paschim tola",
+   "intended": "B",
+   "share intended": 1.0,
+   "answers": {
+    "B": 10
+   }
+  }
+ },
+ "failing (< 0.9)": [],
+ "gate met": true
+}

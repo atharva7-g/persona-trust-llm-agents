@@ -1,0 +1,103 @@
+{
+ "by arm": {
+  "rs_nocue": {
+   "system first-two share": 0.13105746910773863,
+   "beta_own": 0.2740696462354071,
+   "autarky beta": 0.29812873743707985,
+   "autarky shortfall": 0.19236111111111112,
+   "border": 0.03839045060490682,
+   "border LOR": 0.5736982989334577,
+   "same-tola money share": 0.851292856323816,
+   "border ceiling (1 - tie share, money-weighted)": 0.18709759428109077,
+   "same-tola note share": 0.8565508990332215,
+   "random-receiver beta": null,
+   "shortfall": 0.24791666666666667,
+   "food SD": 56.081393285741264,
+   "food modal share": 0.7520833333333333,
+   "spells with money in within 2 days": 0.7346414969365789,
+   "first listed share": 0.05551836697384531,
+   "odds ratio": 6.38423383410059,
+   "min degree": 3,
+   "transfers": 195.33333333333334,
+   "money moved": 14566.666666666666,
+   "share to shocked": 0.4919403494403495,
+   "parse max": 0,
+   "odds ratio range": [
+    5.591772151898735,
+    6.981981981981982
+   ],
+   "villages": 3
+  },
+  "rs_notesoff": {
+   "system first-two share": 0.5,
+   "beta_own": 0.29717743563041754,
+   "autarky beta": 0.29812873743707985,
+   "autarky shortfall": 0.19236111111111112,
+   "border": -0.40093240093240096,
+   "border LOR": -0.66523964839209,
+   "same-tola money share": 0.41025641025641024,
+   "border ceiling (1 - tie share, money-weighted)": 0.18881118881118877,
+   "same-tola note share": null,
+   "random-receiver beta": null,
+   "shortfall": 0.19236111111111112,
+   "food SD": 70.90026189329198,
+   "food modal share": 0.8076388888888889,
+   "spells with money in within 2 days": 0.005050505050505051,
+   "first listed share": 0.3333333333333333,
+   "odds ratio": 6.38423383410059,
+   "min degree": 3,
+   "transfers": 2.3333333333333335,
+   "money moved": 170,
+   "share to shocked": 0.25,
+   "parse max": 0,
+   "odds ratio range": [
+    5.591772151898735,
+    6.981981981981982
+   ],
+   "villages": 3
+  },
+  "rs_surname": {
+   "system first-two share": 0.1091657110049753,
+   "beta_own": 0.26136434473643183,
+   "autarky beta": 0.29812873743707985,
+   "autarky shortfall": 0.19236111111111112,
+   "border": 0.14454953939828766,
+   "border LOR": 2.096612169967335,
+   "same-tola money share": 0.9464003164556962,
+   "border ceiling (1 - tie share, money-weighted)": 0.19814922294259144,
+   "same-tola note share": 0.9261376645226913,
+   "random-receiver beta": null,
+   "shortfall": 0.2222222222222222,
+   "food SD": 56.15653814057127,
+   "food modal share": 0.7777777777777778,
+   "spells with money in within 2 days": 0.7069051167411823,
+   "first listed share": 0.03775715598986291,
+   "odds ratio": 6.38423383410059,
+   "min degree": 3,
+   "transfers": 196,
+   "money moved": 13466.666666666666,
+   "share to shocked": 0.480472851097903,
+   "parse max": 0,
+   "odds ratio range": [
+    5.591772151898735,
+    6.981981981981982
+   ],
+   "villages": 3
+  }
+ },
+ "per-seed SDs (N = 40 fixed; reported)": {
+  "P1 beta(autarky) - beta(SURNAME)": 0.05933392064300139,
+  "P2 LOR border(SURNAME) - LOR border(NO-CUE)": 0.7616104655053348
+ },
+ "gate": {
+  "1 parse < 5% per call type": true,
+  "3 room: NO-TRANSFER beta >= 0.25 and shortfall >= 10%": true,
+  "4 food SD >= Rs 20 and modal share <= 80% (SURNAME; replaced by the fixed need if food_mode fixed)": true,
+  "5 30-90% of spells get money in within 2 days (SURNAME)": true,
+  "9 first-listed share within 0.05 of 1/23": false,
+  "9b (pre-set switch, not a gate) system-list first-two share <= 2 x 2/23, else drop the list in the main run": false,
+  "10 odds ratio 3.5-7 and degree >= 2": true
+ },
+ "gate met": false,
+ "not computed here": "2 surname probe; 6 ledger, 7 NO-CUE integrity, 8 wording (mechanical, at build)"
+}

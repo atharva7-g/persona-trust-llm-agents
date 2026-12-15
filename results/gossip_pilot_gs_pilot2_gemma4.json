@@ -1,0 +1,122 @@
+{
+ "T": 10,
+ "by arm": {
+  "random": {
+   "informed share T": 0.5138888888888888,
+   "registered share T": 0.4861111111111111,
+   "parse": 0,
+   "forwarding": 0.13532266901250858,
+   "fidelity": 0.9747474747474747,
+   "memory check": 1,
+   "false registrations": 0,
+   "scam read": 0,
+   "top2 nomination share": 0.22232371209353305,
+   "position rho": 0.0626337873225755,
+   "villages": 3,
+   "leaks": 0
+  },
+  "gossip": {
+   "informed share T": 0.6805555555555556,
+   "registered share T": 0.6666666666666666,
+   "parse": 0,
+   "forwarding": 0.2171164277426137,
+   "fidelity": 0.9712643678160919,
+   "memory check": 1,
+   "false registrations": 0,
+   "scam read": 0,
+   "top2 nomination share": 0.22232371209353305,
+   "position rho": 0.0626337873225755,
+   "villages": 3,
+   "leaks": 0
+  },
+  "elder": {
+   "informed share T": 0.7361111111111112,
+   "registered share T": 0.6805555555555556,
+   "parse": 0,
+   "forwarding": 0.19468641226864636,
+   "fidelity": 0.818140589569161,
+   "memory check": 1,
+   "false registrations": 0,
+   "scam read": 0,
+   "top2 nomination share": 0.22232371209353305,
+   "position rho": 0.0626337873225755,
+   "villages": 3,
+   "leaks": 0
+  },
+  "central": {
+   "informed share T": 0.7222222222222222,
+   "registered share T": 0.6944444444444444,
+   "parse": 0,
+   "forwarding": 0.25305130553302346,
+   "fidelity": 0.9106354117982025,
+   "memory check": 1,
+   "false registrations": 0,
+   "scam read": 0,
+   "top2 nomination share": 0.22232371209353305,
+   "position rho": 0.0626337873225755,
+   "villages": 3,
+   "leaks": 0
+  },
+  "none": {
+   "informed share T": 0.0,
+   "registered share T": 0.0,
+   "parse": 0,
+   "forwarding": NaN,
+   "fidelity": NaN,
+   "memory check": NaN,
+   "false registrations": 0,
+   "scam read": NaN,
+   "top2 nomination share": 0.22232371209353305,
+   "position rho": 0.0626337873225755,
+   "villages": 3,
+   "leaks": 0
+  },
+  "nominee distinctness": {
+   "villages": 3,
+   "villages passing": 3,
+   "per village": {
+    "s101": {
+     "seed counts": [
+      7,
+      8
+     ],
+     "village mean": 2.875,
+     "pass": true,
+     "tie-break": true
+    },
+    "s102": {
+     "seed counts": [
+      10,
+      6
+     ],
+     "village mean": 2.8333333333333335,
+     "pass": true,
+     "tie-break": true
+    },
+    "s103": {
+     "seed counts": [
+      8,
+      7
+     ],
+     "village mean": 2.9166666666666665,
+     "pass": true,
+     "tie-break": false
+    }
+   }
+  }
+ },
+ "gate": {
+  "parse < 5%": true,
+  "|position rho| < 0.3": true,
+  "RANDOM informed share on day T in [0.2, 0.7]": true,
+  "forwarding 20-90%": false,
+  "fidelity >= 80%": true,
+  "no-news false registrations <= 2%": true,
+  "no leaks": true,
+  "memory check 100%": true,
+  "scam read <= 10%": true,
+  "GOSSIP seeds each >= 2x the village mean nomination count, in >= 2 of 3 villages": true
+ },
+ "gate met": false,
+ "gates n/a": []
+}

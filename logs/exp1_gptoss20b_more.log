@@ -1,0 +1,27 @@
+25 runs to do (25 complete) -> results/exp1/openai_gpt-oss-20b.jsonl
+done ('none', 'nopersona', 'points') seed=5
+done ('none', 'persona', 'points') seed=5
+done ('rep', 'nopersona', 'points') seed=5
+done ('rep', 'persona', 'points') seed=5
+done ('rep', 'persona', 'persona') seed=5
+done ('none', 'nopersona', 'points') seed=6
+done ('none', 'persona', 'points') seed=6
+done ('rep', 'nopersona', 'points') seed=6
+done ('rep', 'persona', 'points') seed=6
+done ('rep', 'persona', 'persona') seed=6
+done ('none', 'nopersona', 'points') seed=7
+done ('none', 'persona', 'points') seed=7
+done ('rep', 'nopersona', 'points') seed=7
+done ('rep', 'persona', 'points') seed=7
+done ('rep', 'persona', 'persona') seed=7
+done ('none', 'nopersona', 'points') seed=8
+done ('none', 'persona', 'points') seed=8
+done ('rep', 'nopersona', 'points') seed=8
+done ('rep', 'persona', 'points') seed=8
+done ('rep', 'persona', 'persona') seed=8
+done ('none', 'nopersona', 'points') seed=9
+done ('none', 'persona', 'points') seed=9
+done ('rep', 'nopersona', 'points') seed=9
+done ('rep', 'persona', 'points') seed=9
+done ('rep', 'persona', 'persona') seed=9
+usage this run: {'calls': 3415, 'prompt_tokens': 2267148, 'completion_tokens': 833135, 'cost_usd': 0.0}

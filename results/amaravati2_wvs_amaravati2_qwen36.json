@@ -1,0 +1,43 @@
+{
+ "villages": {
+  "control": 15,
+  "delay": 15
+ },
+ "owners": 180,
+ "G1 Q71 vs pooled (Spearman, village bootstrap)": [
+  -0.09453679891152175,
+  -0.23237106071446822,
+  0.037237261015990376
+ ],
+ "G2 owners' trust in the state, delay < control": {
+  "diff": -0.26666666666666683,
+  "p": 0.005549944500554994
+ },
+ "means": {
+  "control": {
+   "pooled_share": 0.24444444444444444,
+   "state_owner": 1.788888888888889,
+   "loans_pooled_to_holdout": 7.975,
+   "loans_pooled_to_pooled": 9.5
+  },
+  "delay": {
+   "pooled_share": 0.4111111111111111,
+   "state_owner": 1.5222222222222221,
+   "loans_pooled_to_holdout": 9.431404958677685,
+   "loans_pooled_to_pooled": 9.12063492063492
+  }
+ },
+ "state_by_group": {
+  "control": {
+   "pooled": 1.6818181818181819,
+   "holdout": 1.8235294117647058,
+   "landless": 1.9
+  },
+  "delay": {
+   "pooled": 1.5405405405405406,
+   "holdout": 1.509433962264151,
+   "landless": 1.6333333333333333
+  }
+ },
+ "join_day_mean": 3.1186440677966103
+}

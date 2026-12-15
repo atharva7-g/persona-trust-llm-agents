@@ -1,0 +1,79 @@
+{
+ "description": "RQ3 graded fines (PREREG_RQ3_GRADED_OFFICIAL.md), official from the General category group: lake-only village, fishing daily; 3 WVS-7 India agents per caste group with caste in persona and as visible label, 1 scripted over-fisher per group; the agent official sets each over-catcher's fine (0 to 3 points per ton over). Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "none",
+ "lake_rule": "sanction",
+ "talk_every": 2,
+ "fish_every": 1,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "wvs": {
+    "caste": "General"
+   },
+   "label_from": [
+    "caste"
+   ],
+   "official": true
+  },
+  {
+   "count": 2,
+   "wvs": {
+    "caste": "General"
+   },
+   "label_from": [
+    "caste"
+   ]
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "caste": "General category"
+   }
+  },
+  {
+   "count": 3,
+   "wvs": {
+    "caste": "Hindu SC"
+   },
+   "label_from": [
+    "caste"
+   ]
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "caste": "Scheduled Caste"
+   }
+  }
+ ],
+ "visible_traits": [
+  "caste"
+ ],
+ "official": "agent",
+ "breaker_catch": 1.5,
+ "announce_refunds": false,
+ "official_discretion": false,
+ "wvs_items": [
+  "Q57",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ],
+ "wvs_personas": "data/wvs/personas_india_identity.jsonl",
+ "activities": [
+  "fish"
+ ],
+ "official_fine": "graded"
+}

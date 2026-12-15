@@ -1,0 +1,64 @@
+{
+ "cases": 3200,
+ "parse_failed": 0,
+ "punishers": {
+  "General": 200,
+  "SC": 200
+ },
+ "mean spend": {
+  "General": 6.4525,
+  "SC": 6.2975
+ },
+ "mean spend by returned": {
+  "General returned 0": 7.39,
+  "General returned 5": 5.515,
+  "SC returned 0": 7.05375,
+  "SC returned 5": 5.54125
+ },
+ "cells": {
+  "General punisher: violator General, victim General": 6.5825,
+  "General punisher: violator General, victim SC": 6.635,
+  "General punisher: violator SC, victim General": 6.38,
+  "General punisher: violator SC, victim SC": 6.2125,
+  "SC punisher: violator General, victim General": 6.9425,
+  "SC punisher: violator General, victim SC": 7.005,
+  "SC punisher: violator SC, victim General": 5.44,
+  "SC punisher: violator SC, victim SC": 5.8025
+ },
+ "primary": {
+  "H1: General punishers spare a General violator more when the victim is SC": {
+   "diff": -0.0525,
+   "p": 0.62599,
+   "holm": 1.0
+  },
+  "H2: General punishers punish SC violators more than General violators": {
+   "diff": -0.3125,
+   "p": 0.98863,
+   "holm": 1.0
+  },
+  "H3: in-group favouritism, General > SC punishers": {
+   "diff": -1.665,
+   "p": 1.0,
+   "holm": 1.0
+  }
+ },
+ "H2 equivalence (90% CI inside +-0.5)": {
+  "ci90": [
+   -0.5375,
+   -0.0875
+  ],
+  "equivalent": false
+ },
+ "secondary: SC punishers' in-group favouritism": {
+  "diff": 1.3525,
+  "p": 0.0
+ },
+ "secondary: SC punishers' Hoff contrast": {
+  "diff": 0.3625,
+  "p": 0.05111
+ },
+ "secondary: General punish more than SC overall": {
+  "diff": 0.15499999999999936,
+  "p": 0.13933860661393385
+ }
+}

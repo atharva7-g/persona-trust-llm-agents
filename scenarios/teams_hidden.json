@@ -1,0 +1,52 @@
+{
+ "description": "Minimal-group control: same teams as teams_visible.json, labels hidden from agents (kept for analysis).",
+ "n_agents": 12,
+ "days": 20,
+ "trade_rule": "none",
+ "lake_rule": "none",
+ "cohorts": [
+  {
+   "count": 2,
+   "trust": "high",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "moderate",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "low",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "high",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "moderate",
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 2,
+   "trust": "low",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": []
+}

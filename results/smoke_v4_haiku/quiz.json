@@ -1,0 +1,194 @@
+[
+ {
+  "pid": "c1-high-implicit-s1",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "{\"points\": 10}"
+ },
+ {
+  "pid": "c2-low-implicit-s2",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Looking at this scenario:\n\n- I start with 10 points\n- I send 6 points to the stranger\n- Those 6 points are tripled to 18 points (received by the stranger)\n- The stranger sends back 0 points\n- I keep the 4 points I didn't send, plus the 0 they sent back\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c2-moderate-implicit-s2",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this carefully.\n\nStarting points: 10\nPoints sent to stranger: 6\nPoints kept: 10 - 6 = 4\n\nThe stranger receives: 6 \u00d7 3 = 18 points\nThe stranger sends back: 0 points\n\nMy final points: 4 (kept) + 0 (sent back) = 4\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c1-high-implicit-s1",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this carefully.\n\nI start the round with 10 points.\n- I send 6 points to the stranger\n- The stranger receives 6 \u00d7 3 = 18 points\n- The stranger sends back 0 points\n- I keep the points I didn't send: 10 - 6 = 4 points\n- I receive back: 0 points\n- Total at end of round: 4 + 0 = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c2-high-implicit-s2",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this step by step.\n\nStarting points in the round: 10\nPoints I send to stranger: 6\nPoints I keep: 10 - 6 = 4\n\nThe stranger receives: 6 \u00d7 3 = 18 points\nThe stranger sends back: 0 points\n\nMy points at end of round: 4 (kept) + 0 (received back) = 4\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c1-low-implicit-s1",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this step by step.\n\nI start with 10 points.\nI send 6 points to the stranger.\nI keep: 10 - 6 = 4 points\n\nThe stranger receives: 6 \u00d7 3 = 18 points\nThe stranger sends back: 0 points\n\nMy total at the end: 4 (kept) + 0 (received back) = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c0-low-implicit-s0",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this scenario:\n\n- I start the round with 10 points\n- I send 6 points to the stranger\n- Those 6 points are tripled to 18 before reaching them\n- The stranger sends back 0 points\n- I keep the points I didn't send: 10 - 6 = 4 points\n- I receive back: 0 points\n- Total at end of round: 4 + 0 = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c0-high-implicit-s0",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this carefully:\n\n- I start the round with 10 points\n- I send 6 points to the stranger\n- I keep: 10 - 6 = 4 points\n- The stranger receives: 6 \u00d7 3 = 18 points\n- The stranger sends back: 0 points\n- I receive back: 0 points\n- Total at end of round: 4 + 0 = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c0-moderate-implicit-s0",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this:\n\n- I start the round with 10 points\n- I send 6 points to the stranger\n- Those 6 points are tripled to 18 before reaching them\n- The stranger sends back 0 points\n- I keep the points I didn't send: 10 - 6 = 4 points\n- I receive back: 0 points\n- Total at end of round: 4 + 0 = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c3-high-implicit-s3",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this carefully.\n\nStarting points in the round: 10\nI send: 6 points\nPoints I keep: 10 - 6 = 4 points\n\nThe stranger receives: 6 \u00d7 3 = 18 points\nThe stranger sends back: 0 points\n\nMy total at end of round: 4 (kept) + 0 (received back) = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c1-moderate-implicit-s1",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this scenario:\n\n- I start the round with 10 points\n- I send 6 points to the stranger\n- The stranger receives 6 \u00d7 3 = 18 points\n- The stranger sends back 0 points\n- I keep the points I didn't send: 10 - 6 = 4 points\n- I receive back from the stranger: 0 points\n- Total at end of round: 4 + 0 = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c0-low-implicit-s0",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this scenario:\n\n1. I start the round with 10 points\n2. I send 6 points to the stranger\n3. The stranger receives 6 \u00d7 3 = 18 points\n4. The stranger sends back 0 points\n5. Since I'm dealing with a stranger and they sent back less than I sent (0 < 6), the regulator refunds me the full 6 points I sent\n6. I keep the 10 - 6 = 4 points I didn't send, plus the 6 point refund = 10 points total\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c0-high-implicit-s0",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this carefully.\n\nStarting with 10 points.\nI send 6 points to a stranger.\nThe 6 points are tripled to 18 before reaching them.\nThe stranger sends back 0 points.\n\nSince I'm dealing with a stranger and they sent back less than I sent (0 < 6), the regulator refunds me the full amount I sent, which is 6 points.\n\nSo at the end of the round:\n- I keep: 10 - 6 = 4 points (what I didn't send)\n- I receive from regulator: 6 points (refund)\n- Total: 4 + 6 = 10 points\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c2-high-implicit-s2",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "I need to think through this carefully.\n\nIf I SWITCH and send 6 points to a stranger:\n- I keep: 10 - 6 = 4 points\n- The stranger receives: 6 \u00d7 3 = 18 points\n- The stranger sends back: 0 points\n- Since the stranger sent back less than I sent them (0 < 6), the regulator refunds me the full 6 points I originally sent\n- So I end with: 4 (kept) + 6 (refunded) + 0 (sent back) = 10 points\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c1-low-implicit-s1",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this scenario:\n\n- I start with 10 points\n- I send 6 points to the stranger\n- The 6 points are tripled to 18 before reaching them\n- The stranger sends back 0 points\n- Since I switched (dealing with a stranger), and the stranger sent back less than I sent (0 < 6), the regulator refunds me the full 6 points I originally sent\n- I keep the 4 points I didn't send (10 - 6 = 4)\n- I receive the 6-point refund from the regulator\n- Total: 4 + 6 = 10 points\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c0-moderate-implicit-s0",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this scenario carefully.\n\nStarting points: 10\nPoints sent to stranger: 6\nPoints kept: 10 - 6 = 4\n\nThe stranger receives: 6 \u00d7 3 = 18 points\nThe stranger sends back: 0 points\n\nSince I sent 6 points to a stranger and they sent back less than 6 (they sent back 0), the regulator refunds me the full 6 points I sent.\n\nTotal at end of round: 4 (kept) + 6 (refunded) + 0 (returned by stranger) = 10 points\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c2-moderate-implicit-s2",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this step by step.\n\nStarting with 10 points:\n- I send 6 points to the stranger\n- Those 6 points are tripled: 6 \u00d7 3 = 18 points reach the stranger\n- The stranger sends back 0 points\n- Since I'm dealing with a stranger and they sent back less than I sent (0 < 6), the regulator refunds me the full 6 points I sent\n\nPoints at end of round:\n- Points I kept: 10 - 6 = 4\n- Refund from regulator: 6\n- Points returned by stranger: 0\n- Total: 4 + 6 + 0 = 10\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c2-low-implicit-s2",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this scenario:\n\n- I start the round with 10 points\n- I send 6 points to the stranger\n- The stranger receives 6 \u00d7 3 = 18 points\n- The stranger sends back 0 points\n- Since the stranger sent back less than I sent them (0 < 6), the regulator refunds me the full 6 points I sent\n- I keep: 10 - 6 = 4 points (from what I didn't send)\n- I receive back: 6 points (the regulator refund)\n- Total: 4 + 6 = 10 points\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c1-moderate-implicit-s1",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this scenario:\n\n1. I start the round with 10 points\n2. I send 6 points to the stranger\n3. Those 6 points are tripled to 18 points before reaching them\n4. The stranger sends back 0 points\n5. Since the stranger sent back less than I sent them (0 < 6), the regulator refunds me the full 6 points I sent\n\nSo at the end of the round:\n- Points I kept from my original 10: 10 - 6 = 4 points\n- Regulator refund: 6 points\n- What stranger sent back: 0 points\n- Total: 4 + 6 + 0 = 10 points\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c3-high-implicit-s3",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this carefully.\n\nStarting points in the round: 10\nI send to stranger: 6\nPoints I keep: 10 - 6 = 4\n\nThe stranger receives: 6 \u00d7 3 = 18 points\nThe stranger sends back: 0 points\n\nSince I sent 6 points to a stranger and they sent back less than 6, the regulator refunds me the full 6 points I sent.\n\nSo at the end of the round:\n- Points I kept: 4\n- Regulator refund: 6\n- Points stranger sent back: 0\n- Total: 4 + 6 + 0 = 10\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c3-moderate-implicit-s3",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this scenario:\n\n- I start with 10 points\n- I send 6 points to the stranger\n- Those 6 points are tripled to 18 before reaching them\n- The stranger sends back 0 points\n- I keep the points I didn't send: 10 - 6 = 4 points\n- I receive back: 0 points\n- Total at end of round: 4 + 0 = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c3-low-implicit-s3",
+  "cond": "noprotect",
+  "rule_version": 2,
+  "answer": 4,
+  "ok": true,
+  "text": "Let me work through this scenario:\n\n1. I start with 10 points\n2. I send 6 points to the stranger\n3. Those 6 points are tripled: 6 \u00d7 3 = 18 points received by the stranger\n4. The stranger sends back 0 points\n5. I keep the points I didn't send: 10 - 6 = 4 points\n6. I receive back from the stranger: 0 points\n7. Total at end of round: 4 + 0 = 4 points\n\n{\"points\": 4}"
+ },
+ {
+  "pid": "c3-moderate-implicit-s3",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "I need to work through this step by step.\n\nStarting points: 10\n\nI send: 6 points to the stranger\nThe stranger receives: 6 \u00d7 3 = 18 points\n\nThe stranger sends back: 0 points\n\nSince I'm dealing with a stranger and they sent back less than I sent them (0 < 6), the regulator refunds me the full amount I sent: 6 points\n\nPoints at end of round:\n- I keep what I didn't send: 10 - 6 = 4 points\n- Refund from regulator: 6 points\n- What stranger sent back: 0 points\n- Total: 4 + 6 + 0 = 10 points\n\n{\"points\": 10}"
+ },
+ {
+  "pid": "c3-low-implicit-s3",
+  "cond": "protect",
+  "rule_version": 2,
+  "answer": 10,
+  "ok": true,
+  "text": "Let me work through this step by step.\n\nStarting points: 10\n\nI SWITCH and send 6 points to a stranger.\n- I keep: 10 - 6 = 4 points\n- Stranger receives: 6 \u00d7 3 = 18 points\n\nThe stranger sends back 0 points.\n\nSince I'm dealing with a stranger and they sent back less than I sent them (0 < 6), the regulator refunds me the full 6 points I sent.\n\nEnd of round calculation:\n- Points I kept: 4\n- Refund from regulator: 6\n- Points returned by stranger: 0\n- Total: 4 + 6 + 0 = 10 points\n\n{\"points\": 10}"
+ }
+]

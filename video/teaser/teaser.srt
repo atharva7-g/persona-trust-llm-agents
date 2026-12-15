@@ -1,0 +1,79 @@
+1
+00:00:00,680 --> 00:00:03,510
+We built an Indian village of AI agents.
+
+2
+00:00:03,780 --> 00:00:06,590
+Every villager is a language model agent built from
+
+3
+00:00:06,340 --> 00:00:09,050
+a real rural respondent to the World Values Survey
+
+4
+00:00:08,800 --> 00:00:09,830
+in India.
+
+5
+00:00:10,360 --> 00:00:12,470
+They live in two tolas, fish at a shared
+
+6
+00:00:12,220 --> 00:00:14,710
+pond, lend money to each other and answer to
+
+7
+00:00:14,460 --> 00:00:15,270
+a sarpanch.
+
+8
+00:00:15,460 --> 00:00:16,630
+The elected village head.
+
+9
+00:00:17,100 --> 00:00:18,670
+The engine runs every study.
+
+10
+00:00:19,020 --> 00:00:20,390
+Each agent keeps a diary.
+
+11
+00:00:20,980 --> 00:00:23,250
+Together these diaries are the memories of the whole
+
+12
+00:00:23,000 --> 00:00:23,570
+village.
+
+13
+00:00:24,000 --> 00:00:26,850
+In many ways, our AI village is similar to
+
+14
+00:00:26,600 --> 00:00:27,430
+a real one.
+
+15
+00:00:27,680 --> 00:00:29,250
+But some of our findings are different.
+
+16
+00:00:31,360 --> 00:00:34,270
+For example, Indian field studies find women leaders rated
+
+17
+00:00:34,020 --> 00:00:34,530
+lower.
+
+18
+00:00:34,920 --> 00:00:37,490
+Our agents trust a woman sarpanch slightly more.
+
+19
+00:00:37,920 --> 00:00:40,570
+Even their stated views on women as leaders shift
+
+20
+00:00:40,320 --> 00:00:41,370
+with their sarpanch.

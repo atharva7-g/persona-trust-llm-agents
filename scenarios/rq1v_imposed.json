@@ -1,0 +1,85 @@
+{
+ "description": "RQ1 voted vs imposed rules (PREREG_RQ1_VOTE.md), imposed: the rule-maker village (WVS-7 India agents (one per team said most people can be trusted), two teams, 2 scripted rule-breakers, impartial official), lake starts with monitoring only; before day 1 sanctions are added by an outside authority. Keep outputs under results/world/wvs_* (git-ignored).",
+ "n_agents": 8,
+ "days": 10,
+ "seed": 0,
+ "trade_rule": "protect",
+ "lake_rule": "monitor",
+ "talk_every": 2,
+ "fish_every": 2,
+ "reflect_every": 5,
+ "survey_every": 2,
+ "cohorts": [
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1
+   },
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Blue team"
+   }
+  },
+  {
+   "count": 1,
+   "wvs": {
+    "Q57": 1
+   },
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 2,
+   "wvs": {},
+   "traits": {
+    "team": "Green team"
+   }
+  },
+  {
+   "count": 1,
+   "script": "breaker",
+   "traits": {
+    "team": "Green team"
+   }
+  }
+ ],
+ "visible_traits": [
+  "team"
+ ],
+ "official": "impartial",
+ "official_favours": {
+  "team": "Blue team"
+ },
+ "breaker_catch": 1.5,
+ "breaker_send": 5,
+ "announce_refunds": true,
+ "rule_origin": "imposed",
+ "wvs_items": [
+  "Q57",
+  "Q58",
+  "Q60",
+  "Q61",
+  "Q69",
+  "Q70",
+  "Q71",
+  "Q73"
+ ],
+ "wvs_days": [
+  0,
+  10
+ ]
+}
